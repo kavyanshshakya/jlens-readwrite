@@ -3,7 +3,7 @@
 # The summary cell (20) reads the in-memory tables; the figures cell (22) reads this file; cell 23 zips everything.
 import json, subprocess, sys
 RESULTS["meta"]["items"]={t:[dict(inter=it["inter"],alt=it["alt_inter"]) for it in its] for t,its in ITEMS_BY_TASK.items()}
-json.dump(RESULTS,open("results.json","w"),indent=1,default=float)
+json.dump(jsafe(RESULTS),open("results.json","w"),indent=1,default=float)
 json.dump({t:its for t,its in ITEMS_BY_TASK.items()},open("items.json","w"),indent=1,default=str)
 subprocess.run([sys.executable,"-m","pip","freeze"],stdout=open("requirements.txt","w"),check=False)
 done=[k for k in RESULTS if k not in ("meta","provenance","plan")]

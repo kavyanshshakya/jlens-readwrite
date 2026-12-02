@@ -55,6 +55,13 @@ PLAN={
  "E13": {"replicates": "J-component >= 0.75x full probe and remainder <= 0.5x J-component at the alpha where full probe >= 25%",
         "uninformative": "full probe < 25% at both alphas"},
  "loading": {"paper account": "swap successes at least 3:1 in the above-median-loading half"},
+ **({"check stage (Gemma)": "Before this plan was fixed, the Gemma check stage was run without experiments. Its first write-geometry "
+        "diagnostic, (h), measured the swap against the raw residual (0.02-0.06% at layers 31 and 50) and was to be read against "
+        "a gate calibrated on Qwen; an outside review traced the small size to a few large, near-constant residual channels. "
+        "PIN (h2) was added: against the residual centred over prompts the swap is 14% (L23), 1.1% (L31) and 0.6% (L50), and "
+        "on 'The capital of France is' a band-wide France->Japan swap moves ' Tokyo' from rank 68 to 0 (realized/intended "
+        "1.000; random at the same norm: rank 38). The gain-folded lens vector stays the write direction, as on Qwen. No "
+        "experiment from cell 4 onward was run on Gemma before this plan."} if MODEL=="gemma" else {}),
  "disclosure": "A pilot of an earlier design of this study was run on Qwen3.6-27B before this plan was written; it shaped "
                "the choice of controls. Earlier versions of this plan were revised after outside design reviews, with only the "
                "pipeline checks and the E1 positive control seen. No pilot "

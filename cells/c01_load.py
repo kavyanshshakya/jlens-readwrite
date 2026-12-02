@@ -5,7 +5,7 @@
 import os, json, torch, transformers
 from jlens import JacobianLens
 from huggingface_hub import list_repo_files, hf_hub_download
-MODEL="qwen"        # "qwen" -> Qwen/Qwen3.6-27B ; "gemma" -> google/gemma-4-31b-it (both have Neuronpedia J-lenses)
+MODEL="qwen"        # "qwen" -> Qwen/Qwen3.6-27B ; "gemma" -> google/gemma-4-31B, the base model (both have Neuronpedia J-lenses)
 LENS_REPO="neuronpedia/jacobian-lens"
 # outputs (the plan file, results.json, CSVs, figures, the zip) go to a folder named for the model that survives the
 # runtime: on Colab a Google Drive folder; on Modal the first volume attached under /mnt; otherwise the
@@ -23,7 +23,7 @@ print("Saving all outputs to:",os.getcwd())
 if MODEL=="qwen":
     MODEL_ID="Qwen/Qwen3.6-27B"; LENS_FILE="qwen3.6-27b/jlens/Salesforce-wikitext/Qwen3.6-27B_jacobian_lens_n1000.pt"
 else:
-    MODEL_ID="google/gemma-4-31b-it"; LENS_DIR="gemma-4-31b"
+    MODEL_ID="google/gemma-4-31B"; LENS_DIR="gemma-4-31b"   # base model: the lens is named for it, and on the -it model it reads nothing (check stage, 2 Dec 2026)
     files=list_repo_files(LENS_REPO)
     cand=[f for f in files if LENS_DIR in f.lower() and f.endswith(".pt") and not any(x in f.lower() for x in ("jpp","rlens","r-lens"))]   # the plain J-lens only
     cand=[f for f in cand if "/jlens/" in f.lower()] or cand

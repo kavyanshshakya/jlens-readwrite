@@ -200,4 +200,49 @@ print(f"    peak layer (intermediate most readable inside the band): L{PEAK_LAYE
 print(f"    second window: "+(f"L{WIN2[0]}-{WIN2[-1]}, centred on L{PEAK_LAYER2} ({ir[LAYERS.index(PEAK_LAYER2)]:.2f})" if WIN2 else "none (nothing readable 8+ layers from the peak)"))
 inband=[a for l,a in zip(LAYERS,acc) if BAND[0]<=l<=BAND[-1]]
 print(f"    lens top-5 next-token accuracy inside the band used: {min(inband):.2f} to {max(inband):.2f}; before it, at most {max([a for l,a in zip(LAYERS,acc) if l<BAND[0]] or [0]):.2f}; after it, at least {min([a for l,a in zip(LAYERS,acc) if l>BAND[-1]] or [1]):.2f}")
+# (h) write-side diagnostics for this model's lens vectors (printed only, no decision depends on them): how parallel the
+#     source and target vectors are, the swap's size relative to the residual, and the source loading, under the gain
+#     convention the experiments use and the paper's gain-free convention, on the currency items
+for _l in sorted({l for l in (BAND[0],PEAK_LAYER,PEAK_LAYER2,BAND[-1]) if l is not None}):
+    for _nm,_f in (("gain",lensvec),("paper",lensvec_paper)):
+        _cs,_nr,_ld=[],[],[]
+        for it in ITEMS[:NB]:
+            _ids=encode(CAPP(it["cue"])); _hc=cache_all(_ids,[_l])[_l][content_positions(_ids,CAPP(it["cue"]))].float()
+            _vs,_vt=_f(_l,sid(it["inter"])),_f(_l,sid(it["alt_inter"]))
+            _cs.append(float(F.cosine_similarity(_vs,_vt,dim=0))); _nr.append(float((swap_delta(_hc,_vs,_vt).norm(dim=-1)/_hc.norm(dim=-1)).median()))
+            _ld.append(float(F.cosine_similarity(_hc,_vs[None],dim=-1).mean()))
+        print(f"(h) L{_l} {_nm:5s}: cos(source, target) median {np.median(_cs):+.3f} | swap N/|h| median {np.median(_nr):.4f} | source loading median {np.median(_ld):+.4f}")
+# (h2) printed only. The same geometry at the answer position against the residual centred over these prompts (a few
+#      large, near-constant channels can dominate the raw |h|), then the swap's causal size on a test prompt: next-token
+#      KL from clean, the realized/intended ratio (does the bf16 cast keep a small delta), and a random direction at the
+#      same per-site norm for scale
+_lay=sorted({l for l in (BAND[0],PEAK_LAYER2,BAND[len(BAND)//2],PEAK_LAYER,BAND[-1]) if l is not None})
+_H={l:[] for l in _lay}
+for it in ITEMS[:NB]:
+    _c=cache_all(encode(CAPP(it["cue"])),_lay)
+    for _l in _lay: _H[_l].append(_c[_l][-1].float())
+for _l in _lay:
+    _Hl=torch.stack(_H[_l]); _Hc=_Hl-_Hl.mean(0); _sq=(_Hl**2).mean(0).sort(descending=True).values
+    print(f"(h2) L{_l}: |h| median {float(_Hl.norm(dim=-1).median()):.1f} | |h - mean| median {float(_Hc.norm(dim=-1).median()):.1f} | "
+          f"share of |h|^2 in the top-5 / top-20 channels {float(_sq[:5].sum()/_sq.sum()):.2f} / {float(_sq[:20].sum()/_sq.sum()):.2f}")
+    for _nm,_f in (("gain",lensvec),("paper",lensvec_paper)):
+        _r1,_r2,_ld=[],[],[]
+        for _i,it in enumerate(ITEMS[:NB]):
+            _vs,_vt=_f(_l,sid(it["inter"])),_f(_l,sid(it["alt_inter"])); _d=swap_delta(_Hl[_i:_i+1],_vs,_vt)[0].norm()
+            _r1.append(float(_d/_Hl[_i].norm())); _r2.append(float(_d/_Hc[_i].norm())); _ld.append(float(F.cosine_similarity(_Hc[_i],_vs,dim=0)))
+        print(f"(h2) L{_l} {_nm:5s}: answer position: swap N/|h| median {np.median(_r1):.4f} | N/|h - mean| median {np.median(_r2):.4f} | centred source loading median {np.median(_ld):+.4f}")
+_tp="The capital of France is"; _ids=encode(_tp); _pos=content_positions(_ids,_tp); _clp=torch.log_softmax(logits_last(_ids),-1)
+_hcb=clean_cache(_ids,BAND); _g=torch.Generator(device="cpu").manual_seed(CONFIG["seed"])
+_rnd={l:F.normalize(torch.randn(DM,generator=_g),dim=0).to(dev) for l in BAND}
+@torch.no_grad()
+def _kl(fns):
+    with Intervene(fns,_pos,_ids) as _hk: _lp=torch.log_softmax(logits_last(_ids),-1)
+    return float((_clp.exp()*(_clp-_lp)).sum()),_hk.ratio(),rank_of(_lp,sid("Tokyo"))
+for _nm,_f in (("gain",lensvec),("paper",lensvec_paper)):
+    _vs={l:_f(l,sid("France")) for l in BAND}; _vt={l:_f(l,sid("Japan")) for l in BAND}
+    _nw={l:swap_delta(_hcb[l][torch.tensor(_pos,device=dev)].float(),_vs[l],_vt[l]).norm(dim=-1,keepdim=True) for l in BAND}
+    _k1,_q1,_t1=_kl({l:(lambda h,hc,q,l=l: swap_clamp(h,hc,_vs[l],_vt[l],1.0)) for l in BAND})
+    _k2,_q2,_t2=_kl({l:(lambda h,hc,q,l=l: push_clamp(h,hc,_rnd[l],_nw[l][:h.shape[0]])) for l in BAND})
+    print(f"(h2) '{_tp}', France->Japan across the band, {_nm:5s}: swap x1 KL {_k1:.3f} nats, ratio {_q1:.3f}, rank of Tokyo {_t1} "
+          f"| random at the same norm KL {_k2:.3f}, ratio {_q2:.3f}, rank of Tokyo {_t2} | clean rank of Tokyo {rank_of(_clp,sid('Tokyo'))}")
 log("pin",pin); print("PIN PASS")

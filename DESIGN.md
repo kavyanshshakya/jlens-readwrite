@@ -49,7 +49,7 @@ method's read and write channels.
 | the finding is a property of one task | four tasks: capital->country->currency and capital->country->language (one family: same cue and intermediate), in-context alias->country->currency (no memorized shortcut), and two-step arithmetic |
 | memorized facts can be answered by a shortcut that bypasses the workspace | two-step arithmetic, (a - b) * c, computed rather than recalled; the intermediate is one digit, absent from the prompt |
 | J-space ablation breaks output generally rather than multi-step use | E6 one-step control: the same top-10 ablation on twenty trivial one-step prompts |
-| the Gemma lens was fitted on a different checkpoint than the one loaded | cell 1 loads the checkpoint named in the lens's own metadata and prints it; a base checkpoint gets raw prompts only |
+| the Gemma lens was fitted on a different checkpoint than the one loaded | the Neuronpedia Gemma lens has no metadata and is named for the base model, and on the -it model it reads the intermediate on at most 6% of items at any layer, so the base model is loaded; cell 1 prints the checkpoint, and a base checkpoint gets raw prompts only |
 | the finding is a property of one model | identical notebook on Qwen3.6-27B and Gemma-4-31B |
 | the intermediate is weakly loaded (the paper's account of failures) | loading measured per item; the items kept are the highest-loading in the usable pool, so the paper's account gets its best chance; success also reported by loading half |
 | the band is wrong for this model | the paper's fixed 38-92% band is primary; the workspace band is also measured per model from the intermediate-onset and answer-onset curves at the answer position (PIN g) and run as a sensitivity arm in E3 |
@@ -167,8 +167,8 @@ Comparisons with the replication therefore rest on the review's text and on runn
 ## 6. Models and lenses
 
 Qwen3.6-27B (64 layers, hybrid linear/softmax attention) with the Neuronpedia lens (paper recipe, WikiText n=1000)
-and Camila Blank's lens (penultimate target, n=25). Gemma-4-31B with its Neuronpedia J-lens; the checkpoint loaded
-is the one named in the lens's own metadata. Both in bf16 on an 80 GB GPU. Sites, scoring and items are identical;
+and Camila Blank's lens (penultimate target, n=25). Gemma-4-31B (base) with its Neuronpedia J-lens; the lens has no
+metadata, is named for the base model, and reads nothing on the -it model, so the base model is loaded. Gemma's residual has a few large, near-constant channels (95% of |h|^2 in five channels at layers 23 and 31), so the swap looks tiny against the raw residual; PIN (h2) measures it against the residual centred over prompts and checks that it acts on a test prompt (see README). Both in bf16 on an 80 GB GPU. Sites, scoring and items are identical;
 the band from data is measured per model, and PIN re-screens prompt formats per model because chat templates differ. Anything that differs between the two runs is a fact about the models, not the code.
 
 ## 7. Compute (per model, rough)
@@ -176,7 +176,7 @@ the band from data is measured per model, and PIN re-screens prompt formats per 
 Load 10 min. E1 5, E2 5. E3 with dose curves, the KL-matched arm, the extra conventions, the depth arms and the one-hop
 control on four tasks: about 27 arms x 48 items x 4 tasks x 4 forwards plus the bisection, 90 to 110 min. E3b 15, E3c 10, E4 30, E5 15 and E5b 15 (Qwen only), E6 with
 three seeds per control, the KL readout and the one-step control 40 to 50, probes 5, E7 10, E8 10, E9 15, E10 8, E11 15,
-E12 5, E13 20, examples 2, E14 10, E15 5, E16 10. About five to six hours per model. Results and CSVs are written after every cell.
+E12 5, E13 20, examples 2, E14 10, E15 5, E16 10. The Qwen run took 2.5 hours on an A100 80GB. Results and CSVs are written after every cell.
 
 ## 8. Figures
 

@@ -68,9 +68,15 @@ CONFIG=dict(
 torch.manual_seed(CONFIG["seed"]); np.random.seed(CONFIG["seed"]); import random as _random; _random.seed(CONFIG["seed"])
 RESULTS={"meta":dict(model=MODEL_ID,lens=LENS_FILE,band=[BAND[0],BAND[-1]],time=time.ctime(),config=dict(CONFIG))}
 _T_LAST=[time.time()]
+def jsafe(o):
+    """the results as strict JSON: NaN and infinity become null (json.dump would write NaN, which strict parsers reject)."""
+    if isinstance(o,dict): return {k:jsafe(v) for k,v in o.items()}
+    if isinstance(o,(list,tuple)): return [jsafe(v) for v in o]
+    if isinstance(o,(float,np.floating)): return float(o) if np.isfinite(o) else None
+    return o
 def log(key,val):
     RESULTS[key]=val; RESULTS["meta"].setdefault("elapsed_min",{})[key]=round((time.time()-_T_LAST[0])/60,1); _T_LAST[0]=time.time()
-    json.dump(RESULTS,open("results.json","w"),indent=1,default=float)
+    json.dump(jsafe(RESULTS),open("results.json","w"),indent=1,default=float)
 @torch.no_grad()
 def sample_answers(ids,n=5,temp=0.7,tokens=4,seed=0):
     """n sampled continuations (no KV cache, so hooks apply at every step); for the robustness check of the greedy criterion."""
