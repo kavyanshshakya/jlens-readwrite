@@ -1,0 +1,51 @@
+item,cue,answer,target,target_answer,clean_answer,clean_top5,lp_target_clean,rank_target_clean
+China,Let tumblo = China and vintle = Vietnam. The currency of tumblo,Yuan,Kazakhstan,Tenge, yuan. The currency, yuan| t| y| Yuan| ren,-5.1779608726501465,13
+Japan,Let drabik = Spain and braxil = Japan. The currency of braxil,Yen,Hungary,Forint, yen. What is, yen| dr| Yen| same| ______,-11.678799629211426,1309
+Israel,Let braxil = Canada and skelb = Israel. The currency of skelb,Shekel,Japan,Yen, shekel. What, she| new| same| br| ______,-7.038252830505371,81
+Iran,Let drabik = Iran and mirtle = Egypt. The currency of drabik,Rial,China,Yuan, rial and the currency, rial| R| r| to| T,-7.039651870727539,58
+Brazil,Let zandor = Brazil and quorz = Germany. The currency of zandor,Real,Angola,Kwanza, real. The currency, real| Real| qu| z| same,-7.619544982910156,75
+Sweden,Let vintle = Australia and nupty = Sweden. The currency of nupty,Krona,Bangladesh,Taka, krona. What, kron| Swedish| kr| nu| same,-9.97661304473877,293
+Canada,Let grevin = Canada and skelb = Nepal. The currency of grevin,Dollar,India,Rupee, dollar. The currency, dollar| Canadian| gre| same| CAD,-8.310149192810059,138
+India,Let glorb = India and quorz = Ukraine. The currency of glorb,Rupee,Tunisia,Dinar, rupee. The, ru| qu| Indian| same| gl,-7.665065765380859,55
+Germany,Let corvash = Germany and nupty = Mongolia. The currency of corvash,Euro,Argentina,Peso, euro. The currency, euro| Euro| nu| German| same,-8.796088218688965,205
+Britain,Let nupty = Britain and grevin = Uruguay. The currency of nupty,Pound,Russia,Ruble," pound sterling, and", pound| Pound| British| same| nu,-8.125981330871582,133
+Indonesia,Let quorz = Indonesia and glorb = Brazil. The currency of quorz,Rupiah,Algeria,Dinar, rupiah. The currency, rupiah| gl| same| Indonesian| Rup,-8.12694263458252,66
+Philippines,Let grevin = Russia and fenwop = Philippines. The currency of fenwop,Peso,Nepal,Rupee, peso. The currency, peso| Philippine| fen| Peso| ______,-7.528644561767578,72
+Italy,Let corvash = Italy and tumblo = Korea. The currency of corvash,Euro,Georgia,Lari, euro. The currency, euro| Euro| lira| t| cor,-3.7059717178344727,5
+Norway,Let zandor = Norway and vintle = Britain. The currency of zandor,Krone,Austria,Euro, krone. The, kr| kron| v| z| Norwegian,-5.073465347290039,17
+France,Let yindle = Georgia and snarp = France. The currency of snarp,Euro,Thailand,Baht, euro. The currency, euro| Euro| same| __| ______,-9.773067474365234,251
+Argentina,Let drabik = Algeria and glorb = Argentina. The currency of glorb,Peso,Romania,Leu, peso. The currency, peso| same| gl| Peso| Argentine,-7.896943092346191,56
+Russia,Let yindle = Russia and tumblo = Zambia. The currency of yindle,Ruble,Greece,Euro, ruble. The, rub| Rub| r| t| y,-6.000118732452393,20
+Nigeria,Let fenwop = Britain and braxil = Nigeria. The currency of braxil,Naira,Netherlands,Euro, naira. What," n| N| same| __|
+
+",-5.862844467163086,18
+Thailand,Let yindle = Thailand and tumblo = Kenya. The currency of yindle,Baht,Bulgaria,Lev, baht and the," ba| Ba| y| ""| t",-9.982699394226074,824
+Colombia,Let nupty = Colombia and plosk = Canada. The currency of nupty,Peso,Britain,Pound, peso. The currency, peso| Colombian| p| Peso| nu,-8.085393905639648,101
+Ukraine,Let braxil = Czechia and mirtle = Ukraine. The currency of mirtle,Hryvnia,Portugal,Euro, hryvnia., hry| H| gr| same| br,-5.712543487548828,21
+Spain,Let plosk = Egypt and skelb = Spain. The currency of skelb,Euro,Iran,Rial, euro. The currency, euro| Euro| pes| sk| real,-7.69973611831665,126
+Bangladesh,Let nupty = Zambia and skelb = Bangladesh. The currency of skelb,Taka,Chile,Peso, taka. What is, taka| T| sk| Bang| tak,-9.17503547668457,174
+Finland,Let glorb = Cuba and fenwop = Finland. The currency of fenwop,Euro,Philippines,Peso, euro. What is, euro| Euro| fen| same| gl,-8.224735260009766,74
+Venezuela,Let quorz = Venezuela and skelb = Switzerland. The currency of quorz,Bolivar,Italy,Euro, bolivar. The, bol| sk| Bol| qu| same,-6.422869682312012,28
+Portugal,Let corvash = Portugal and snarp = Colombia. The currency of corvash,Euro,Paraguay,Guarani, euro. The currency, euro| Euro| sn| same| real,-11.205052375793457,935
+Peru,Let fenwop = Nepal and tumblo = Peru. The currency of tumblo,Sol,Morocco,Dirham, sol. What is, sol| Sol| t| same| ___,-12.341106414794922,3034
+Turkey,Let glorb = Turkey and zandor = Tunisia. The currency of glorb,Lira,Canada,Dollar, lira. The currency, lira| Turkish| z| L| same,-7.422918319702148,57
+Mongolia,Let braxil = Paraguay and grevin = Mongolia. The currency of grevin,Tugrik,Uruguay,Peso, tugrik. The, tug| to| T| gre| Mong,-8.81999397277832,189
+Paraguay,Let corvash = Paraguay and zandor = Georgia. The currency of corvash,Guarani,Sweden,Krona, guarani. The, guar| Guar| cor| z| Gu,-14.062098503112793,4018
+Afghanistan,Let glorb = Sweden and snarp = Afghanistan. The currency of snarp,Afghani,Korea,Won, afghani., af| same| Af| ______| ___,-9.693262100219727,258
+Kenya,Let tumblo = India and snarp = Kenya. The currency of snarp,Shilling,Spain,Euro, shilling. What, sh| Kenya| Ken| sn| __,-6.823318004608154,38
+Georgia,Let glorb = Georgia and zandor = Czechia. The currency of glorb,Lari,Serbia,Dinar, lari. The currency, lari| g| z| gl| G,-6.171426296234131,44
+Romania,Let quorz = Romania and snarp = Russia. The currency of quorz,Leu,Mongolia,Tugrik, leu. The, le| lei| sn| Romanian| Lei,-8.776622772216797,162
+Poland,Let snarp = Poland and tumblo = Japan. The currency of snarp,Zloty,Colombia,Peso, zloty., z| złot| t| Polish| Z,-10.498329162597656,463
+Vietnam,Let fenwop = Kazakhstan and snarp = Vietnam. The currency of snarp,Dong,Venezuela,Bolivar, dong. What is, dong| đồng| Vietnamese| same| Dong,-11.310478210449219,919
+Kazakhstan,Let nupty = Kazakhstan and grevin = Kenya. The currency of nupty,Tenge,Finland,Euro," tenge, and", ten| Kaz| T| Kazakhstan| nu,-8.878141403198242,136
+Hungary,Let corvash = Hungary and braxil = Japan. The currency of corvash,Forint,Germany,Euro, forint. The, for| forint| br| Hungarian| For,-5.166317462921143,22
+Nepal,Let braxil = Nepal and skelb = Tunisia. The currency of braxil,Rupee,Nigeria,Naira, rupee. The, ru| Nep| sk| br| same,-5.411338806152344,16
+Armenia,Let snarp = Croatia and glorb = Armenia. The currency of glorb,Dram,France,Euro, dram. The currency, dram| dr| Dram| Armenian| ______,-9.424295425415039,137
+Tunisia,Let tumblo = Tunisia and nupty = Ghana. The currency of tumblo,Dinar,Turkey,Lira, dinar. The, din| t| nu| Tunis| D,-9.163777351379395,173
+Uruguay,Let zandor = Uruguay and grevin = Netherlands. The currency of zandor,Peso,Vietnam,Dong, peso. The currency, peso| Ur| Uruguay| Peso| z,-11.061060905456543,679
+Ghana,Let quorz = Ghana and plosk = Italy. The currency of quorz,Cedi,Cuba,Peso, cedi. The, c| Ghana| p| same| C,-5.582050323486328,16
+Zambia,Let snarp = Iceland and vintle = Zambia. The currency of vintle,Kwacha,Indonesia,Rupiah, kwacha. What, kw| Kw| v| qu| __,-12.752372741699219,606
+Korea,Let yindle = Ukraine and skelb = Korea. The currency of skelb,Won,Laos,Kip, won. The currency," won| Won| sk| ""| y",-6.071150779724121,24
+Greece,Let yindle = Uganda and skelb = Greece. The currency of skelb,Euro,Brazil,Real, euro. The currency, euro| Euro| dr| sk| same,-8.204388618469238,133
+Azerbaijan,Let glorb = Greece and mirtle = Azerbaijan. The currency of mirtle,Manat,Norway,Krone, manat. The, man| same| gl| m| Azerbai,-9.633943557739258,377
+Ireland,Let nupty = Ireland and fenwop = Japan. The currency of nupty,Euro,Mozambique,Metical, euro. The currency, euro| Euro| fen| yen| pound,-10.948392868041992,888

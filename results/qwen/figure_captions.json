@@ -1,0 +1,16 @@
+{
+ "fig_e3.png": "Seven directions at one norm per site (the alpha-1 swap norm), alpha 1. Top row: does the answer become the target's? Bottom row: does the model say the injected word? Wilson 95% intervals; counts on bars.",
+ "fig_e3_dose.png": "Dose curves for the swap and for adding the target's lens vector, against two controls at the same norm. The x axis is the multiple of the per-site swap norm; alpha 1 is the paper's default.",
+ "fig_e3b.png": "The same swap applied at the question tokens only, the answer position only, and every position (the paper's protocol), at alpha 1 and 2.",
+ "fig_e4.png": "The paper's released prompt sets under the paper's protocol, three vector conventions, with a random direction at the same norm. Paper on Claude: 54 to 70% (probe-swap) and 40% (flexible) at alpha 1.",
+ "fig_e6.png": "Ablation: one lens vector, its token variants, its aliases, the top-k J-space frame per position, norm-matched random subspaces and unrelated J-space atoms (controls pooled over three seeds). The paper reports heavy top-k ablation driving multi-hop accuracy to near zero.",
+ "fig_e7.png": "Lens, mean-difference probe and logit-lens directions at the answer position, at one shared per-site norm: removal on the left, installation on the right.",
+ "fig_e10.png": "The injected vector, the same vector with its answer-aligned component projected out, and that component alone, all norm-matched.",
+ "fig_e13.png": "The paper's Figure 16 split: swaps along the full probe, its J-space component, its remainder, and the remainder with the J-space coordinates clamped. Paper on Sonnet: 60 / 61 / 28 / 6%.",
+ "fig_e11.png": "Depth onset: the intermediate swap, the answer swap, and adding the target's vector, in sliding layer windows. The paper reports the intermediate swap acting a median 17 depth points earlier than the answer swap.",
+ "fig_e12.png": "The read side as a monitor on held-out cues: detection of the right country, false attribution when a different country is merely mentioned, and firing on prompts with no country at all, against a measured chance floor.",
+ "fig_e1.png": "The paper's verbal-report swap ('The J-space supports verbal report'): the model names an item, the item's lens vector is swapped for another member of the category outside the clean top-10. Paper on Claude: 88% top-5.",
+ "fig_e2.png": "A concept injected across the user turn at a range of strengths: reported when the model is asked to introspect, blurted when it is asked something else. The dashed line is the rate with no injection.",
+ "fig_e15.png": "The same items with no instruction, an instruction to think of the country first, and an instruction not to think about it. Left: answer accuracy. Right: whether the lens identifies the country at the answer position.",
+ "fig_e16.png": "A concept injected on turn one only; turn two asks an unrelated question with nothing new injected. 'injected': turn one's user tokens keep their injected activations during turn two (as a KV cache would); 'text only': turn two sees only the transcript. Left: lens identification at turn two. Right: the concept named in the turn-two answer. Hatched: no-injection control."
+}

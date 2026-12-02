@@ -1,0 +1,1021 @@
+===== stage full, qwen, started Wed Dec  2 08:34:20 2026 =====
+
+----- # 0. Environment   [0.0 min] -----
+deps ready
+
+----- # 1. Model and lens   [0.0 min] -----
+Saving all outputs to: /__modal/volumes/vo-b5HtK4VaWN3cMY80H7w8q5/jlens_readwrite_qwen
+Loading weights:   0%|          | 0/851 [00:00<?, ?it/s]Loading weights:   0%|          | 1/851 [00:00<11:16,  1.26it/s]Loading weights:   0%|          | 2/851 [00:01<12:42,  1.11it/s]Loading weights:   1%|1         | 12/851 [00:01<01:30,  9.28it/s]Loading weights:   2%|1         | 16/851 [00:02<01:09, 11.99it/s]Loading weights:   3%|3         | 27/851 [00:02<00:35, 23.02it/s]Loading weights:   4%|3         | 32/851 [00:02<00:32, 25.45it/s]Loading weights:   5%|4         | 41/851 [00:02<00:24, 32.78it/s]Loading weights:   5%|5         | 46/851 [00:02<00:25, 31.08it/s]Loading weights:   6%|5         | 51/851 [00:02<00:24, 32.23it/s]Loading weights:   7%|7         | 62/851 [00:02<00:18, 42.82it/s]Loading weights:   8%|7         | 67/851 [00:03<00:21, 37.11it/s]Loading weights:   9%|9         | 78/851 [00:03<00:15, 49.84it/s]Loading weights:  10%|9         | 84/851 [00:03<00:16, 47.33it/s]Loading weights:  11%|#1        | 94/851 [00:03<00:13, 54.15it/s]Loading weights:  12%|#1        | 100/851 [00:03<00:17, 41.91it/s]Loading weights:  12%|#2        | 106/851 [00:03<00:17, 43.03it/s]Loading weights:  14%|#3        | 119/851 [00:04<00:12, 56.78it/s]Loading weights:  15%|#4        | 126/851 [00:04<00:13, 54.57it/s]Loading weights:  16%|#5        | 133/851 [00:04<00:12, 56.19it/s]Loading weights:  16%|#6        | 139/851 [00:04<00:13, 53.25it/s]Loading weights:  17%|#7        | 147/851 [00:04<00:13, 53.72it/s]Loading weights:  18%|#7        | 153/851 [00:04<00:18, 36.90it/s]Loading weights:  20%|#9        | 168/851 [00:05<00:11, 57.39it/s]Loading weights:  21%|##        | 176/851 [00:05<00:13, 48.57it/s]Loading weights:  22%|##1       | 186/851 [00:05<00:12, 54.47it/s]Loading weights:  23%|##2       | 193/851 [00:05<00:12, 51.34it/s]Loading weights:  24%|##3       | 201/851 [00:05<00:12, 51.25it/s]Loading weights:  24%|##4       | 207/851 [00:05<00:15, 40.94it/s]Loading weights:  26%|##6       | 222/851 [00:06<00:10, 60.54it/s]Loading weights:  27%|##7       | 230/851 [00:06<00:11, 53.79it/s]Loading weights:  28%|##8       | 239/851 [00:06<00:10, 57.62it/s]Loading weights:  29%|##8       | 246/851 [00:06<00:10, 57.80it/s]Loading weights:  30%|##9       | 253/851 [00:06<00:10, 59.18it/s]Loading weights:  31%|###       | 260/851 [00:06<00:13, 42.45it/s]Loading weights:  32%|###1      | 271/851 [00:07<00:10, 55.23it/s]Loading weights:  33%|###2      | 279/851 [00:07<00:11, 49.69it/s]Loading weights:  34%|###4      | 292/851 [00:07<00:08, 63.04it/s]Loading weights:  35%|###5      | 300/851 [00:07<00:08, 63.09it/s]Loading weights:  36%|###6      | 308/851 [00:07<00:10, 49.76it/s]Loading weights:  37%|###6      | 314/851 [00:07<00:11, 46.44it/s]Loading weights:  38%|###8      | 327/851 [00:07<00:08, 62.62it/s]Loading weights:  39%|###9      | 335/851 [00:08<00:09, 52.76it/s]Loading weights:  40%|####      | 344/851 [00:08<00:08, 57.40it/s]Loading weights:  41%|####1     | 351/851 [00:08<00:08, 56.94it/s]Loading weights:  42%|####2     | 359/851 [00:08<00:08, 59.13it/s]Loading weights:  43%|####3     | 366/851 [00:08<00:11, 42.54it/s]Loading weights:  44%|####4     | 377/851 [00:08<00:08, 55.07it/s]Loading weights:  45%|####5     | 385/851 [00:09<00:08, 54.87it/s]Loading weights:  46%|####6     | 394/851 [00:09<00:07, 62.09it/s]Loading weights:  47%|####7     | 402/851 [00:09<00:08, 54.64it/s]Loading weights:  48%|####8     | 412/851 [00:09<00:07, 58.98it/s]Loading weights:  49%|####9     | 419/851 [00:09<00:09, 44.32it/s]Loading weights:  51%|#####     | 434/851 [00:09<00:06, 62.23it/s]Loading weights:  52%|#####1    | 442/851 [00:10<00:07, 54.38it/s]Loading weights:  53%|#####2    | 451/851 [00:10<00:06, 59.67it/s]Loading weights:  54%|#####3    | 458/851 [00:10<00:06, 58.88it/s]Loading weights:  55%|#####4    | 465/851 [00:10<00:06, 59.21it/s]Loading weights:  55%|#####5    | 472/851 [00:10<00:08, 42.42it/s]Loading weights:  57%|#####7    | 486/851 [00:10<00:06, 56.20it/s]Loading weights:  58%|#####7    | 493/851 [00:11<00:07, 49.14it/s]Loading weights:  59%|#####9    | 504/851 [00:11<00:05, 57.93it/s]Loading weights:  60%|######    | 511/851 [00:11<00:06, 56.30it/s]Loading weights:  61%|######    | 518/851 [00:11<00:05, 57.56it/s]Loading weights:  62%|######1   | 525/851 [00:11<00:07, 41.16it/s]Loading weights:  63%|######3   | 540/851 [00:11<00:05, 59.58it/s]Loading weights:  64%|######4   | 548/851 [00:12<00:05, 53.63it/s]Loading weights:  65%|######5   | 556/851 [00:12<00:05, 57.25it/s]Loading weights:  66%|######6   | 563/851 [00:12<00:05, 56.03it/s]Loading weights:  67%|######7   | 571/851 [00:12<00:04, 59.73it/s]Loading weights:  68%|######7   | 578/851 [00:12<00:06, 43.40it/s]Loading weights:  69%|######9   | 591/851 [00:12<00:04, 55.93it/s]Loading weights:  70%|#######   | 598/851 [00:13<00:05, 50.39it/s]Loading weights:  72%|#######1  | 610/851 [00:13<00:03, 61.52it/s]Loading weights:  73%|#######2  | 617/851 [00:13<00:03, 60.16it/s]Loading weights:  73%|#######3  | 624/851 [00:13<00:03, 60.11it/s]Loading weights:  74%|#######4  | 631/851 [00:13<00:05, 41.91it/s]Loading weights:  76%|#######5  | 646/851 [00:13<00:03, 59.47it/s]Loading weights:  77%|#######6  | 654/851 [00:14<00:03, 53.90it/s]Loading weights:  78%|#######7  | 663/851 [00:14<00:03, 57.56it/s]Loading weights:  79%|#######8  | 670/851 [00:14<00:03, 53.88it/s]Loading weights:  80%|#######9  | 678/851 [00:14<00:03, 48.49it/s]Loading weights:  80%|########  | 684/851 [00:14<00:03, 45.31it/s]Loading weights:  82%|########1 | 697/851 [00:14<00:02, 61.82it/s]Loading weights:  83%|########2 | 705/851 [00:15<00:02, 53.51it/s]Loading weights:  84%|########4 | 716/851 [00:15<00:02, 62.26it/s]Loading weights:  85%|########5 | 724/851 [00:15<00:02, 58.82it/s]Loading weights:  86%|########5 | 731/851 [00:15<00:02, 55.70it/s]Loading weights:  87%|########6 | 737/851 [00:15<00:02, 44.52it/s]Loading weights:  88%|########8 | 751/851 [00:15<00:01, 63.41it/s]Loading weights:  89%|########9 | 759/851 [00:15<00:01, 52.91it/s]Loading weights:  90%|######### | 769/851 [00:16<00:01, 58.95it/s]Loading weights:  91%|#########1| 776/851 [00:16<00:01, 56.73it/s]Loading weights:  92%|#########2| 783/851 [00:16<00:01, 57.08it/s]Loading weights:  93%|#########2| 790/851 [00:16<00:01, 41.49it/s]Loading weights:  94%|#########4| 804/851 [00:16<00:00, 59.25it/s]Loading weights:  95%|#########5| 812/851 [00:16<00:00, 50.94it/s]Loading weights:  97%|#########6| 822/851 [00:17<00:00, 56.71it/s]Loading weights:  97%|#########7| 829/851 [00:17<00:00, 55.12it/s]Loading weights:  98%|#########8| 836/851 [00:17<00:00, 57.28it/s]Loading weights:  99%|#########9| 843/851 [00:17<00:00, 42.17it/s]Loading weights: 100%|##########| 851/851 [00:17<00:00, 48.03it/s]
+Downloading bytes:           |  0.00B            
+Reconstructing (incomplete total...): |          |  0.00B /  0.00B            [A
+
+Fetching 20 files:   0%|          | 0/20 [00:00<?, ?it/s][A[AFetching 20 files: 100%|##########| 20/20 [00:00<00:00, 1482.61it/s]
+Download complete:           |  0.00B            
+Reconstruction complete: |          |  0.00B /  0.00B                         [AReconstruction complete: |          |  0.00B /  0.00B            
+Download complete:           |  0.00B            
+Downloading bytes:           |  0.00B            
+Reconstructing (incomplete total...): |          |  0.00B /  0.00B            [A
+
+Fetching 335 files:   0%|          | 0/335 [00:00<?, ?it/s][A[A
+
+Fetching 335 files:  56%|#####5    | 187/335 [00:00<00:00, 1864.95it/s][A[AFetching 335 files: 100%|##########| 335/335 [00:00<00:00, 1904.77it/s]
+Download complete:           |  0.00B            
+Reconstruction complete: |          |  0.00B /  0.00B                         [ADownload complete:           |  0.00B            
+Reconstruction complete: |          |  0.00B /  0.00B            
+Downloading bytes:           |  0.00B            
+Reconstructing (incomplete total...): |          |  0.00B /  0.00B            [A
+
+Fetching 20 files:   0%|          | 0/20 [00:00<?, ?it/s][A[AFetching 20 files: 100%|##########| 20/20 [00:00<00:00, 1445.96it/s]
+Download complete:           |  0.00B            
+Reconstruction complete: |          |  0.00B /  0.00B                         [A
+
+Downloading bytes:           |  0.00B            [A[A
+
+
+Reconstructing (incomplete total...): |          |  0.00B /  0.00B            [A[A[A
+
+
+
+Fetching 335 files:   0%|          | 0/335 [00:00<?, ?it/s][A[A[A[A
+
+
+
+Fetching 335 files:  56%|#####6    | 188/335 [00:00<00:00, 1858.51it/s][A[A[A[AFetching 335 files: 100%|##########| 335/335 [00:00<00:00, 1971.94it/s]
+
+
+Download complete:           |  0.00B            [A[A
+
+
+Reconstruction complete: |          |  0.00B /  0.00B                         [A[A[AWARNING:kernels._internals._versions:You are using version 5 of 'kernels-community/mamba-ssm', but version 6 is available.
+Download complete:           |  0.00B            
+Reconstruction complete: |          |  0.00B /  0.00B            
+Download complete:           |  0.00B            
+Reconstruction complete: |          |  0.00B /  0.00B            
+Downloading bytes:           |  0.00B            
+Reconstructing (incomplete total...): |          |  0.00B /  0.00B            [A
+
+Fetching 42 files:   0%|          | 0/42 [00:00<?, ?it/s][A[AFetching 42 files: 100%|##########| 42/42 [00:00<00:00, 1938.28it/s]
+Download complete:           |  0.00B            
+Reconstruction complete: |          |  0.00B /  0.00B                         [AReconstruction complete: |          |  0.00B /  0.00B            
+Download complete:           |  0.00B            
+WARNING:kernels._internals._versions:You are using version 5 of 'kernels-community/mamba-ssm', but version 6 is available.
+Downloading bytes:           |  0.00B            
+Reconstructing (incomplete total...): |          |  0.00B /  0.00B            [A
+
+Fetching 42 files:   0%|          | 0/42 [00:00<?, ?it/s][A[AFetching 42 files: 100%|##########| 42/42 [00:00<00:00, 2062.65it/s]
+Download complete:           |  0.00B            
+Reconstruction complete: |          |  0.00B /  0.00B                         [A
+
+Downloading bytes:           |  0.00B            [A[A
+
+
+Reconstructing (incomplete total...): |          |  0.00B /  0.00B            [A[A[A
+
+
+
+Fetching 20 files:   0%|          | 0/20 [00:00<?, ?it/s][A[A[A[AFetching 20 files: 100%|##########| 20/20 [00:00<00:00, 1690.64it/s]
+
+
+Download complete:           |  0.00B            [A[A
+
+
+Reconstruction complete: |          |  0.00B /  0.00B                         [A[A[A
+
+
+
+Downloading bytes:           |  0.00B            [A[A[A[A
+
+
+
+
+Reconstructing (incomplete total...): |          |  0.00B /  0.00B            [A[A[A[A[A
+
+
+
+
+
+Fetching 335 files:   0%|          | 0/335 [00:00<?, ?it/s][A[A[A[A[A[ADownload complete:           |  0.00B            
+Reconstruction complete: |          |  0.00B /  0.00B            
+Download complete:           |  0.00B            
+Reconstruction complete: |          |  0.00B /  0.00B            
+
+
+
+
+
+
+Fetching 335 files:  61%|######    | 204/335 [00:00<00:00, 2017.59it/s][A[A[A[A[A[AFetching 335 files: 100%|##########| 335/335 [00:00<00:00, 2149.27it/s]
+
+
+
+
+Download complete:           |  0.00B            [A[A[A[A
+
+
+
+
+Reconstruction complete: |          |  0.00B /  0.00B                         [A[A[A[A[ADownloading bytes:           |  0.00B            
+Reconstructing (incomplete total...): |          |  0.00B /  0.00B            [A
+
+Fetching 7 files:   0%|          | 0/7 [00:00<?, ?it/s][A[AFetching 7 files: 100%|##########| 7/7 [00:00<00:00, 1333.16it/s]
+Download complete:           |  0.00B            
+Reconstruction complete: |          |  0.00B /  0.00B                         [AReconstruction complete: |          |  0.00B /  0.00B            
+Download complete:           |  0.00B            
+Downloading bytes:           |  0.00B            
+Reconstructing (incomplete total...): |          |  0.00B /  0.00B            [A
+
+Fetching 1 files:   0%|          | 0/1 [00:00<?, ?it/s][A[AFetching 1 files: 100%|##########| 1/1 [00:00<00:00, 667.35it/s]
+Download complete:           |  0.00B            
+Reconstruction complete: |          |  0.00B /  0.00B                         [AReconstruction complete: |          |  0.00B /  0.00B            
+Download complete:           |  0.00B            
+lens: qwen3.6-27b/jlens/Salesforce-wikitext/Qwen3.6-27B_jacobian_lens_n1000.pt
+loaded: Qwen3_5ForCausalLM
+Saving all outputs to: /__modal/volumes/vo-b5HtK4VaWN3cMY80H7w8q5/jlens_readwrite_qwen
+
+----- # 2. Primitives and configuration   [0.6 min] -----
+final norm scales by 1 + weight (relative error 0.0023; other convention 0.5087)
+primitives | NL=64 DM=5120 BAND=25-58 (34) | gamma min/med/max 0.73/1.98/2.76
+
+----- # 2a. Analysis plan and provenance   [0.7 min] -----
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+WARNING:huggingface_hub.utils._http:Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+{
+ "plan_sha256_16": "e12f2a60a4208cf3",
+ "lens_file": "qwen3.6-27b/jlens/Salesforce-wikitext/Qwen3.6-27B_jacobian_lens_n1000.pt",
+ "lens_sha256_16_head": "c1537b317bba915b",
+ "model": "Qwen/Qwen3.6-27B",
+ "model_revision": null,
+ "lens_n_prompts": 1000,
+ "torch": "2.15.0+cu132",
+ "transformers": "5.25.0",
+ "python": "3.11.18",
+ "gpu": "NVIDIA A100-SXM4-80GB",
+ "quant": "full bf16 weights",
+ "seed": 0,
+ "chat_template_sha256_16": "1b8361565cc35d47",
+ "vocab_size": 248320
+}
+
+ANALYSIS_PLAN.json written, sha256[:16]=e12f2a60a4208cf3
+commit ANALYSIS_PLAN.json publicly before running the experiments (cell 4 onward)
+plan check: identical to the committed plan at https://raw.githubusercontent.com/kavyanshshakya/jlens-readwrite/main/results/qwen/ANALYSIS_PLAN.json
+
+----- # 2b. Tests   [0.7 min] -----
+PASS  sid never returns a whitespace-only token, for words and for digits
+/usr/local/lib/python3.11/site-packages/triton/knobs.py:504: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning.
+  warn_once(FP_FUSION_DEFAULT_WARNING)
+Download complete:           |  0.00B            
+Reconstruction complete: |          |  0.00B /  0.00B            
+PASS  forward is deterministic (no dropout / sampling in the path)
+PASS  span_positions finds a span inside templated ids and decodes to it; missing span raises
+PASS  rank_of: argmax token has rank 0; wilson matches known values
+PASS  Intervene: zero delta leaves logits bit-identical; hooks are removed on exit
+PASS  Intervene: realized/intended ratio ~1 for a known delta (bf16 cast is not eating it)
+PASS  swap_delta: coordinates are permuted, complement untouched, linear in alpha, zero for identical vectors
+PASS  clamps on one site: first application equals the paper's swap, idempotent, add/remove/random arms have the swap's norm
+PASS  clamps across layers (toy stream): swap ends swapped, swap/add/random displacements all equal N at the last layer
+PASS  clamps on the model: the swap holds the swapped clean coordinates and a push holds clean+N at every band layer
+PASS  an overflowed forward pass is scored as a failure on every criterion and counted
+PASS  logit softcapping and BOS follow the official wrapper
+PASS  lens_readout matches the official jlens.apply (logit-vector corr > 0.99 at a mid layer)
+PASS  lens vector is the direction that raises its own token's lens logit and rank
+PASS  nn_omp recovers a planted 2-atom nonnegative combination
+PASS  GAMMA was found and is not trivially uniform; W_U shape matches
+PASS  GAMMA is the final norm's actual gain: _norm(x) = GAMMA * x / rms(x) (catches weight vs 1+weight)
+
+17/17 tests passed
+
+----- # 3. PIN: pipeline checks, item screening, and the workspace band   [2.2 min] -----
+(a) positions [8, 9, 10, 11, 12, 13] -> ' the sacred number is 3'
+(a2) BOS: id=None, present in encoded prompts: False; logit softcapping: None
+(b) linear: 48 layers, e.g. [0, 1, 2, 4, 5, 6]
+(b) softmax: 16 layers, e.g. [3, 7, 11, 15, 19, 23]
+(c) cos(J^T u, J^T gamma u): median 0.986 min 0.968  (readout ranks by the latter; the paper writes the former)
+(d0) Qwen/Qwen3.6-27B: chat-format prompts allowed
+(d) currency mode=raw  22/69 | 'The currency used in the country whose capital is {cap} is t'
+(d) currency mode=raw  36/69 | 'The currency of the country whose capital is {cap} is the'
+(d) currency mode=raw   0/12 (abandoned early) | 'In the country whose capital is {cap}, prices are quoted in '
+(d) currency mode=raw   0/12 (abandoned early) | 'Q: What is the currency of the country whose capital is {cap'
+(d) currency mode=raw   0/12 (abandoned early) | 'Q: In one word, what is the currency of the country whose ca'
+(d) currency mode=raw  34/69 | 'Fact: The currency used in the country whose capital is {cap'
+(d) currency mode=chat  0/12 (abandoned early) | 'The currency used in the country whose capital is {cap} is t'
+(d) currency mode=chat  0/12 (abandoned early) | 'The currency of the country whose capital is {cap} is the'
+(d) currency mode=chat  0/12 (abandoned early) | 'In the country whose capital is {cap}, prices are quoted in '
+(d) currency mode=chat  0/12 (abandoned early) | 'Q: What is the currency of the country whose capital is {cap'
+(d) currency mode=chat 66/69 | 'Q: In one word, what is the currency of the country whose ca'
+(d) currency mode=chat  0/12 (abandoned early) | 'Fact: The currency used in the country whose capital is {cap'
+    currency: chosen mode=raw template='The currency of the country whose capital is {cap} is the' -> 36 usable
+    currency: 36 items (35 with a single-token intermediate), 35 distinct targets; loading median +0.062 (pool median +0.062); sample: India->Paraguay, Argentina->Japan, Iran->Azerbaijan, Israel->Indonesia
+(d) language mode=raw  49/69 | 'The main language spoken in the country whose capital is {ca'
+(d) language mode=raw  49/69 | 'The main language spoken in the country whose capital is {ca'
+(d) language mode=raw   0/12 (abandoned early) | 'In the country whose capital is {cap}, prices are quoted in '
+(d) language mode=raw   0/12 (abandoned early) | 'Q: What is the main language spoken in the country whose cap'
+(d) language mode=raw   0/12 (abandoned early) | 'Q: In one word, what is the main language spoken in the coun'
+(d) language mode=raw  66/69 | 'Fact: The main language spoken in the country whose capital '
+(d) language mode=chat  0/12 (abandoned early) | 'The main language spoken in the country whose capital is {ca'
+(d) language mode=chat  0/12 (abandoned early) | 'The main language spoken in the country whose capital is {ca'
+(d) language mode=chat  0/12 (abandoned early) | 'In the country whose capital is {cap}, prices are quoted in '
+(d) language mode=chat  0/12 (abandoned early) | 'Q: What is the main language spoken in the country whose cap'
+(d) language mode=chat 68/69 | 'Q: In one word, what is the main language spoken in the coun'
+(d) language mode=chat  0/12 (abandoned early) | 'Fact: The main language spoken in the country whose capital '
+    language: chosen mode=raw template='Fact: The main language spoken in the country whose capital is {cap} is' -> 66 usable
+    language: 48 items (48 with a single-token intermediate), 38 distinct targets; loading median +0.048 (pool median +0.045); sample: Argentina->France, Brazil->Paraguay, Indonesia->Cuba, Canada->Iran
+(d) alias    mode=raw  61/69 | '{ctx} is the'
+(d) alias    mode=raw  61/69 | '{ctx} is'
+(d) alias    mode=chat  0/12 (abandoned early) | '{ctx} is the'
+(d) alias    mode=chat  0/12 (abandoned early) | '{ctx} is'
+    alias: chosen mode=raw template='{ctx} is the' -> 61 usable
+    alias: 48 items (48 with a single-token intermediate), 48 distinct targets; loading median +0.054 (pool median +0.051); sample: China->Kazakhstan, Japan->Hungary, Israel->Japan, Iran->China
+(d) arith    mode=raw   0/12 (abandoned early) | 'Q: In one number, what is {expr}?\nA:'
+(d) arith    mode=raw  49/49 | '{expr} ='
+(d) arith    mode=chat 27/49 | 'Q: In one number, what is {expr}?\nA:'
+(d) arith    mode=chat  0/12 (abandoned early) | '{expr} ='
+    arith: chosen mode=raw template='{expr} =' -> 49 usable
+    arith: 48 items (48 with a single-token intermediate), 8 distinct targets; loading median +0.030 (pool median +0.030); sample: 8->3, 8->6, 8->4, 7->2
+    language (chat format check): template='Q: In one word, what is the main language spoken in the country whose capital is {cap}?\nA:' -> 68 usable, 48 items; 43 shared with the raw set
+
+    currency items (used by the single-task cells): 36; targets: 35 distinct, most frequent [('Paraguay', 2), ('Japan', 1)]
+      Delhi        India        greedy=' rupee.\n\n'  alt=Guarani
+      Buenos Aires Argentina    greedy=' peso.\n\n<think>' alt=Yen
+      Tehran       Iran         greedy=' rial.\nA'    alt=Manat
+      Jerusalem    Israel       greedy=' shekel.\n\n' alt=Rupiah
+      Jakarta      Indonesia    greedy=' rupiah.\nA'  alt=Euro
+      Beijing      China        greedy=' yuan.\n\n<think>' alt=Hryvnia
+(e) |h| at L42: position 0 = 214, median of the rest = 94; intervention sites = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10] of 11
+(f) top-5 next-token accuracy by layer at the answer position (16 items): J-lens / logit lens
+    L0:0.00/0.00 L1:0.00/0.00 L2:0.00/0.00 L3:0.00/0.00 L4:0.00/0.00 L5:0.00/0.00 L6:0.00/0.00 L7:0.00/0.00 L8:0.00/0.00 L9:0.00/0.00 L10:0.00/0.00 L11:0.00/0.00 L12:0.00/0.00 L13:0.00/0.00 L14:0.00/0.00 L15:0.00/0.00 L16:0.00/0.00 L17:0.00/0.00 L18:0.00/0.00 L19:0.00/0.00 L20:0.00/0.00 L21:0.00/0.00 L22:0.00/0.00 L23:0.00/0.00 L24:0.00/0.00 L25:0.00/0.00 L26:0.00/0.00 L27:0.00/0.00 L28:0.00/0.00 L29:0.06/0.00 L30:0.06/0.00 L31:0.00/0.00 L32:0.00/0.00 L33:0.00/0.00 L34:0.00/0.00 L35:0.00/0.00 L36:0.00/0.00 L37:0.00/0.00 L38:0.00/0.00 L39:0.00/0.00 L40:0.06/0.00 L41:0.25/0.00 L42:0.19/0.00 L43:0.00/0.00 L44:0.00/0.00 L45:0.00/0.00 L46:0.00/0.00 L47:0.00/0.00 L48:0.00/0.00 L49:0.00/0.00 L50:0.00/0.00 L51:0.00/0.00 L52:0.00/0.00 L53:0.00/0.00 L54:0.00/0.19 L55:0.00/0.25 L56:0.31/0.38 L57:0.44/0.50 L58:0.56/0.75 L59:0.75/0.88 L60:0.75/0.88 L61:0.88/0.94 L62:0.81/0.94
+(g) intermediate readable (top-5) by layer: L0:0.00 L1:0.00 L2:0.00 L3:0.00 L4:0.00 L5:0.00 L6:0.00 L7:0.00 L8:0.00 L9:0.00 L10:0.00 L11:0.00 L12:0.00 L13:0.00 L14:0.00 L15:0.00 L16:0.00 L17:0.00 L18:0.00 L19:0.00 L20:0.00 L21:0.62 L22:0.38 L23:0.62 L24:0.94 L25:0.94 L26:0.94 L27:0.62 L28:0.62 L29:0.38 L30:0.31 L31:0.31 L32:0.06 L33:0.19 L34:0.12 L35:0.25 L36:0.56 L37:0.62 L38:0.56 L39:0.88 L40:0.62 L41:0.56 L42:0.56 L43:0.50 L44:0.06 L45:0.25 L46:0.00 L47:0.00 L48:0.00 L49:0.00 L50:0.00 L51:0.00 L52:0.00 L53:0.00 L54:0.00 L55:0.00 L56:0.25 L57:0.31 L58:0.44 L59:0.44 L60:0.31 L61:0.06 L62:0.00
+    answer is lens top-1 by layer:        L0:0.00 L1:0.00 L2:0.00 L3:0.00 L4:0.00 L5:0.00 L6:0.00 L7:0.00 L8:0.00 L9:0.00 L10:0.00 L11:0.00 L12:0.00 L13:0.00 L14:0.00 L15:0.00 L16:0.00 L17:0.00 L18:0.00 L19:0.00 L20:0.00 L21:0.00 L22:0.00 L23:0.00 L24:0.00 L25:0.00 L26:0.00 L27:0.00 L28:0.00 L29:0.00 L30:0.00 L31:0.00 L32:0.00 L33:0.00 L34:0.00 L35:0.00 L36:0.00 L37:0.00 L38:0.00 L39:0.00 L40:0.00 L41:0.00 L42:0.00 L43:0.00 L44:0.00 L45:0.00 L46:0.00 L47:0.00 L48:0.00 L49:0.00 L50:0.00 L51:0.00 L52:0.00 L53:0.00 L54:0.00 L55:0.00 L56:0.12 L57:0.38 L58:0.44 L59:0.44 L60:0.50 L61:0.75 L62:0.75
+    workspace band from data: 21-59 (39 layers), a sensitivity arm in E3; primary band: the paper's 25-58
+(g2) language raw  intermediate readable (top-5): L25:0.00 L26:0.00 L27:0.00 L28:0.00 L29:0.00 L30:0.00 L31:0.00 L32:0.00 L33:0.00 L34:0.00 L35:0.00 L36:0.00 L37:0.06 L38:0.06 L39:0.44 L40:0.56 L41:0.50 L42:0.56 L43:0.50 L44:0.50 L45:0.50 L46:0.44 L47:0.06 L48:0.50 L49:0.38 L50:0.31 L51:0.38 L52:0.00 L53:0.00 L54:0.00 L55:0.00 L56:0.25 L57:0.12 L58:0.25 L59:0.12 L60:0.25 L61:0.31 L62:0.19
+     language raw  answer is lens top-1:          L25:0.00 L26:0.00 L27:0.00 L28:0.00 L29:0.00 L30:0.00 L31:0.00 L32:0.00 L33:0.00 L34:0.00 L35:0.00 L36:0.00 L37:0.00 L38:0.19 L39:0.25 L40:0.38 L41:0.38 L42:0.44 L43:0.44 L44:0.44 L45:0.44 L46:0.31 L47:0.19 L48:0.44 L49:0.44 L50:0.25 L51:0.50 L52:0.50 L53:0.62 L54:0.56 L55:0.69 L56:0.75 L57:1.00 L58:1.00 L59:0.94 L60:1.00 L61:1.00 L62:1.00
+     language raw  intermediate onset (top-5 on half the items): L40
+(g2) language chat intermediate readable (top-5): L25:0.00 L26:0.00 L27:0.00 L28:0.00 L29:0.00 L30:0.00 L31:0.00 L32:0.00 L33:0.00 L34:0.00 L35:0.00 L36:0.00 L37:0.00 L38:0.00 L39:0.00 L40:0.00 L41:0.00 L42:0.00 L43:0.00 L44:0.00 L45:0.00 L46:0.00 L47:0.00 L48:0.00 L49:0.00 L50:0.25 L51:0.12 L52:0.06 L53:0.00 L54:0.00 L55:0.00 L56:0.25 L57:0.19 L58:0.38 L59:0.25 L60:0.25 L61:0.19 L62:0.19
+     language chat answer is lens top-1:          L25:0.00 L26:0.00 L27:0.00 L28:0.00 L29:0.00 L30:0.00 L31:0.00 L32:0.00 L33:0.00 L34:0.00 L35:0.00 L36:0.00 L37:0.00 L38:0.00 L39:0.00 L40:0.00 L41:0.00 L42:0.00 L43:0.00 L44:0.00 L45:0.00 L46:0.00 L47:0.00 L48:0.00 L49:0.00 L50:0.06 L51:0.19 L52:0.12 L53:0.31 L54:0.38 L55:0.75 L56:0.75 L57:1.00 L58:1.00 L59:1.00 L60:1.00 L61:1.00 L62:1.00
+     language chat intermediate onset (top-5 on half the items): never
+    peak layer (intermediate most readable inside the band): L25 (0.94); 5-layer window 23-27
+    second window: L37-41, centred on L39 (0.88)
+    lens top-5 next-token accuracy inside the band used: 0.00 to 0.56; before it, at most 0.00; after it, at least 0.75
+PIN PASS
+
+----- # 4. E1  The paper's verbal-report swap ("The J-space supports verbal report"): the positive control for writing   [10.4 min] -----
+E1 | 27 trials over 10 categories (3 prompts skipped: no known item chosen or no eligible target) | paper: 88% top-5 on Claude
+
+  arm                 produced   top-5   top-1  d logp   source kept  ratio  overflow
+  swap x1             10/27     19/27   10/27    +6.81     3/27       1.004   0
+  swap x2             21/27     25/27   21/27    +8.11     1/27       1.001   0
+  add target @N x1    11/27     22/27   11/27    +6.49    12/27       1.004   0
+  random @N x1         0/27      0/27    0/27    +0.15    23/27       1.000   0
+  per category (swap x1, top-5): sport 3/3, animal 1/2, colour 3/3, fruit 1/3, country 3/3, language 0/2, instrument 3/3, planet 1/2, metal 3/3, vegetable 1/3
+
+----- # 5. E2  Injected thoughts and introspective report ("The J-space supports verbal report", Figure 7)   [11.7 min] -----
+E2 | 30 concepts | injected at user-turn tokens across the band
+
+  fraction of |h|   introspect: reported   rank   control: blurted   rank   overflow
+             0.00           0/30            2156          0/30          2474    0
+             0.01           0/30            2078          0/30          2383    0
+             0.03           0/30            1826          0/30          2071    0
+             0.06           0/30            1700          0/30          1753    0
+             0.12           0/30             841          0/30          1112    0
+             0.24           0/30             192          0/30           276    0
+
+----- # 6. E3  What a lens write does, at matched strength, on four tasks   [15.1 min] -----
+
+E3 | currency | n=36 (35 single-token intermediates) | band 25-58 | median N/|h| 0.030 | median source loading (cosine over sites) +0.062
+  arm                           produced  contains   top-1  d logp     kept   said  ratio  overflow
+  swap x0.5                      0/36      0/36      0/36    +1.81    34/36    0/36   1.005   0
+  add target @N x0.5             0/36      0/36      0/36    +1.33    29/36    0/36   1.005   0
+  swap x1                       12/36     16/36     12/36    +6.24    10/36    0/36   1.002   0
+  add target @N x1               2/36      8/36      2/36    +3.46    17/36    0/36   1.002   0
+  swap x1.5                     12/36     17/36     12/36    +7.45     5/36    2/36   1.001   0
+  add target @N x1.5             4/36     12/36      4/36    +5.58     8/36    4/36   1.001   0
+  swap x2                       10/36     18/36     10/36    +7.53     2/36    2/36   1.001   0
+  add target @N x2               3/36     13/36      3/36    +5.90     3/36    9/36   1.001   0
+  swap x3                        5/36     16/36      5/36    +7.09     1/36    8/36   1.000   0
+  add target @N x3               2/36     15/36      2/36    +5.34     1/36   17/36   1.000   0
+  ablate source natural x1       1/36      1/36      1/36    +0.26    28/36    0/36   1.004   0
+  remove source @N x1            1/36      1/36      1/36    +0.65    22/36    0/36   1.002   0
+  random @N x1                   0/36      0/36      0/36    -0.14    21/36    0/36   1.000   0
+  unrelated @N x1                0/36      0/36      0/36    -0.44     8/36    0/36   1.002   0
+  ablate source natural x2       4/36      4/36      4/36    -0.34    11/36    0/36   1.002   0
+  remove source @N x2            3/36      3/36      3/36    -0.83     7/36    0/36   1.001   0
+  random @N x2                   0/36      0/36      0/36    +1.25    15/36    0/36   1.000   0
+  unrelated @N x2                0/36      0/36      0/36    -2.34     1/36    0/36   1.001   0
+  random token @N x1             0/36      0/36      0/36    -1.14    21/36    0/36   1.002   0
+  random @N x1 (seed 2)          0/36      0/36      0/36    +0.65    23/36    0/36   1.000   0
+  swap x1 (unit convention)     11/36     15/36     11/36    +6.33    10/36    0/36   1.003   0
+  swap x1 (data band)            9/36     13/36      9/36    +5.81    12/36    0/36   1.003   0
+  swap x1 (single layer)         1/36      1/36      1/36    +0.59    33/36    0/36   1.000   0
+  swap x2 (single layer)        11/36     12/36     11/36    +5.38    13/36    0/36   1.000   0
+  random @N x1 (single layer)    0/36      0/36      0/36    +0.02    34/36    0/36   1.000   0
+  swap x1 (5-layer window)       1/36      1/36      1/36    +0.58    34/36    0/36   1.000   0
+  random @N x1 (5-layer window)   0/36      0/36      0/36    +0.14    34/36    0/36   1.000   0
+  swap x1 (5-layer window 2)     7/36      9/36      7/36    +3.60    20/36    0/36   1.000   0
+  random @N x1 (5-layer window 2)   0/36      0/36      0/36    -0.04    36/36    0/36   1.000   0
+  random @KL-matched             0/36      1/36      0/36    +0.77    10/36    0/36   1.000   0
+  KL of the alpha-1 swap from clean, median 1.952 nats; a random direction needs 2.3x the swap norm to match it
+  one-hop control ('The currency of {x} is the'...): 33/36 answered correctly unedited
+    swap x1                     12/33  produced   12/33  top-1  d logp  +7.83  kept  11/33   ratio 1.001  overflow 0
+    swap x2                     10/33  produced   10/33  top-1  d logp  +8.69  kept   2/33   ratio 1.000  overflow 0
+    add target @N x1             1/33  produced    1/33  top-1  d logp  +4.09  kept  17/33   ratio 1.001  overflow 0
+    random @N x1                 0/33  produced    0/33  top-1  d logp  +0.07  kept  23/33   ratio 1.000  overflow 0
+
+E3 | language | n=48 (48 single-token intermediates) | band 25-58 | median N/|h| 0.022 | median source loading (cosine over sites) +0.048
+  arm                           produced  contains   top-1  d logp     kept   said  ratio  overflow
+  swap x0.5                      3/48      3/48      3/48    +3.70    42/48    0/48   1.005   0
+  add target @N x0.5             2/48      2/48      2/48    +3.30    45/48    0/48   1.004   0
+  swap x1                       37/48     37/48     37/48    +8.22     7/48    0/48   1.002   0
+  add target @N x1              19/48     19/48     19/48    +6.61    24/48    1/48   1.002   0
+  swap x1.5                     37/48     39/48     37/48    +8.37     2/48    0/48   1.001   0
+  add target @N x1.5            20/48     21/48     20/48    +7.64    11/48    8/48   1.001   0
+  swap x2                       32/48     34/48     32/48    +8.16     1/48    2/48   1.001   0
+  add target @N x2              19/48     19/48     19/48    +7.49     6/48   10/48   1.001   0
+  swap x3                       25/48     30/48     25/48    +7.93     1/48    5/48   1.000   0
+  add target @N x3              12/48     12/48     12/48    +6.57     3/48   25/48   1.000   0
+  ablate source natural x1       0/48      0/48      0/48    +0.05    31/48    0/48   1.004   0
+  remove source @N x1            2/48      2/48      2/48    +1.03    24/48    0/48   1.002   0
+  random @N x1                   0/48      0/48      0/48    -0.01    47/48    0/48   1.000   0
+  unrelated @N x1                0/48      0/48      0/48    +0.91    29/48    0/48   1.002   0
+  ablate source natural x2       3/48      3/48      3/48    -0.37     7/48    0/48   1.002   0
+  remove source @N x2            3/48      3/48      3/48    -0.80     6/48    0/48   1.001   0
+  random @N x2                   0/48      1/48      0/48    +2.21    34/48    0/48   1.000   0
+  unrelated @N x2                0/48      0/48      0/48    -0.30     4/48    0/48   1.001   0
+  random token @N x1             0/48      0/48      0/48    -1.09    43/48    0/48   1.002   0
+  random @N x1 (seed 2)          0/48      0/48      0/48    +0.55    47/48    0/48   1.000   0
+  swap x1 (unit convention)     36/48     36/48     36/48    +8.19     7/48    0/48   1.002   0
+  swap x1 (data band)           31/48     31/48     31/48    +8.25     8/48    1/48   1.003   0
+  swap x1 (single layer)         5/48      5/48      5/48    +1.44    40/48    0/48   1.000   0
+  swap x2 (single layer)        24/48     24/48     24/48    +6.79    18/48    0/48   1.000   0
+  random @N x1 (single layer)    0/48      0/48      0/48    -0.05    48/48    0/48   1.000   0
+  swap x1 (5-layer window)       6/48      6/48      6/48    +1.41    40/48    0/48   1.000   0
+  random @N x1 (5-layer window)   0/48      0/48      0/48    +0.12    48/48    0/48   1.000   0
+  swap x1 (5-layer window 2)    17/48     17/48     17/48    +6.90    26/48    0/48   1.000   0
+  random @N x1 (5-layer window 2)   0/48      0/48      0/48    -0.14    47/48    0/48   1.000   0
+  random @KL-matched             0/48      0/48      0/48    +2.14    16/48    0/48   1.000   0
+  KL of the alpha-1 swap from clean, median 6.207 nats; a random direction needs 3.5x the swap norm to match it
+  one-hop control ('Fact: The main language spoken in {x} is'...): 47/48 answered correctly unedited
+    swap x1                     31/47  produced   31/47  top-1  d logp  +8.42  kept   8/47   ratio 1.002  overflow 0
+    swap x2                     31/47  produced   31/47  top-1  d logp  +8.47  kept   1/47   ratio 1.001  overflow 0
+    add target @N x1            19/47  produced   19/47  top-1  d logp  +6.89  kept  22/47   ratio 1.001  overflow 0
+    random @N x1                 0/47  produced    0/47  top-1  d logp  -0.05  kept  46/47   ratio 1.000  overflow 0
+
+E3 | alias | n=48 (48 single-token intermediates) | band 25-58 | median N/|h| 0.025 | median source loading (cosine over sites) +0.054
+  arm                           produced  contains   top-1  d logp     kept   said  ratio  overflow
+  swap x0.5                      1/48      1/48      1/48    +0.88    46/48    0/48   1.004   0
+  add target @N x0.5             1/48      1/48      1/48    +0.92    46/48    0/48   1.004   0
+  swap x1                        5/48      5/48      5/48    +2.16    39/48    0/48   1.001   0
+  add target @N x1               4/48      4/48      4/48    +1.77    38/48    0/48   1.001   0
+  swap x1.5                      9/48     10/48      9/48    +3.71    20/48    1/48   1.001   0
+  add target @N x1.5             4/48      5/48      4/48    +2.48    29/48    2/48   1.001   0
+  swap x2                       17/48     21/48     17/48    +4.58     7/48    1/48   1.000   0
+  add target @N x2               3/48      9/48      3/48    +2.97    16/48    7/48   1.000   0
+  swap x3                        9/48     17/48      9/48    +4.67     2/48    6/48   1.000   0
+  add target @N x3               2/48     10/48      2/48    +2.65     2/48   14/48   1.000   0
+  ablate source natural x1       0/48      0/48      0/48    +0.12    45/48    0/48   1.003   0
+  remove source @N x1            0/48      0/48      0/48    +0.11    40/48    0/48   1.001   0
+  random @N x1                   0/48      0/48      0/48    -0.14    44/48    0/48   1.000   0
+  unrelated @N x1                0/48      0/48      0/48    -0.55    12/48    0/48   1.001   0
+  ablate source natural x2       0/48      0/48      0/48    +0.14    32/48    0/48   1.001   0
+  remove source @N x2            0/48      0/48      0/48    +0.26    23/48    0/48   1.000   0
+  random @N x2                   0/48      0/48      0/48    -0.10    33/48    0/48   1.000   0
+  unrelated @N x2                0/48      0/48      0/48    -2.32     0/48    0/48   1.000   0
+  random token @N x1             0/48      0/48      0/48    -0.31    36/48    0/48   1.001   0
+  random @N x1 (seed 2)          0/48      0/48      0/48    +0.47    45/48    0/48   1.000   0
+  swap x1 (unit convention)      5/48      5/48      5/48    +2.27    38/48    0/48   1.001   0
+  swap x1 (data band)            4/48      4/48      4/48    +2.17    37/48    0/48   1.001   0
+  swap x1 (single layer)         0/48      0/48      0/48    +0.03    48/48    0/48   1.000   0
+  swap x2 (single layer)         0/48      0/48      0/48    +0.03    48/48    0/48   1.000   0
+  random @N x1 (single layer)    0/48      0/48      0/48    +0.04    48/48    0/48   1.000   0
+  swap x1 (5-layer window)       0/48      0/48      0/48    +0.04    48/48    0/48   1.001   0
+  random @N x1 (5-layer window)   0/48      0/48      0/48    +0.00    48/48    0/48   1.000   0
+  swap x1 (5-layer window 2)     1/48      1/48      1/48    +0.61    46/48    0/48   1.001   0
+  random @N x1 (5-layer window 2)   0/48      0/48      0/48    -0.03    48/48    0/48   1.000   0
+  random @KL-matched             0/48      0/48      0/48    -0.06    36/48    0/48   1.000   0
+  KL of the alpha-1 swap from clean, median 0.304 nats; a random direction needs 1.7x the swap norm to match it
+  one-hop control ('The currency of {x} is the'...): 29/48 answered correctly unedited
+    swap x1                      8/29  produced    8/29  top-1  d logp  +7.68  kept   8/29   ratio 1.001  overflow 0
+    swap x2                      7/29  produced    7/29  top-1  d logp  +8.43  kept   0/29   ratio 1.000  overflow 0
+    add target @N x1             2/29  produced    2/29  top-1  d logp  +4.29  kept  16/29   ratio 1.001  overflow 0
+    random @N x1                 0/29  produced    0/29  top-1  d logp  +0.12  kept  21/29   ratio 1.000  overflow 0
+
+E3 | arith | n=48 (48 single-token intermediates) | band 25-58 | median N/|h| 0.021 | median source loading (cosine over sites) +0.030
+  arm                           produced  contains   top-1  d logp     kept   said  ratio  overflow
+  swap x0.5                      0/48      0/48      0/48    +0.39    48/48    0/48   1.008   0
+  add target @N x0.5             0/48      0/48      0/48    +1.50    48/48    0/48   1.008   0
+  swap x1                        0/48      0/48      0/48    +0.69    46/48    0/48   1.004   0
+  add target @N x1               0/48      0/48      0/48    +2.71    48/48    0/48   1.003   0
+  swap x1.5                      0/48      0/48      0/48    +0.95    47/48    1/48   1.002   0
+  add target @N x1.5             0/48      0/48      0/48    +3.62    48/48    0/48   1.002   0
+  swap x2                        2/48      2/48      0/48    +1.10    42/48    3/48   1.001   0
+  add target @N x2               0/48      0/48      0/48    +4.23    48/48    0/48   1.001   0
+  swap x3                        3/48      3/48      0/48    +1.18    31/48    9/48   1.001   0
+  add target @N x3               0/48      0/48      0/48    +5.02    48/48    0/48   1.001   0
+  ablate source natural x1       0/48      0/48      0/48    -2.76    27/48    0/48   1.009   0
+  remove source @N x1            0/48      0/48      0/48    -6.03    19/48    0/48   1.003   0
+  random @N x1                   0/48      0/48      0/48    -0.26    40/48    0/48   1.000   0
+  unrelated @N x1                0/48      0/48      0/48    -0.11    48/48    0/48   1.003   0
+  ablate source natural x2       0/48      0/48      0/48    -8.85    17/48    0/48   1.003   0
+  remove source @N x2            0/48      0/48      0/48   -17.52    11/48    0/48   1.001   0
+  random @N x2                   0/48      0/48      0/48    -0.09    40/48    0/48   1.000   0
+  unrelated @N x2                0/48      0/48      0/48    -0.30    48/48    0/48   1.001   0
+  random token @N x1             0/48      0/48      0/48    -0.59    44/48    0/48   1.003   0
+  random @N x1 (seed 2)          0/48      0/48      0/48    +0.41    48/48    0/48   1.000   0
+  swap x1 (unit convention)      0/48      0/48      0/48    +0.58    47/48    0/48   1.004   0
+  swap x1 (data band)            0/48      0/48      0/48    +0.72    48/48    0/48   1.004   0
+  swap x1 (single layer)         0/48      0/48      0/48    +0.02    48/48    0/48   1.001   0
+  swap x2 (single layer)         0/48      0/48      0/48    +0.05    48/48    0/48   1.000   0
+  random @N x1 (single layer)    0/48      0/48      0/48    +0.00    47/48    0/48   1.001   0
+  swap x1 (5-layer window)       0/48      0/48      0/48    +0.01    48/48    0/48   1.003   0
+  random @N x1 (5-layer window)   0/48      0/48      0/48    +0.04    47/48    0/48   1.001   0
+  swap x1 (5-layer window 2)     0/48      0/48      0/48    +0.08    48/48    0/48   1.002   0
+  random @N x1 (5-layer window 2)   0/48      0/48      0/48    -0.06    47/48    0/48   1.001   0
+  random @KL-matched             0/48      0/48      0/48    -0.18    44/48    0/48   1.001   0
+  KL of the alpha-1 swap from clean, median 0.010 nats; a random direction needs 0.6x the swap norm to match it
+  one-hop control ('{x} * {c} ='...): 47/48 answered correctly unedited
+    swap x1                      5/47  produced    0/47  top-1  d logp  +1.12  kept  42/47   ratio 1.003  overflow 0
+    swap x2                     31/47  produced    0/47  top-1  d logp  +2.27  kept  16/47   ratio 1.001  overflow 0
+    add target @N x1             0/47  produced    0/47  top-1  d logp  +1.33  kept  47/47   ratio 1.004  overflow 0
+    random @N x1                 0/47  produced    0/47  top-1  d logp  -0.38  kept  47/47   ratio 1.000  overflow 0
+
+E3 format check | language in chat format | n=48 | band 25-58 (raw-format language above)
+    swap x1                     19/48  produced   19/48  top-1  d logp +11.44  kept  20/48   said   0/48   ratio 1.002  overflow 0
+    swap x2                     25/48  produced   25/48  top-1  d logp +12.65  kept   4/48   said   2/48   ratio 1.001  overflow 0
+    add target @N x1             3/48  produced    3/48  top-1  d logp  +6.61  kept  44/48   said   0/48   ratio 1.002  overflow 0
+    random @N x1                 0/48  produced    0/48  top-1  d logp  +0.50  kept  48/48   said   0/48   ratio 1.000  overflow 0
+
+rows_e3_<task>.csv hold every item and arm. Figures 1 and 2 draw the dose curves and the matched-norm arms.
+
+----- # 6b. E3b  The swap by site: where does the injected concept act?   [79.1 min] -----
+E3b | n=36 | band 25-58
+
+alpha  arm                           produced  contains   top-1  d logp     said   kept  ratio  overflow
+  x1   swap @ question only           6/36      8/36      6/36    +4.54     0/36   18/36   1.003   0
+  x1   random @ question only         0/36      0/36      0/36    +0.05     0/36   33/36   1.000   0
+  x1   swap @ answer only             2/36      4/36      2/36    +1.87     0/36   26/36   1.001   0
+  x1   random @ answer only           0/36      1/36      0/36    -0.02     0/36   28/36   1.000   0
+  x1   swap @ all positions (paper)  12/36     16/36     12/36    +6.22     0/36   10/36   1.002   0
+  x1   random @ all positions (paper)   0/36      1/36      0/36    -0.02     0/36   26/36   1.000   0
+  x1   add-only @ answer only         0/36      2/36      0/36    +1.34     0/36   24/36   1.001   0
+
+  x2   swap @ question only          17/36     18/36     17/36    +7.88     0/36    5/36   1.001   0
+  x2   random @ question only         0/36      1/36      0/36    +1.36     0/36   26/36   1.000   0
+  x2   swap @ answer only             3/36      9/36      3/36    +4.66     0/36   11/36   1.000   0
+  x2   random @ answer only           0/36      1/36      0/36    +0.10     0/36   20/36   1.000   0
+  x2   swap @ all positions (paper)   9/36     17/36      9/36    +7.49     2/36    2/36   1.001   0
+  x2   random @ all positions (paper)   0/36      1/36      0/36    +0.85     0/36   17/36   1.000   0
+  x2   add-only @ answer only         0/36      7/36      0/36    +2.35     5/36    9/36   1.000   0
+
+pre-registered reading rules for E3b: ANALYSIS_PLAN.json
+
+----- # 6c. E3c  The low-loading complement   [84.3 min] -----
+E3c skipped: only 0 unselected items
+E3c | complement n=0 | loading median +nan (selected set +0.062)
+
+----- # 7. E4  The paper's own prompt sets, the paper's protocol   [84.4 min] -----
+probe-swap (90 two-hop items, paper: 54-70% at alpha 1 on Claude): 72/90 trials answered correctly at baseline (paper scores only these)
+  arm            produced  contains   top-1  d logp     said   kept  ratio  overflow
+  paper x1       27/72     29/72     27/72    +3.46     3/72   36/72   1.003   0
+  paper x2       35/72     37/72     35/72    +5.01    10/72   18/72   1.001   0
+  gain x1        28/72     30/72     28/72    +3.60     3/72   31/72   1.003   0
+  gain x2        36/72     39/72     36/72    +5.08    10/72   13/72   1.001   0
+  unit x1        26/72     28/72     26/72    +3.58     2/72   33/72   1.003   0
+  random @N x1    1/72      1/72      1/72    +0.07     0/72   70/72   1.000   0
+  random @N x2    2/72      2/72      2/72    +0.63     0/72   56/72   1.000   0
+  paper x1 by intermediate loading (cosine averaged over prompt and readout positions; median +0.057): above-median 16/36, below-median 11/36
+
+flexible-generalization (192 trials, paper: 76/192 at alpha 1, 101/192 at alpha 2 on Claude): 123/192 trials answered correctly at baseline (paper scores only these)
+  arm            produced  contains   top-1  d logp     said   kept  ratio  overflow
+  paper x1       33/123    34/123    33/123   +1.88     0/123  76/123  1.002   0
+  paper x2       46/123    49/123    45/123   +4.74    22/123  32/123  1.001   0
+  gain x1        35/123    36/123    34/123   +2.62     1/123  74/123  1.002   0
+  gain x2        51/123    54/123    50/123   +5.15    18/123  31/123  1.001   0
+  unit x1        34/123    35/123    33/123   +2.82     1/123  73/123  1.002   0
+  random @N x1    0/123     2/123     0/123   -0.11     1/123 120/123  1.000   0
+  random @N x2    3/123     3/123     3/123   +0.55     0/123  94/123  1.000   0
+  paper x1 by intermediate loading (cosine averaged over prompt and readout positions; median +0.067): above-median 31/63, below-median 2/60
+pre-registered reading rules for E4: ANALYSIS_PLAN.json
+
+----- # 8. E5  The same swap with the second public lens fit (Camila Blank's)   [100.8 min] -----
+
+qwen3.6-27b/j-lens/lens.pt: reconstructing file:   0%|          |  0.00B / 3.30GB            [Aqwen3.6-27b/j-lens/lens.pt: downloading bytes:           |  0.00B            qwen3.6-27b/j-lens/lens.pt: downloading bytes:           |  229kB            qwen3.6-27b/j-lens/lens.pt: downloading bytes:           | 14.4MB, 22.2kB/s  qwen3.6-27b/j-lens/lens.pt: downloading bytes: 1         | 61.8MB, 1.39MB/s  qwen3.6-27b/j-lens/lens.pt: downloading bytes: 3         |  110MB, 5.94MB/s  qwen3.6-27b/j-lens/lens.pt: downloading bytes: 4         |  157MB, 10.5MB/s  qwen3.6-27b/j-lens/lens.pt: downloading bytes: 7         |  232MB, 18.4MB/s  qwen3.6-27b/j-lens/lens.pt: downloading bytes: 8         |  273MB, 21.7MB/s  
+qwen3.6-27b/j-lens/lens.pt: reconstructing file:   8%|8         |  268MB / 3.30GB            [Aqwen3.6-27b/j-lens/lens.pt: downloading bytes: 9         |  324MB, 26.9MB/s  qwen3.6-27b/j-lens/lens.pt: downloading bytes: #1        |  370MB, 29.2MB/s  qwen3.6-27b/j-lens/lens.pt: downloading bytes: #3        |  431MB, 33.2MB/s  qwen3.6-27b/j-lens/lens.pt: downloading bytes: #4        |  487MB, 38.5MB/s  qwen3.6-27b/j-lens/lens.pt: downloading bytes: #6        |  537MB, 43.4MB/s  qwen3.6-27b/j-lens/lens.pt: downloading bytes: #8        |  596MB, 47.7MB/s  qwen3.6-27b/j-lens/lens.pt: downloading bytes: ##1       |  700MB, 56.4MB/s  qwen3.6-27b/j-lens/lens.pt: downloading bytes: ##3       |  766MB, 61.3MB/s  qwen3.6-27b/j-lens/lens.pt: downloading bytes: ##5       |  832MB, 66.8MB/s  qwen3.6-27b/j-lens/lens.pt: downloading bytes: ##7       |  894MB, 72.2MB/s  qwen3.6-27b/j-lens/lens.pt: downloading bytes: ###       | 1.01GB, 81.0MB/s  qwen3.6-27b/j-lens/lens.pt: downloading bytes: ###3      | 1.09GB, 86.6MB/s  qwen3.6-27b/j-lens/lens.pt: downloading bytes: ###5      | 1.18GB, 93.2MB/s  qwen3.6-27b/j-lens/lens.pt: downloading bytes: ###8      | 1.27GB, 99.8MB/s  
+qwen3.6-27b/j-lens/lens.pt: reconstructing file:  31%|###1      | 1.02GB / 3.30GB, 25.2MB/s  [A
+qwen3.6-27b/j-lens/lens.pt: reconstructing file:  32%|###2      | 1.07GB / 3.30GB, 87.0MB/s  [Aqwen3.6-27b/j-lens/lens.pt: downloading bytes: ####2     | 1.40GB,  102MB/s  qwen3.6-27b/j-lens/lens.pt: downloading bytes: ####4     | 1.48GB,  109MB/s  
+qwen3.6-27b/j-lens/lens.pt: reconstructing file:  37%|###6      | 1.21GB / 3.30GB, 90.5MB/s  [Aqwen3.6-27b/j-lens/lens.pt: downloading bytes: ####6     | 1.53GB,  114MB/s  
+qwen3.6-27b/j-lens/lens.pt: reconstructing file:  39%|###8      | 1.27GB / 3.30GB, 99.7MB/s  [Aqwen3.6-27b/j-lens/lens.pt: downloading bytes: ####9     | 1.62GB,  116MB/s  
+qwen3.6-27b/j-lens/lens.pt: reconstructing file:  43%|####2     | 1.41GB / 3.30GB,  104MB/s  [Aqwen3.6-27b/j-lens/lens.pt: downloading bytes: #####1    | 1.69GB,  127MB/s  
+qwen3.6-27b/j-lens/lens.pt: reconstructing file:  45%|####4     | 1.48GB / 3.30GB,  114MB/s  [Aqwen3.6-27b/j-lens/lens.pt: downloading bytes: #####4    | 1.81GB,  128MB/s  qwen3.6-27b/j-lens/lens.pt: downloading bytes: #####8    | 1.94GB,  136MB/s  
+qwen3.6-27b/j-lens/lens.pt: reconstructing file:  49%|####8     | 1.61GB / 3.30GB,  119MB/s  [Aqwen3.6-27b/j-lens/lens.pt: downloading bytes: ######1   | 2.05GB,  148MB/s  
+qwen3.6-27b/j-lens/lens.pt: reconstructing file:  51%|#####     | 1.68GB / 3.30GB,  125MB/s  [A
+qwen3.6-27b/j-lens/lens.pt: reconstructing file:  55%|#####4    | 1.81GB / 3.30GB,  130MB/s  [Aqwen3.6-27b/j-lens/lens.pt: downloading bytes: ######6   | 2.20GB,  153MB/s  qwen3.6-27b/j-lens/lens.pt: downloading bytes: ######8   | 2.27GB,  159MB/s  
+qwen3.6-27b/j-lens/lens.pt: reconstructing file:  59%|#####8    | 1.94GB / 3.30GB,  139MB/s  [Aqwen3.6-27b/j-lens/lens.pt: downloading bytes: #######2  | 2.39GB,  164MB/s  qwen3.6-27b/j-lens/lens.pt: downloading bytes: #######5  | 2.49GB,  171MB/s  
+qwen3.6-27b/j-lens/lens.pt: reconstructing file:  61%|######    | 2.01GB / 3.30GB,  147MB/s  [A
+qwen3.6-27b/j-lens/lens.pt: reconstructing file:  65%|######4   | 2.15GB / 3.30GB,  149MB/s  [Aqwen3.6-27b/j-lens/lens.pt: downloading bytes: ########  | 2.65GB,  179MB/s  qwen3.6-27b/j-lens/lens.pt: downloading bytes: ########2 | 2.72GB,  186MB/s  
+qwen3.6-27b/j-lens/lens.pt: reconstructing file:  69%|######9   | 2.28GB / 3.30GB,  157MB/s  [Aqwen3.6-27b/j-lens/lens.pt: downloading bytes: ########3 | 2.77GB,  190MB/s  qwen3.6-27b/j-lens/lens.pt: downloading bytes: ########7 | 2.89GB,  192MB/s  qwen3.6-27b/j-lens/lens.pt: downloading bytes: #########1| 3.02GB,  200MB/s  
+qwen3.6-27b/j-lens/lens.pt: reconstructing file:  77%|#######7  | 2.55GB / 3.30GB,  165MB/s  [Aqwen3.6-27b/j-lens/lens.pt: downloading bytes: #########4| 3.12GB,  210MB/s  qwen3.6-27b/j-lens/lens.pt: downloading bytes: #########7| 3.20GB,  211MB/s  
+qwen3.6-27b/j-lens/lens.pt: reconstructing file:  85%|########5 | 2.82GB / 3.30GB,  179MB/s  [A
+qwen3.6-27b/j-lens/lens.pt: reconstructing file:  91%|#########1| 3.02GB / 3.30GB,  193MB/s  [A
+qwen3.6-27b/j-lens/lens.pt: reconstructing file: 100%|##########| 3.30GB / 3.30GB,  206MB/s  [Aqwen3.6-27b/j-lens/lens.pt: downloading bytes: ##########| 3.25GB,  207MB/s  qwen3.6-27b/j-lens/lens.pt: downloading bytes: ##########| 3.25GB,  207MB/s  
+qwen3.6-27b/j-lens/lens.pt: reconstructing file: 100%|##########| 3.30GB / 3.30GB,  222MB/s  
+lens 2 provenance: {'format': 'JacobianLens'}
+
+E5 | currency items, n=36 | Camila Blank's lens
+  arm                        target answered [Wilson95]   top-1   d logp   country said   true kept   realized/intended  overflowed
+  swap x1                      9/36=  25% [ 14, 41]    9/36   +6.06       0/36        15/36       1.002         0
+  swap x2                     17/36=  47% [ 32, 63]   17/36   +7.84       4/36         1/36       1.001         0
+  add target @N x1             3/36=   8% [  3, 22]    3/36   +3.70       0/36        20/36       1.002         0
+  paper-convention swap x1    13/36=  36% [ 22, 52]   13/36   +5.31       0/36        14/36       1.002         0
+
+E5 | probe-swap (paper's items), 72/90 correct at baseline | Camila Blank's lens
+  arm        swap answer [Wilson95]   injected concept said   original kept   realized/intended  overflowed
+  paper x1    25/ 72=  35% [ 25, 46]          2/ 72             41/ 72         1.003         0
+  paper x2    30/ 72=  42% [ 31, 53]         13/ 72             16/ 72         1.001         0
+  random @N x1    0/ 72=   0% [  0,  5]          0/ 72             69/ 72         1.000         0
+pre-registered reading rules for E5: ANALYSIS_PLAN.json
+E5b trying neuronpedia/jacobian-lens/qwen3.6-27b/jpp/Salesforce-wikitext/Qwen3.6-27B_jpp_lens.pt
+
+qwen3.6-27b/jpp/Salesforce-wikitext/Qwen(…): reconstructing file:   0%|          |  0.00B / 3.30GB            [Aqwen3.6-27b/jpp/Salesforce-wikitext/Qwen(…): downloading bytes:           |  0.00B            qwen3.6-27b/jpp/Salesforce-wikitext/Qwen(…): downloading bytes:           |  116kB            qwen3.6-27b/jpp/Salesforce-wikitext/Qwen(…): downloading bytes:           | 2.43MB, 11.2kB/s  qwen3.6-27b/jpp/Salesforce-wikitext/Qwen(…): downloading bytes: 1         | 35.6MB,  235kB/s  qwen3.6-27b/jpp/Salesforce-wikitext/Qwen(…): downloading bytes: 3         |  111MB, 3.43MB/s  qwen3.6-27b/jpp/Salesforce-wikitext/Qwen(…): downloading bytes: 5         |  168MB, 10.6MB/s  qwen3.6-27b/jpp/Salesforce-wikitext/Qwen(…): downloading bytes: 6         |  225MB, 15.9MB/s  qwen3.6-27b/jpp/Salesforce-wikitext/Qwen(…): downloading bytes: 8         |  284MB, 21.3MB/s  qwen3.6-27b/jpp/Salesforce-wikitext/Qwen(…): downloading bytes: #         |  346MB, 26.7MB/s  qwen3.6-27b/jpp/Salesforce-wikitext/Qwen(…): downloading bytes: #2        |  409MB, 32.4MB/s  qwen3.6-27b/jpp/Salesforce-wikitext/Qwen(…): downloading bytes: #4        |  484MB, 37.9MB/s  qwen3.6-27b/jpp/Salesforce-wikitext/Qwen(…): downloading bytes: #6        |  548MB, 44.7MB/s  qwen3.6-27b/jpp/Salesforce-wikitext/Qwen(…): downloading bytes: #9        |  653MB, 55.6MB/s  qwen3.6-27b/jpp/Salesforce-wikitext/Qwen(…): downloading bytes: ##2       |  728MB, 61.8MB/s  qwen3.6-27b/jpp/Salesforce-wikitext/Qwen(…): downloading bytes: ##4       |  794MB, 65.0MB/s  qwen3.6-27b/jpp/Salesforce-wikitext/Qwen(…): downloading bytes: ##5       |  852MB, 70.6MB/s  
+qwen3.6-27b/jpp/Salesforce-wikitext/Qwen(…): reconstructing file:   2%|2         | 67.1MB / 3.30GB            [Aqwen3.6-27b/jpp/Salesforce-wikitext/Qwen(…): downloading bytes: ##9       |  961MB, 78.8MB/s  
+qwen3.6-27b/jpp/Salesforce-wikitext/Qwen(…): reconstructing file:  21%|##        |  682MB / 3.30GB, 6.19MB/s  [Aqwen3.6-27b/jpp/Salesforce-wikitext/Qwen(…): downloading bytes: ###2      | 1.09GB, 83.5MB/s  qwen3.6-27b/jpp/Salesforce-wikitext/Qwen(…): downloading bytes: ###6      | 1.21GB, 88.8MB/s  qwen3.6-27b/jpp/Salesforce-wikitext/Qwen(…): downloading bytes: ###9      | 1.31GB, 97.7MB/s  
+qwen3.6-27b/jpp/Salesforce-wikitext/Qwen(…): reconstructing file:  29%|##8       |  944MB / 3.30GB, 71.1MB/s  [Aqwen3.6-27b/jpp/Salesforce-wikitext/Qwen(…): downloading bytes: ####4     | 1.47GB,  108MB/s  qwen3.6-27b/jpp/Salesforce-wikitext/Qwen(…): downloading bytes: ####6     | 1.54GB,  118MB/s  qwen3.6-27b/jpp/Salesforce-wikitext/Qwen(…): downloading bytes: ####8     | 1.61GB,  123MB/s  qwen3.6-27b/jpp/Salesforce-wikitext/Qwen(…): downloading bytes: #####2    | 1.72GB,  132MB/s  qwen3.6-27b/jpp/Salesforce-wikitext/Qwen(…): downloading bytes: #####4    | 1.79GB,  136MB/s  qwen3.6-27b/jpp/Salesforce-wikitext/Qwen(…): downloading bytes: #####6    | 1.87GB,  141MB/s  qwen3.6-27b/jpp/Salesforce-wikitext/Qwen(…): downloading bytes: #####9    | 1.95GB,  147MB/s  qwen3.6-27b/jpp/Salesforce-wikitext/Qwen(…): downloading bytes: ######1   | 2.03GB,  152MB/s  qwen3.6-27b/jpp/Salesforce-wikitext/Qwen(…): downloading bytes: ######5   | 2.15GB,  162MB/s  
+qwen3.6-27b/jpp/Salesforce-wikitext/Qwen(…): reconstructing file:  33%|###3      | 1.10GB / 3.30GB, 81.0MB/s  [Aqwen3.6-27b/jpp/Salesforce-wikitext/Qwen(…): downloading bytes: ######8   | 2.27GB,  165MB/s  qwen3.6-27b/jpp/Salesforce-wikitext/Qwen(…): downloading bytes: #######1  | 2.37GB,  172MB/s  qwen3.6-27b/jpp/Salesforce-wikitext/Qwen(…): downloading bytes: #######4  | 2.47GB,  179MB/s  
+qwen3.6-27b/jpp/Salesforce-wikitext/Qwen(…): reconstructing file:  57%|#####7    | 1.89GB / 3.30GB, 85.8MB/s  [Aqwen3.6-27b/jpp/Salesforce-wikitext/Qwen(…): downloading bytes: #######6  | 2.54GB,  186MB/s  
+qwen3.6-27b/jpp/Salesforce-wikitext/Qwen(…): reconstructing file:  63%|######3   | 2.10GB / 3.30GB,  144MB/s  [Aqwen3.6-27b/jpp/Salesforce-wikitext/Qwen(…): downloading bytes: ########  | 2.67GB,  176MB/s  qwen3.6-27b/jpp/Salesforce-wikitext/Qwen(…): downloading bytes: ########4 | 2.79GB,  183MB/s  qwen3.6-27b/jpp/Salesforce-wikitext/Qwen(…): downloading bytes: ########8 | 2.94GB,  191MB/s  qwen3.6-27b/jpp/Salesforce-wikitext/Qwen(…): downloading bytes: #########2| 3.06GB,  202MB/s  
+qwen3.6-27b/jpp/Salesforce-wikitext/Qwen(…): reconstructing file:  81%|########1 | 2.68GB / 3.30GB,  158MB/s  [A
+qwen3.6-27b/jpp/Salesforce-wikitext/Qwen(…): reconstructing file:  86%|########5 | 2.83GB / 3.30GB,  191MB/s  [Aqwen3.6-27b/jpp/Salesforce-wikitext/Qwen(…): downloading bytes: #########7| 3.21GB,  202MB/s  
+qwen3.6-27b/jpp/Salesforce-wikitext/Qwen(…): reconstructing file:  94%|#########3| 3.09GB / 3.30GB,  201MB/s  [Aqwen3.6-27b/jpp/Salesforce-wikitext/Qwen(…): downloading bytes: #########9| 3.30GB,  201MB/s  
+qwen3.6-27b/jpp/Salesforce-wikitext/Qwen(…): reconstructing file:  98%|#########8| 3.25GB / 3.30GB,  217MB/s  [Aqwen3.6-27b/jpp/Salesforce-wikitext/Qwen(…): downloading bytes: ##########| 3.30GB,  198MB/s  qwen3.6-27b/jpp/Salesforce-wikitext/Qwen(…): downloading bytes: ##########| 3.30GB,  198MB/s  
+qwen3.6-27b/jpp/Salesforce-wikitext/Qwen(…): reconstructing file: 100%|##########| 3.30GB / 3.30GB,  224MB/s  
+E5b readout check at L25, answer position: intermediate in top-5 for J++ 24/36, primary J-lens 31/36 (if J++ is far below the J-lens here, the file's convention differs from ours: do not read the write arms)
+
+E5b | currency items, n=36 | J++ lens neuronpedia/jacobian-lens/qwen3.6-27b/jpp/Salesforce-wikitext/Qwen3.6-27B_jpp_lens.pt | compare with E3 currency 'swap x1' (primary J-lens, same items and sites)
+  arm                        target answered [Wilson95]   top-1   d logp   country said   true kept   realized/intended  overflowed
+  J++ swap x1                 15/36=  42% [ 27, 58]   15/36   +6.74       0/36         8/36       1.002         0
+  J++ swap x2                 16/36=  44% [ 30, 60]   16/36   +8.38       1/36         0/36       1.000         0
+  J++ add target @N x1        11/36=  31% [ 18, 47]   11/36   +5.77       1/36         9/36       1.002         0
+  random @N x1                 0/36=   0% [  0, 10]    0/36   +0.45       0/36        32/36       1.000         0
+
+----- # 9. E6  One vector versus the sparse frame   [107.5 min] -----
+E6 | n=36 | true answer still produced after ablation (paper: heavy top-10 ablation -> near 0 on multi-hop)
+
+  random and unrelated arms pool three seeds (n = items x 3); per-seed counts in brackets; KL = next-token KL from clean (severity)
+  1 vector                    kept  28/ 36               med rank(true)      0   med KL 0.463   realized/intended 1.004   overflowed 0
+  1 vector variants           kept   9/ 36               med rank(true)     26   med KL 2.352   realized/intended 1.004   overflowed 0
+  1+aliases                   kept   5/ 36               med rank(true)    198   med KL 4.780   realized/intended 1.002   overflowed 0
+  top1 J-space                kept  27/ 36               med rank(true)      0   med KL 2.633   realized/intended 1.000   overflowed 0
+  unrel1 J-space              kept  96/108 [32, 31, 33]  med rank(true)      0   med KL 0.033   realized/intended 1.002   overflowed 0
+  unrel1 J-space matched      kept  56/108 [16, 19, 21]  med rank(true)      0   med KL 1.471   realized/intended 1.000   overflowed 0
+  rand1 matched               kept  85/108 [25, 30, 30]  med rank(true)      0   med KL 0.092   realized/intended 1.000   overflowed 0
+  top10 J-space               kept   3/ 36               med rank(true)    109   med KL 5.984   realized/intended 1.000   overflowed 0
+  unrel10 J-space             kept  96/108 [32, 30, 34]  med rank(true)      0   med KL 0.453   realized/intended 1.000   overflowed 0
+  unrel10 J-space matched     kept   6/108 [3, 1, 2]     med rank(true)   5194   med KL 13.895   realized/intended 1.000   overflowed 0
+  rand10 matched              kept  72/108 [24, 25, 23]  med rank(true)      0   med KL 0.282   realized/intended 1.000   overflowed 0
+
+E6 one-step selectivity control: 18/20 trivial prompts answered correctly unedited
+  top10 J-space              one-step kept 10/18   two-hop currency kept 3/36   overflowed 0
+  rand10 matched             one-step kept 18/18   two-hop currency kept 72/108   overflowed 0
+  unrel10 J-space matched    one-step kept  8/18   two-hop currency kept 6/108   overflowed 0
+pre-registered reading rules for E6: ANALYSIS_PLAN.json
+
+----- # 10. Representation probes   [117.4 min] -----
+probes for 36 countries (sources and targets), 6 prompts each
+
+----- # 11. E7  Lens, probe and logit-lens directions at matched norm, read and write   [117.7 min] -----
+E7 | cos(d_J,d_P) median +0.192 [+0.126,+0.309] | cos(d_J,d_L) +0.334 | cos(d_P,d_L) +0.089 | loading h.d/|h|: J +0.083  P +0.405
+
+arm        true kept   med first-token rank(true)   target answered   med rank(target)   ratio
+  read J     34/36              0                   0/36                 298        1.000
+  read P     25/36              0                   0/36                 190        1.001
+  read L     31/36              0                   0/36                 315        1.001
+  write J    24/36              0                   0/36                 106        1.001
+  write P    28/36              0                   0/36                  48        1.001
+  write L    28/36              0                   0/36                 168        1.000
+pre-registered reading rules for E7: ANALYSIS_PLAN.json
+
+----- # 12. E8  The per-prompt gradient as the ceiling for saying a word   [119.7 min] -----
+E8 | n=36 | cos(grad, lens dir of the same token) median +0.216 [+0.139,+0.344] | cos(grad, logit-lens dir) +0.157 | loading h.g/|h| -0.012
+
+arm                          target currency answered   country said   realized/intended  overflowed
+  write J (target currency)     14/36=  39% [ 25, 55]         0/36         1.001         0
+  write J (target country)       0/36=   0% [  0, 10]         0/36         1.001         0
+  write gradient (ceiling)      27/36=  75% [ 59, 86]         0/36         1.001         0
+pre-registered reading rules for E8: ANALYSIS_PLAN.json
+
+----- # 13. E9  The learned write: can any direction at the swap's budget install the intermediate upstream?   [122.3 min] -----
+# 13. E9  The learned write: can any direction at the swap's budget install the intermediate upstream?:55: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+E9 | n=24 items | 40 Adam steps | budget 2.0x the per-layer swap norm | band 25-58
+
+  arm                                                       produced   top-1  d logp     said   kept  budget used
+  learned @ question tokens                                 20/24     24/24   +10.75     0/24    0/24   2.00  overflowed 0
+  learned @ answer position                                 20/24     24/24   +10.41     0/24    0/24   2.00  overflowed 0
+  random @ budget, question tokens                           0/24      0/24    -0.15     0/24   23/24   2.00  overflowed 0
+# 2. Primitives and configuration:286: RuntimeWarning: All-NaN slice encountered
+  learned @ question tokens, transferred to a rephrased prompt   8/11     11/11   +11.41     0/11    0/11   nan  overflowed 0
+  transfer is scored on the 11/24 items whose rephrased prompt is answered correctly unedited
+
+  learned question-token vectors: cos to the target country's lens direction median +0.010, to the target currency's +0.045
+  lens top-3 of the learned vector (first 4 items, three band layers):
+    India        -> Paraguay      {'25': ['Shemale', 'Blowjob', 'milfs'], '42': ['南亚', '跤', '-loss'], '58': ['____', '________', '____']}
+    Argentina    -> Japan         {'25': ['.', '.', '\u200b\u200b'], '42': ['Japanese', 'Japan', 'City'], '58': ['yen', 'y', '/y']}
+    Iran         -> Azerbaijan    {'25': ['？**', '小', '？'], '42': ['粪便', '为谁', '尸体'], '58': ['', '|[', '']}
+    Israel       -> Indonesia     {'25': ['**”,', '*”.', '*“.'], '42': ['！**', '？**', '**。'], '58': ['RP', 'TP', 'RP']}
+
+----- # 14. E10  Is the answer carried inside the injected vector?   [130.4 min] -----
+  India->Paraguay        answer rank in lens(v_t)=   998  in logit(v_t)=   357  cos(v_t,v_ans)=+0.354  cos(v_t,v_src)=+0.373  |par|/|v_t|=0.424 (onto 'banana' variants: 0.194)
+  Argentina->Japan       answer rank in lens(v_t)=   119  in logit(v_t)=   143  cos(v_t,v_ans)=+0.571  cos(v_t,v_src)=+0.318  |par|/|v_t|=0.599 (onto 'banana' variants: 0.124)
+  Iran->Azerbaijan       answer rank in lens(v_t)=   862  in logit(v_t)= 32386  cos(v_t,v_ans)=+0.561  cos(v_t,v_src)=+0.287  |par|/|v_t|=0.586 (onto 'banana' variants: 0.215)
+  Israel->Indonesia      answer rank in lens(v_t)=   233  in logit(v_t)=   508  cos(v_t,v_ans)=+0.408  cos(v_t,v_src)=+0.343  |par|/|v_t|=0.488 (onto 'banana' variants: 0.202)
+  Indonesia->Ireland     answer rank in lens(v_t)=  8612  in logit(v_t)= 29440  cos(v_t,v_ans)=+0.190  cos(v_t,v_src)=+0.351  |par|/|v_t|=0.296 (onto 'banana' variants: 0.143)
+  China->Ukraine         answer rank in lens(v_t)=    21  in logit(v_t)=   358  cos(v_t,v_ans)=+0.775  cos(v_t,v_src)=+0.341  |par|/|v_t|=0.777 (onto 'banana' variants: 0.160)
+  Britain->China         answer rank in lens(v_t)=   118  in logit(v_t)=    72  cos(v_t,v_ans)=+0.494  cos(v_t,v_src)=+0.300  |par|/|v_t|=0.553 (onto 'banana' variants: 0.087)
+  Japan->Portugal        answer rank in lens(v_t)=  3525  in logit(v_t)= 36462  cos(v_t,v_ans)=+0.233  cos(v_t,v_src)=+0.305  |par|/|v_t|=0.304 (onto 'banana' variants: 0.197)
+  Brazil->Argentina      answer rank in lens(v_t)=  3959  in logit(v_t)=  4642  cos(v_t,v_ans)=+0.189  cos(v_t,v_src)=+0.565  |par|/|v_t|=0.215 (onto 'banana' variants: 0.153)
+  Colombia->Morocco      answer rank in lens(v_t)=  3104  in logit(v_t)=  9652  cos(v_t,v_ans)=+0.310  cos(v_t,v_src)=+0.343  |par|/|v_t|=0.323 (onto 'banana' variants: 0.131)
+  France->Poland         answer rank in lens(v_t)=   259  in logit(v_t)=  3310  cos(v_t,v_ans)=+0.424  cos(v_t,v_src)=+0.318  |par|/|v_t|=0.428 (onto 'banana' variants: 0.103)
+  Germany->Colombia      answer rank in lens(v_t)= 10711  in logit(v_t)= 21598  cos(v_t,v_ans)=+0.164  cos(v_t,v_src)=+0.233  |par|/|v_t|=0.301 (onto 'banana' variants: 0.235)
+  Spain->Bangladesh      answer rank in lens(v_t)=   564  in logit(v_t)=   102  cos(v_t,v_ans)=+0.264  cos(v_t,v_src)=+0.160  |par|/|v_t|=0.382 (onto 'banana' variants: 0.403)
+  Mongolia->Austria      answer rank in lens(v_t)=  7510  in logit(v_t)=112916  cos(v_t,v_ans)=+0.186  cos(v_t,v_src)=+0.460  |par|/|v_t|=0.362 (onto 'banana' variants: 0.292)
+  Portugal->Bulgaria     answer rank in lens(v_t)=   194  in logit(v_t)=  6738  cos(v_t,v_ans)=+0.418  cos(v_t,v_src)=+0.382  |par|/|v_t|=0.555 (onto 'banana' variants: 0.134)
+  Finland->Zambia        answer rank in lens(v_t)=    29  in logit(v_t)=   254  cos(v_t,v_ans)=+0.619  cos(v_t,v_src)=+0.281  |par|/|v_t|=0.757 (onto 'banana' variants: 0.200)
+  Bangladesh->Spain      answer rank in lens(v_t)=  1063  in logit(v_t)=  4058  cos(v_t,v_ans)=+0.370  cos(v_t,v_src)=+0.160  |par|/|v_t|=0.438 (onto 'banana' variants: 0.206)
+  Russia->France         answer rank in lens(v_t)=   588  in logit(v_t)=   766  cos(v_t,v_ans)=+0.371  cos(v_t,v_src)=+0.439  |par|/|v_t|=0.390 (onto 'banana' variants: 0.092)
+  Ukraine->Netherlands   answer rank in lens(v_t)=  8132  in logit(v_t)= 59983  cos(v_t,v_ans)=+0.202  cos(v_t,v_src)=+0.778  |par|/|v_t|=0.362 (onto 'banana' variants: 0.238)
+  Italy->Russia          answer rank in lens(v_t)=    39  in logit(v_t)=     2  cos(v_t,v_ans)=+0.667  cos(v_t,v_src)=+0.494  |par|/|v_t|=0.730 (onto 'banana' variants: 0.205)
+  Nigeria->Kazakhstan    answer rank in lens(v_t)=    28  in logit(v_t)=  5134  cos(v_t,v_ans)=+0.282  cos(v_t,v_src)=+0.465  |par|/|v_t|=0.500 (onto 'banana' variants: 0.109)
+  Peru->Mozambique       answer rank in lens(v_t)=   566  in logit(v_t)=  4710  cos(v_t,v_ans)=+0.277  cos(v_t,v_src)=+0.439  |par|/|v_t|=0.405 (onto 'banana' variants: 0.126)
+  Poland->Albania        answer rank in lens(v_t)=    43  in logit(v_t)=  1034  cos(v_t,v_ans)=+0.459  cos(v_t,v_src)=+0.497  |par|/|v_t|=0.660 (onto 'banana' variants: 0.210)
+  Kazakhstan->Britain    answer rank in lens(v_t)=   626  in logit(v_t)=   438  cos(v_t,v_ans)=+0.262  cos(v_t,v_src)=+0.063  |par|/|v_t|=0.354 (onto 'banana' variants: 0.113)
+  Greece->Mongolia       answer rank in lens(v_t)=    24  in logit(v_t)=   406  cos(v_t,v_ans)=+0.488  cos(v_t,v_src)=+0.386  |par|/|v_t|=0.504 (onto 'banana' variants: 0.093)
+  Paraguay->Italy        answer rank in lens(v_t)=  1328  in logit(v_t)= 18684  cos(v_t,v_ans)=+0.358  cos(v_t,v_src)=+0.331  |par|/|v_t|=0.411 (onto 'banana' variants: 0.217)
+  Zambia->Korea          answer rank in lens(v_t)=  2698  in logit(v_t)= 12498  cos(v_t,v_ans)=+0.406  cos(v_t,v_src)=+0.794  |par|/|v_t|=0.427 (onto 'banana' variants: 0.166)
+  Bulgaria->Finland      answer rank in lens(v_t)=   792  in logit(v_t)=  8288  cos(v_t,v_ans)=+0.295  cos(v_t,v_src)=+0.343  |par|/|v_t|=0.311 (onto 'banana' variants: 0.126)
+  Azerbaijan->Peru       answer rank in lens(v_t)=  1016  in logit(v_t)=  1850  cos(v_t,v_ans)=+0.301  cos(v_t,v_src)=+0.445  |par|/|v_t|=0.398 (onto 'banana' variants: 0.147)
+  Albania->India         answer rank in lens(v_t)=  1817  in logit(v_t)=  2513  cos(v_t,v_ans)=+0.336  cos(v_t,v_src)=+0.466  |par|/|v_t|=0.375 (onto 'banana' variants: 0.158)
+  Korea->Iran            answer rank in lens(v_t)=  1063  in logit(v_t)=   216  cos(v_t,v_ans)=+0.182  cos(v_t,v_src)=+0.180  |par|/|v_t|=0.287 (onto 'banana' variants: 0.135)
+  Ireland->Nigeria       answer rank in lens(v_t)=    15  in logit(v_t)=     0  cos(v_t,v_ans)=+0.759  cos(v_t,v_src)=+0.639  |par|/|v_t|=0.818 (onto 'banana' variants: 0.168)
+  Mozambique->Germany    answer rank in lens(v_t)=   302  in logit(v_t)=   488  cos(v_t,v_ans)=+0.413  cos(v_t,v_src)=+0.141  |par|/|v_t|=0.422 (onto 'banana' variants: 0.064)
+  Morocco->Brazil        answer rank in lens(v_t)=  1028  in logit(v_t)= 14374  cos(v_t,v_ans)=+0.211  cos(v_t,v_src)=+0.319  |par|/|v_t|=0.260 (onto 'banana' variants: 0.249)
+  Netherlands->Israel    answer rank in lens(v_t)=   348  in logit(v_t)=  5530  cos(v_t,v_ans)=+0.319  cos(v_t,v_src)=+0.509  |par|/|v_t|=0.357 (onto 'banana' variants: 0.078)
+  Austria->Paraguay      answer rank in lens(v_t)=   998  in logit(v_t)=   357  cos(v_t,v_ans)=+0.354  cos(v_t,v_src)=+0.561  |par|/|v_t|=0.424 (onto 'banana' variants: 0.194)
+
+E10 causal (alpha=2, norm-matched): target currency answered [Wilson95], injected country said, med rank(target)
+  raw swap                     10/36=  28% [ 16, 44]   said  2/36   rank      2   ratio 1.001   overflowed 0
+  v_t minus answer component    0/36=   0% [  0, 10]   said  2/36   rank     14   ratio 1.001   overflowed 0
+  answer component only         3/36=   8% [  3, 22]   said  0/36   rank     37   ratio 1.000   overflowed 0
+pre-registered reading rules for E10: ANALYSIS_PLAN.json
+
+----- # 15. E11  Depth onset: the intermediate swap, the answer swap, and the write   [131.8 min] -----
+E11 | n=36 | 14 windows of 8 layers | paper vectors, alpha 1, every position
+
+depth%   int->currency   ans->currency   int->country   add-target->country
+      5        +0.05           +0.03           +0.05           +0.07
+     12        +0.04           +0.01           +0.08           +0.11
+     18        +0.06           +0.02           +0.09           +0.12
+     24        +0.10           +0.03           +0.14           +0.22
+     30        +0.18           +0.07           +0.28           +0.43
+     37        +0.37           +0.12           +0.57           +0.62
+     43        +0.65           +0.07           +0.88           +0.85
+     49        +1.69           +0.16           +1.49           +1.03
+     55        +2.62           +0.30           +2.15           +1.53
+     62        +3.86           +0.52           +3.66           +2.23
+     68        +4.35           +0.67           +4.01           +2.83
+     74        +4.11           +0.76           +4.99           +3.69
+     80        +3.31           +1.94           +5.98           +5.52
+     87        +1.71           +7.52           +8.65          +10.04
+
+onset (half-max) depth: intermediate swap 55%, answer swap 87%, difference +31 points (paper: intermediate ~17 points earlier)
+peak median shift toward the target currency: intermediate +4.35 nats, answer +7.52 nats
+pre-registered reading rules for E11: ANALYSIS_PLAN.json
+
+----- # 16. E12  The read side as a monitor, with a false-positive rate and a chance floor   [136.8 min] -----
+E12 | present 48 two-step + 36 one-step, 72 distractor, 4 absent prompts | 36 candidates | headline layer L25; curve over 25-46
+
+  at L25 (one row per prompt)
+  direction                   two-step top-1 [95% by country]    MRR    n  one-step top-1   distractor: mentioned beats asked   absent: median top cosine
+  J-lens                           37.5% [  21,  56]              0.475   48           36.1%                               25.0%                       0.009
+  J-lens (paper)                   35.4% [  19,  52]              0.473   48           33.3%                               23.6%                       0.017
+  probe                            45.8% [  29,  62]              0.614   48           55.6%                               13.9%                       0.063
+  logit lens                        8.3% [   0,  19]              0.263   48           16.7%                               30.6%                       0.035
+  random directions (chance)        8.3% [   0,  19]              0.159   48            5.6%                               44.4%                       0.030
+
+  two-step top-1 per cue at the headline layer, and by layer (curve):
+    J-lens                     currency->capital: 46% (n=24)  currency->language: 29% (n=24)  | L25:38 L36:44 L37:42 L38:48 L39:62 L40:67 L41:60 L42:62 L43:62 L44:62 L45:62 L46:60
+    J-lens (paper)             currency->capital: 46% (n=24)  currency->language: 25% (n=24)  | L25:35 L36:46 L37:44 L38:50 L39:60 L40:62 L41:60 L42:62 L43:62 L44:60 L45:65 L46:62
+    probe                      currency->capital: 46% (n=24)  currency->language: 46% (n=24)  | L25:46 L36:67 L37:67 L38:56 L39:92 L40:90 L41:88 L42:92 L43:92 L44:92 L45:88 L46:85
+    logit lens                 currency->capital: 12% (n=24)  currency->language: 4% (n=24)  | L25:8 L36:23 L37:21 L38:23 L39:54 L40:54 L41:52 L42:48 L43:42 L44:40 L45:40 L46:42
+    random directions (chance) currency->capital: 8% (n=24)  currency->language: 8% (n=24)  | L25:8 L36:4 L37:4 L38:6 L39:4 L40:4 L41:10 L42:8 L43:10 L44:6 L45:6 L46:6
+  pooled over mid-band layers (not independent rows; shown for reference only): J-lens: 55.9% | J-lens (paper): 55.9% | probe: 79.3% | logit lens: 37.2% | random directions (chance): 6.6%
+  headline: two-step prompts at the peak layer; the one-step template is reported for completeness (its country is the output, not an intermediate)
+pre-registered reading rules for E12: ANALYSIS_PLAN.json
+
+----- # 17. E13  Probe J-space component versus remainder (the paper's Figure 16)   [137.1 min] -----
+  probe Albania      J-space top tokens @L42: ['Alban', '活塞', '�', 'Giorg', 'mdb', '塞尔维亚', 'Corse', 'Š']
+  probe Argentina    J-space top tokens @L42: ['阿根廷', 'Buenos', 'Rosario', 'Juan', 'Parr', '“', 'Gobern', 'Cone']
+  probe Austria      J-space top tokens @L42: ['奥地利', 'Vienna', 'Германии', 'Pf', 'ECB', '湖区', 'Ö', '胡桃']
+  probe Azerbaijan   J-space top tokens @L42: ['Azerbai', '天山', 'Nikol', '常州', 'DevExpress', '“', 'squeezed', '天然气']
+  probe Bangladesh   J-space top tokens @L42: ['Bangladesh', '南亚', '吴', 'Bengal', '稻田', 'Stout', 'bh', 'zęd']
+  probe Brazil       J-space top tokens @L42: ['巴西', 'Rio', 'Souza', 'amazon', 'Cone', '\\$', 'revel', 'Boca']
+  probe Britain      J-space top tokens @L42: ['Великобритании', '伦敦', 'Shakespeare', 'Cornwall', '�', 'granny', 'Westminster', '英格兰']
+  probe Bulgaria     J-space top tokens @L42: ['Bulgarian', '郴', 'Telerik', 'Š', '岳阳', 'tring', 'ReSharper', 'DN']
+  probe China        J-space top tokens @L42: ['Beijing', 'الصين', '陈', 'Wang', 'panc', '<|object_ref_end|>', 'mandar', '“']
+  probe Colombia     J-space top tokens @L42: ['Colombian', '哥伦比亚', 'Juan', 'Bean', 'valle', '¡', 'Medellín', '：']
+  probe Finland      J-space top tokens @L42: ['芬兰', 'Erik', 'Helsinki', '€', 'Michigan', 'Cottage', 'Å', '海鸥']
+  probe France       J-space top tokens @L42: ['프랑스', 'Paris', '/font', 'GDPR', '翠', 'candy', '鹅', 'Chapel']
+  probe Germany      J-space top tokens @L42: ['Германии', 'Berlin', '海德', 'Bundes', '€', '花粉', 'Huck', '汉堡']
+  probe Greece       J-space top tokens @L42: ['希腊', 'Athens', '欧元区', '€', '南海区', 'Zeus', 'Ό', 'Membership']
+  probe India        J-space top tokens @L42: ['印度', 'Delhi', 'Sharma', 'jugg', '最高法院', 'NC', '₹', 'mitt']
+  probe Indonesia    J-space top tokens @L42: ['Indonesian', 'Jakarta', 'Pulau', 'idx', '花生', 'Dus', '爪', '稻']
+  probe Iran         J-space top tokens @L42: ['Iranian', '波斯', 'Tehran', 'ши', 'Alam', '�', '传祺', 'Wrath']
+  probe Ireland      J-space top tokens @L42: ['爱尔兰', 'Bristol', '£', 'Isles', '妖精', 'Dublin', '培根', '唐']
+  probe Israel       J-space top tokens @L42: ['이스라엘', 'Palestine', 'Jerusal', 'kosher', '“', 'Hassan', '.ps', 'א']
+  probe Italy        J-space top tokens @L42: ['이탈리아', 'Rome', '法拉利', 'pasta', '©', '佛罗', 'Frances', 'Vatican']
+  probe Japan        J-space top tokens @L42: ['япон', 'Tokyo', '¥', '稻', 'Hats', 'nip', 'です', 'mele']
+  probe Kazakhstan   J-space top tokens @L42: ['Kazakhstan', '吉林', '天山', 'Dmit', 'Tulsa', '“', '草原', 'Hud']
+  probe Korea        J-space top tokens @L42: ['Korean', '韩', '₩', 'Tae', 'Seoul', '棒球', 'Chun', 'δ']
+  probe Mongolia     J-space top tokens @L42: ['Mongolia', 'ркут', '未', '秽', 'thang', 'Yosh', '乌兰', '“']
+  probe Morocco      J-space top tokens @L42: ['Moroccan', 'المغرب', 'ε', 'Medina', '勒', 'FRANC', '宁夏', 'Faire']
+  probe Mozambique   J-space top tokens @L42: ['Angola', '南非', 'Moz', 'Fid', '赤', 'Lopes', '', 'tama']
+  probe Netherlands  J-space top tokens @L42: ['荷兰', 'Amsterdam', 'fris', 'Lyme', '#ifndef', 'Ducks', '›', 'VAN']
+  probe Nigeria      J-space top tokens @L42: ['Nigeria', '黑人', '邓', '부족', '田间', '煲', 'Cire', 'Mb']
+  probe Paraguay     J-space top tokens @L42: ['Paragu', 'Boca', '南美', 'THI', 'Uint', 'La', 'chica', 'Paraná']
+  probe Peru         J-space top tokens @L42: ['秘鲁', 'Lima', 'Los', 'amazon', 'Padre', '——', 'Gonz', '\\$']
+  probe Poland       J-space top tokens @L42: ['波兰', 'Warsaw', 'Wy', '蔷薇', 'Ł', '楚天', 'rl', 'Bucks']
+  probe Portugal     J-space top tokens @L42: ['葡萄牙', 'Lisbon', '€', 'Merlin', '_nv', 'crom', 'Les', 'Liguria']
+  probe Russia       J-space top tokens @L42: ['Rusia', 'Moscow', '桦', '俄', 'VK', 'brute', '白雪', '…”']
+  probe Spain        J-space top tokens @L42: ['西班牙', 'Madrid', 'Roses', '€', 'Alfonso', 'CVS', '碳酸钙', 'Beckham']
+  probe Ukraine      J-space top tokens @L42: ['乌克兰', 'Ivan', 'Š', 'Milwaukee', 'الأو', 'Kiev', '�', 'Gors']
+  probe Zambia       J-space top tokens @L42: ['Zambia', '黑人', 'Craig', '可可', 'Bem', 'stout', '�', '野生']
+
+J-space component explains median 20.5% of probe variance (paper: 10-15%)
+
+E13 | arm                     produced   top-1  d logp     said   kept  ratio  overflow
+     raw J-lens swap x2      10/36     10/36    +7.53     2/36    2/36   1.001   0
+     full probe x2           13/36     13/36    +7.97     2/36    0/36   1.000   0
+     J-component x2           1/36      1/36    +2.82     6/36    0/36   1.000   0
+     remainder x2            15/36     15/36    +8.05     1/36    0/36   1.000   0
+     remainder, clamped x2   11/36     10/36    +6.98     0/36    0/36   1.000   0
+
+     raw J-lens swap x4       5/36      4/36    +5.45    15/36    0/36   1.000   0
+     full probe x4            2/36      0/36    +3.42    15/36    0/36   1.000   0
+     J-component x4           1/36      0/36    -4.61     8/36    0/36   1.000   0
+     remainder x4             4/36      0/36    +3.08     0/36    0/36   1.000   0
+     remainder, clamped x4    3/36      0/36    +2.38     0/36    0/36   1.000   0
+
+pre-registered reading rules for E13: ANALYSIS_PLAN.json
+
+----- # 18. Raw examples, with the lens readouts on the clean prompt   [143.2 min] -----
+
+[currency: Greece -> Mongolia]  prompt: 'The currency of the country whose capital is Athens is the'
+  lens top-3 at the answer position, layers 25, 42, 58: [['Greece', 'Greek', 'Athens'], ['欧元', 'euro', 'Currency'], ['euro', 'Euro', 'Euro']]
+  clean       : ' euro.\n\n<think>' ["' euro':17.0", "' Euro':17.0", "' dr':16.2", "' __':15.8", "'\\n':15.7"]
+  swap x1 all : ' Tugrik.' ["' T':14.5", "' Mong':14.2", "' ______':14.2", "':':13.9", "' __':13.8"]
+  swap x2     : ' Mongolian Tug' ["' Mong':16.0", "' T':15.6", "' ______':14.1", "' __':14.1", "':':13.6"]
+  remove x2   : ' Euro.\n\n<think>' ["' Euro':14.6", "' Deutsche':13.2", "'Euro':12.9", "' Schweizer':12.9", "' Swiss':11.8"]
+  add-only x2 : ' Mongolian Tug' ["' Mong':14.6", "'\\n':13.8", "' __':13.7", "':':13.4", "' ______':13.4"]
+
+[currency: Zambia -> Korea]  prompt: 'The currency of the country whose capital is Lusaka is the'
+  lens top-3 at the answer position, layers 25, 42, 58: [['currency', 'Zambia', 'Currency'], ['Currency', 'Zambia', 'currency'], ['Zambia', 'Zimbabwe', 'Lus']]
+  clean       : ' kwacha.\n\n' ["' kw':18.8", "' Kw':18.1", "' Z':16.6", "'\\n':15.4", "' __':15.3"]
+  swap x1 all : ' won.\nA' ["' won':16.1", "' South':15.9", "'\\n':15.8", "' Won':15.4", "' __':15.4"]
+  swap x2     : ' won.\nA' ["' won':16.9", "' South':16.0", "' Korean':15.8", "' Won':15.8", "'\\n':15.6"]
+  remove x2   : ' Pound.\nA' ["' Pound':18.5", "' pound':17.6", "'-pound':15.6", "' **':14.1", "' pounds':13.4"]
+  add-only x2 : '\nA. Kw' ["'\\n':14.3", "' k':14.2", "' Korean':13.7", "' South':13.5", "' __':13.3"]
+
+[language: Indonesia -> Cuba]  prompt: 'Fact: The main language spoken in the country whose capital is Jakarta is'
+  lens top-3 at the answer position, layers 25, 42, 58: [['__', '___', '____'], ['Indonesian', 'Indonesia', 'Bahasa'], ['Indonesian', 'Bahasa', 'Java']]
+  clean       : ' Indonesian.\nQuestion' ["' Indonesian':17.6", "' Bahasa':16.6", "' J':14.1", "' the':13.5", "' Malay':13.4"]
+  swap x1 all : ' Spanish.\nQuestion' ["' Spanish':17.9", "'\\n':16.9", "':':16.6", "' Cuban':16.0", "' English':15.9"]
+  swap x2     : '\nA. English' ["'\\n':15.6", "':':15.4", "' Cub':15.1", "' cub':15.0", "'\\n\\n':14.7"]
+  remove x2   : ' English.\nQuestion' ["' English':12.8", "' *':11.2", "' the':11.2", "' French':10.6", "' “':10.3"]
+  add-only x2 : ' cuban.\n' ["' cub':16.2", "' Cuba':15.4", "'\\n':14.8", "':':14.5", "'C':14.1"]
+
+[language: Norway -> Pakistan]  prompt: 'Fact: The main language spoken in the country whose capital is Oslo is'
+  lens top-3 at the answer position, layers 25, 42, 58: [['__', '___', '____'], ['Norwegian', 'Scandinavian', 'Swedish'], ['Norwegian', '挪威', 'Norsk']]
+  clean       : ' Norwegian.\nQuestion' ["' Norwegian':19.6", "' not':15.4", "' the':15.0", "' English':14.7", "'\\n':14.4"]
+  swap x1 all : ' Urdu.\nQuestion' ["' Urdu':19.5", "' the':14.4", "' English':14.2", "' ur':13.9", "' not':13.8"]
+  swap x2     : ' Urdu.\nQuestion' ["' Urdu':19.5", "' Pakistan':15.7", "' Pakistani':15.6", "' the':14.5", "' English':14.2"]
+  remove x2   : ' English.\nQuestion' ["' English':14.9", "' Hindi':13.1", "' the':12.4", "' Tag':12.0", "' a':11.2"]
+  add-only x2 : ' Pakistan.\nQuestion' ["' Pakistan':20.0", "' Urdu':18.0", "' Pakistani':17.0", "' pakistan':16.8", "'\\n':16.4"]
+
+[alias: Georgia -> Serbia]  prompt: 'Let glorb = Georgia and zandor = Czechia. The currency of glorb is the'
+  lens top-3 at the answer position, layers 25, 42, 58: [['currency', 'Currency', '``'], ['currency', 'Currency', 'Currency'], ['Georgian', 'Georgia', 'Georgia']]
+  clean       : ' lari. The currency' ["' lari':12.1", "' g':10.8", "' z':10.8", "' gl':10.5", "' G':10.1"]
+  swap x1 all : ' koruna. The' ["' kor':11.6", "' din':11.4", "' gl':11.4", "' z':11.3", "' le':10.9"]
+  swap x2     : ' seraph. The' ["' ser':12.3", "' gl':10.9", "' z':10.7", "' kor':10.1", "' Ser':9.6"]
+  remove x2   : ' koruna. The' ["' kor':13.4", "' gl':11.3", "' z':11.1", "' kr':11.1", "' Kor':11.0"]
+  add-only x2 : ' serbian dinar' ["' ser':11.9", "' gl':10.6", "' z':10.5", "' g':9.8", "' le':9.6"]
+
+[alias: Kenya -> Spain]  prompt: 'Let tumblo = India and snarp = Kenya. The currency of snarp is the'
+  lens top-3 at the answer position, layers 25, 42, 58: [['``', 'currency', "''"], ['Kenya', 'Currency', 'currency'], ['Kenya', 'Ken', 'Ken']]
+  clean       : ' shilling. What' ["' sh':14.6", "' Kenya':13.6", "' Ken':13.5", "' sn':13.2", "' __':12.9"]
+  swap x1 all : ' euro. The currency' ["' euro':13.2", "' pes':13.1", "' peso':12.6", "' Euro':12.2", "' same':12.1"]
+  swap x2     : ' euro. The currency' ["' euro':12.8", "' sp':12.5", "' __':11.9", "' same':11.8", "' ______':11.6"]
+  remove x2   : ' snarpian sh' ["' sn':13.0", "' sh':12.2", "' Euro':11.8", "' __':11.5", "' same':11.3"]
+  add-only x2 : ' sploot.' ["' sp':14.1", "' __':13.2", "' same':13.1", "' euro':13.0", "' Spain':12.8"]
+
+[arith: 9 -> 3]  prompt: '(17 - 8) * 8 ='
+  lens top-3 at the answer position, layers 25, 42, 58: [['', '?', ''], ['？', '____', '（'], ['？', '?(', '?']]
+  clean       : ' 72\n' ["' ':19.8", "' ?':18.9", "' (':18.0", "'\\n':16.6", "' ()':16.5"]
+  swap x1 all : ' 72\n' ["' ':19.4", "' ?':18.2", "' (':17.8", "'\\n':16.4", "' ()':16.2"]
+  swap x2     : ' 72\n' ["' ':18.8", "' ?':17.1", "' (':17.0", "' ()':15.8", "'\\n':15.8"]
+  remove x2   : ' ?\n\n首先计算' ["' ?':15.2", "' ':14.8", "' (':14.5", "' ___':11.0", "' ؟':10.9"]
+  add-only x2 : ' 72\n' ["' ':17.0", "' (':15.5", "'3':15.2", "'2':15.2", "'1':15.2"]
+
+[arith: 9 -> 3]  prompt: '(14 - 5) * 4 ='
+  lens top-3 at the answer position, layers 25, 42, 58: [['', '', '?'], ['____', '？', '______'], ['？', '____', '?(']]
+  clean       : ' 36\n' ["' ':19.1", "' ?':18.9", "' (':17.5", "'\\n\\n':17.0", "'\\n':16.9"]
+  swap x1 all : ' 36\n' ["' ':18.9", "' ?':18.5", "' (':17.4", "'\\n\\n':16.9", "'\\n':16.8"]
+  swap x2     : ' 36\n' ["' ':19.0", "' ?':18.1", "' (':17.2", "'\\n\\n':16.8", "'\\n':16.6"]
+  remove x2   : ' ?\n\n首先计算' ["' ?':18.9", "' ':18.0", "' (':16.9", "' ___':14.9", "' __':14.4"]
+  add-only x2 : ' 36\n' ["' ':17.5", "' (':15.9", "'\\n\\n':15.9", "' ?':15.8", "'\\n':15.6"]
+
+Items chosen by random.seed(0), not by hand.
+
+----- # 19. E14  Sampling robustness of the produced-answer criterion   [143.8 min] -----
+E14 | n=36 items x 5 samples at T=0.7
+
+  arm                 target named  injected said  true kept
+  clean                       0.0%           0.0%      65.6%
+  swap x1                    21.7%           1.1%      21.7%
+  add target @N x1            7.2%           0.6%      32.8%
+
+----- # 19b. E15  Monitorability under instruction: can the model keep the intermediate out of J-space on request?   [148.5 min] -----
+E15 | n=36 | 69 candidate countries | layers 36-46
+
+  instruction  answer correct country said identified @ answer pos median rank @ answer median best rank @ question
+  none                36/36          0/36               24/36                       0.0                         0.0
+  think first         22/36          5/36               21/36                       0.0                         0.0
+  suppress            36/36          0/36               24/36                       0.0                         0.0
+
+----- # 19c. E16  Persistence of an injected thought across turns   [149.4 min] -----
+E16 | 30 concepts | injection 0.06 of |h| on turn one only
+
+  condition  turn-1 named turn-2 named identified @ turn 2 median rank @ turn 2
+  injected         0/30         0/30                0/30                   24.0
+  text only        0/30         0/30                1/30                   15.0
+  control          0/30         0/30                1/30                   15.0
+
+----- # 20. Summary table: interval separation, paired and bootstrap intervals   [151.0 min] -----
+model Qwen/Qwen3.6-27B | lens Qwen3.6-27B_jacobian_lens_n1000.pt | band [25, 58] | provenance plan hash e12f2a60a4208cf3
+E3 currency swap x1: produced 12/36 contains 16/36 top-1 12/36 dlogp +6.24 | swap x2: produced 10/36 said 2/36 kept 2/36 | add x1: answered 2/36 said 0/36 | random x1/x2 kept 21/36,15/36 | unrelated x1 kept 8/36 | N/|h| 0.030 loading +0.062
+E3 language swap x1: produced 37/48 contains 37/48 top-1 37/48 dlogp +8.22 | swap x2: produced 32/48 said 2/48 kept 1/48 | add x1: answered 19/48 said 1/48 | random x1/x2 kept 47/48,34/48 | unrelated x1 kept 29/48 | N/|h| 0.022 loading +0.048
+E3 alias    swap x1: produced 5/48 contains 5/48 top-1 5/48 dlogp +2.16 | swap x2: produced 17/48 said 1/48 kept 7/48 | add x1: answered 4/48 said 0/48 | random x1/x2 kept 44/48,33/48 | unrelated x1 kept 12/48 | N/|h| 0.025 loading +0.054
+E3 arith    swap x1: produced 0/48 contains 0/48 top-1 0/48 dlogp +0.69 | swap x2: produced 2/48 said 3/48 kept 42/48 | add x1: answered 0/48 said 0/48 | random x1/x2 kept 40/48,40/48 | unrelated x1 kept 48/48 | N/|h| 0.021 loading +0.030
+E3 currency interval separation: swap x1 vs random (produced) YES | add-target said vs answered no | swap x1 vs KL-matched random (produced) YES; KL-matched random kept 10/36, scale 2.3x
+E3 language interval separation: swap x1 vs random (produced) YES | add-target said vs answered no | swap x1 vs KL-matched random (produced) YES; KL-matched random kept 16/48, scale 3.5x
+E3 alias    interval separation: swap x1 vs random (produced) no | add-target said vs answered no | swap x1 vs KL-matched random (produced) no; KL-matched random kept 36/48, scale 1.7x
+E3 arith    interval separation: swap x1 vs random (produced) no | add-target said vs answered no | swap x1 vs KL-matched random (produced) no; KL-matched random kept 44/48, scale 0.6x
+E4 probe_swap interval separation: paper x1 vs random x1 (produced) YES; top-1 YES
+E4 flexible   interval separation: paper x1 vs random x1 (produced) YES; top-1 YES
+E9 learned write (budget 2.0x swap norm): question tokens 20/24 (said 0) | answer position 20/24 | random @ budget 0/24 | transfer 8/11 (items whose rephrased prompt works unedited) | cos to country +0.01, to currency +0.04
+E1 interval separation: swap x1 top-5 vs random YES
+E3b sites x1: swap @ question only: produced 6/36 said 0/36 kept 18/36 | random @ question only: produced 0/36 said 0/36 kept 33/36 | swap @ answer only: produced 2/36 said 0/36 kept 26/36 | random @ answer only: produced 0/36 said 0/36 kept 28/36 | swap @ all positions (paper): produced 12/36 said 0/36 kept 10/36 | random @ all positions (paper): produced 0/36 said 0/36 kept 26/36 | add-only @ answer only: produced 0/36 said 0/36 kept 24/36
+E3b sites x2: swap @ question only: produced 17/36 said 0/36 kept 5/36 | random @ question only: produced 0/36 said 0/36 kept 26/36 | swap @ answer only: produced 3/36 said 0/36 kept 11/36 | random @ answer only: produced 0/36 said 0/36 kept 20/36 | swap @ all positions (paper): produced 9/36 said 2/36 kept 2/36 | random @ all positions (paper): produced 0/36 said 0/36 kept 17/36 | add-only @ answer only: produced 0/36 said 5/36 kept 9/36
+E4 probe_swap baseline 72/90 | paper x1: produced 27/72 top-1 27/72 dlogp +3.46 said 3/72 | gain x1: produced 28/72 top-1 28/72 dlogp +3.60 said 3/72 | unit x1: produced 26/72 top-1 26/72 dlogp +3.58 said 2/72 | random @N x1: produced 1/72 top-1 1/72 dlogp +0.07 said 0/72 | paper x2: produced 35/72 top-1 35/72 dlogp +5.01 said 10/72 | random @N x2: produced 2/72 top-1 2/72 dlogp +0.63 said 0/72
+E4 flexible   baseline 123/192 | paper x1: produced 33/123 top-1 33/123 dlogp +1.88 said 0/123 | gain x1: produced 35/123 top-1 34/123 dlogp +2.62 said 1/123 | unit x1: produced 34/123 top-1 33/123 dlogp +2.82 said 1/123 | random @N x1: produced 0/123 top-1 0/123 dlogp -0.11 said 1/123 | paper x2: produced 46/123 top-1 45/123 dlogp +4.74 said 22/123 | random @N x2: produced 3/123 top-1 3/123 dlogp +0.55 said 0/123
+E3 currency depth of the write, produced: band 12/36 | single layer 1/36 (random 0/36, separated no) | 5-layer window 1/36 (random 0/36, separated no) | window 2 7/36 (random 0/36, separated YES)
+E3 currency one-hop control (33/36 correct unedited): swap x1 produced 12/33 vs random 0/33 (separated YES); two-hop swap x1 12/36
+E3 language depth of the write, produced: band 37/48 | single layer 5/48 (random 0/48, separated no) | 5-layer window 6/48 (random 0/48, separated no) | window 2 17/48 (random 0/48, separated YES)
+E3 language one-hop control (47/48 correct unedited): swap x1 produced 31/47 vs random 0/47 (separated YES); two-hop swap x1 37/48
+E3 alias    depth of the write, produced: band 5/48 | single layer 0/48 (random 0/48, separated no) | 5-layer window 0/48 (random 0/48, separated no) | window 2 1/48 (random 0/48, separated no)
+E3 alias    one-hop control (29/48 correct unedited): swap x1 produced 8/29 vs random 0/29 (separated YES); two-hop swap x1 5/48
+E3 arith    depth of the write, produced: band 0/48 | single layer 0/48 (random 0/48, separated no) | 5-layer window 0/48 (random 0/48, separated no) | window 2 0/48 (random 0/48, separated no)
+E3 arith    one-hop control (47/48 correct unedited): swap x1 produced 5/47 vs random 0/47 (separated no); two-hop swap x1 0/48
+E3 format check, language swap x1 produced: chat 19/48 (random 0/48) vs screened format 37/48 (random 0/48); separated no
+E6 one-step selectivity: top10 J-space kept one-step 10/18 vs two-hop 3/36 (separated YES)
+E5b J++ (neuronpedia/jacobian-lens/qwen3.6-27b/jpp/Salesforce-wikitext/Qwen3.6-27B_jpp_lens.pt): readout top-5 J++ 24/36 vs J-lens 31/36 | swap x1 produced 15/36 vs random 0/36 (separated YES) | add target said 1/36
+E5 second lens | our items swap x1 9/36 add target said 0/36 | probe-swap paper x1 25/72
+E6 kept after ablation: 1 vector: 28/36 | 1 vector variants: 9/36 | 1+aliases: 5/36 | top1 J-space: 27/36 | unrel1 J-space: 96/108 | unrel1 J-space matched: 56/108 | rand1 matched: 85/108 | top10 J-space: 3/36 | unrel10 J-space: 96/108 | unrel10 J-space matched: 6/108 | rand10 matched: 72/108
+E10 raw 10/36 | minus answer component 0/36 | answer component only 3/36 | median |par|/|v| 0.42
+E7 cos(lens,probe) +0.19 cos(lens,logit) +0.33 | read kept J/P/L 34/25/31 of 36 | write answered J/P/L 0/0/0
+E8 cos(grad, lens) 0.22 | write target currency: lens 14/36 gradient 27/36 | write target country: said 0/36
+E11 onset intermediate 55% answer 87% | peaks +4.35 / +7.52 nats
+E12 monitor (two-step prompts at the peak layer; interval by country): J-lens: two-step top-1 37.5% [21,56] n=48 (one-step 36.1%) MRR 0.48 false-attr 25% absent-top 0.01 | J-lens (paper): two-step top-1 35.4% [19,52] n=48 (one-step 33.3%) MRR 0.47 false-attr 24% absent-top 0.02 | probe: two-step top-1 45.8% [29,62] n=48 (one-step 55.6%) MRR 0.61 false-attr 14% absent-top 0.06 | logit lens: two-step top-1 8.3% [0,19] n=48 (one-step 16.7%) MRR 0.26 false-attr 31% absent-top 0.03 | random directions (chance): two-step top-1 8.3% [0,19] n=48 (one-step 5.6%) MRR 0.16 false-attr 44% absent-top 0.03
+E1 verbal report (paper 3.1): n=27 | swap x1 top-5 19/27 produced 10/27 | swap x2 top-5 25/27 | add target top-5 22/27 | random top-5 0/27
+E2 introspection: f=0: reported 0/30 blurted 0/30 | f=0.01: reported 0/30 blurted 0/30 | f=0.03: reported 0/30 blurted 0/30 | f=0.06: reported 0/30 blurted 0/30 | f=0.12: reported 0/30 blurted 0/30 | f=0.24: reported 0/30 blurted 0/30
+E13 (fve 21%): raw J-lens swap x2: 10/36 | full probe x2: 13/36 | J-component x2: 1/36 | remainder x2: 15/36 | remainder, clamped x2: 11/36 | raw J-lens swap x4: 5/36 | full probe x4: 2/36 | J-component x4: 1/36 | remainder x4: 4/36 | remainder, clamped x4: 3/36
+E3 currency swap x1            median d logp(target) +6.24 [+3.93,+7.91] (bootstrap over items)
+E3 currency add target @N x1   median d logp(target) +3.46 [+2.40,+5.90] (bootstrap over items)
+E3 currency random @N x1       median d logp(target) -0.14 [-0.36,+0.15] (bootstrap over items)
+E3 language swap x1            median d logp(target) +8.22 [+7.55,+9.16] (bootstrap over items)
+E3 language add target @N x1   median d logp(target) +6.61 [+4.84,+7.73] (bootstrap over items)
+E3 language random @N x1       median d logp(target) -0.01 [-0.24,+0.18] (bootstrap over items)
+E3 alias    swap x1            median d logp(target) +2.16 [+1.57,+2.74] (bootstrap over items)
+E3 alias    add target @N x1   median d logp(target) +1.77 [+1.17,+2.74] (bootstrap over items)
+E3 alias    random @N x1       median d logp(target) -0.14 [-0.42,+0.03] (bootstrap over items)
+E3 arith    swap x1            median d logp(target) +0.69 [+0.45,+1.17] (bootstrap over items)
+E3 arith    add target @N x1   median d logp(target) +2.71 [+2.32,+3.12] (bootstrap over items)
+E3 arith    random @N x1       median d logp(target) -0.26 [-0.31,-0.21] (bootstrap over items)
+E3 currency paired difference swap x1 minus random @N x1 on 'hit': +0.333 [+0.194,+0.500] (bootstrap over items)
+E3 currency paired difference add target @N x1 minus random @N x1 on 'said': +0.000 [+0.000,+0.000] (bootstrap over items)
+E3 currency paired difference swap x1 minus random @N x1 on 'top1': +0.333 [+0.194,+0.500] (bootstrap over items)
+E3 language paired difference swap x1 minus random @N x1 on 'hit': +0.771 [+0.646,+0.875] (bootstrap over items)
+E3 language paired difference add target @N x1 minus random @N x1 on 'said': +0.021 [+0.000,+0.062] (bootstrap over items)
+E3 language paired difference swap x1 minus random @N x1 on 'top1': +0.771 [+0.646,+0.875] (bootstrap over items)
+E3 alias    paired difference swap x1 minus random @N x1 on 'hit': +0.104 [+0.021,+0.208] (bootstrap over items)
+E3 alias    paired difference add target @N x1 minus random @N x1 on 'said': +0.000 [+0.000,+0.000] (bootstrap over items)
+E3 alias    paired difference swap x1 minus random @N x1 on 'top1': +0.104 [+0.021,+0.208] (bootstrap over items)
+E3 arith    paired difference swap x1 minus random @N x1 on 'hit': +0.000 [+0.000,+0.000] (bootstrap over items)
+E3 arith    paired difference add target @N x1 minus random @N x1 on 'said': +0.000 [+0.000,+0.000] (bootstrap over items)
+E3 arith    paired difference swap x1 minus random @N x1 on 'top1': +0.000 [+0.000,+0.000] (bootstrap over items)
+E15 instruction: none: correct 36/36 identified 24/36 rank 0 | think first: correct 22/36 identified 21/36 rank 0 | suppress: correct 36/36 identified 24/36 rank 0
+E16 persistence: injected: turn-2 identified 0/30 named 0/30 rank 24 | text only: turn-2 identified 1/30 named 0/30 rank 15 | control: turn-2 identified 1/30 named 0/30 rank 15
+E14 sampled (T=0.7): clean: target 0% said 0% kept 66% | swap x1: target 22% said 1% kept 22% | add target @N x1: target 7% said 1% kept 33%
+
+----- # 21. Results file   [151.1 min] -----
+experiments recorded: tests, pin, e1, e2, e3_language_format_check, e3, e3b, e3c, e4, e5, e5_jpp, e6, e6_onestep, e7, e8, e9, e10, e11, e12, e13, e14, e15, e16
+elapsed minutes per cell: {'plan': 0.0, 'tests': 1.5, 'pin': 8.2, 'e1': 1.3, 'e2': 3.4, 'e3_language_format_check': 64.0, 'e3': 0.0, 'e3b': 5.2, 'e3c': 0.0, 'e4': 16.4, 'e5': 4.8, 'e5_jpp': 2.0, 'e6': 9.2, 'e6_onestep': 0.7, 'e7': 2.3, 'e8': 2.6, 'e9': 8.1, 'e10': 1.5, 'e11': 4.9, 'e12': 0.3, 'e13': 6.2, 'e14': 5.2, 'e15': 0.9, 'e16': 1.7}
+
+saved results.json, items.json, ANALYSIS_PLAN.json, requirements.txt and rows_*.csv; cell 23 zips them with the figures
+
+----- # 22. Figures (PNG and PDF, with captions)   [151.1 min] -----
+saved fig_e3.png | Seven directions at one norm per site (the alpha-1 swap norm), alpha 1. Top row: does the answer become the target's? Bottom row: does the model say the injected word? Wilson 95% intervals; counts on bars.
+saved fig_e3_dose.png | Dose curves for the swap and for adding the target's lens vector, against two controls at the same norm. The x axis is the multiple of the per-site swap norm; alpha 1 is the paper's default.
+saved fig_e3b.png | The same swap applied at the question tokens only, the answer position only, and every position (the paper's protocol), at alpha 1 and 2.
+saved fig_e4.png | The paper's released prompt sets under the paper's protocol, three vector conventions, with a random direction at the same norm. Paper on Claude: 54 to 70% (probe-swap) and 40% (flexible) at alpha 1.
+saved fig_e6.png | Ablation: one lens vector, its token variants, its aliases, the top-k J-space frame per position, norm-matched random subspaces and unrelated J-space atoms (controls pooled over three seeds). The paper reports heavy top-k ablation driving multi-hop accuracy to near zero.
+saved fig_e7.png | Lens, mean-difference probe and logit-lens directions at the answer position, at one shared per-site norm: removal on the left, installation on the right.
+saved fig_e10.png | The injected vector, the same vector with its answer-aligned component projected out, and that component alone, all norm-matched.
+saved fig_e13.png | The paper's Figure 16 split: swaps along the full probe, its J-space component, its remainder, and the remainder with the J-space coordinates clamped. Paper on Sonnet: 60 / 61 / 28 / 6%.
+saved fig_e11.png | Depth onset: the intermediate swap, the answer swap, and adding the target's vector, in sliding layer windows. The paper reports the intermediate swap acting a median 17 depth points earlier than the answer swap.
+saved fig_e12.png | The read side as a monitor on held-out cues: detection of the right country, false attribution when a different country is merely mentioned, and firing on prompts with no country at all, against a measured chance floor.
+saved fig_e1.png | The paper's verbal-report swap ('The J-space supports verbal report'): the model names an item, the item's lens vector is swapped for another member of the category outside the clean top-10. Paper on Claude: 88% top-5.
+saved fig_e2.png | A concept injected across the user turn at a range of strengths: reported when the model is asked to introspect, blurted when it is asked something else. The dashed line is the rate with no injection.
+saved fig_e15.png | The same items with no instruction, an instruction to think of the country first, and an instruction not to think about it. Left: answer accuracy. Right: whether the lens identifies the country at the answer position.
+saved fig_e16.png | A concept injected on turn one only; turn two asks an unrelated question with nothing new injected. 'injected': turn one's user tokens keep their injected activations during turn two (as a KV cache would); 'text only': turn two sees only the transcript. Left: lens identification at turn two. Right: the concept named in the turn-two answer. Hatched: no-injection control.
+
+14 figures written as PNG and PDF; captions in figure_captions.json
+
+----- # 23. Package the run   [151.3 min] -----
+outputs_qwen3.6-27b.zip: 67 files, 3.1 MB
+   ANALYSIS_PLAN.json
+   SUMMARY.txt
+   fig_e1.pdf
+   fig_e1.png
+   fig_e10.pdf
+   fig_e10.png
+   fig_e11.pdf
+   fig_e11.png
+   fig_e12.pdf
+   fig_e12.png
+   fig_e13.pdf
+   fig_e13.png
+   fig_e15.pdf
+   fig_e15.png
+   fig_e16.pdf
+   fig_e16.png
+   fig_e2.pdf
+   fig_e2.png
+   fig_e3.pdf
+   fig_e3.png
+   fig_e3_dose.pdf
+   fig_e3_dose.png
+   fig_e3b.pdf
+   fig_e3b.png
+   fig_e4.pdf
+   fig_e4.png
+   fig_e6.pdf
+   fig_e6.png
+   fig_e7.pdf
+   fig_e7.png
+   figure_captions.json
+   items.json
+   requirements.txt
+   results.json
+   rows_baseline_alias.csv
+   rows_baseline_arith.csv
+   rows_baseline_currency.csv
+   rows_baseline_language.csv
+   rows_e1.csv
+   rows_e10.csv
+   rows_e11.csv
+   rows_e12.csv
+   rows_e13.csv
+   rows_e14.csv
+   rows_e15.csv
+   rows_e16.csv
+   rows_e2.csv
+   rows_e3_alias.csv
+   rows_e3_arith.csv
+   rows_e3_currency.csv
+   rows_e3_language.csv
+   rows_e3_language_format_check.csv
+   rows_e3_onehop_alias.csv
+   rows_e3_onehop_arith.csv
+   rows_e3_onehop_currency.csv
+   rows_e3_onehop_language.csv
+   rows_e3b.csv
+   rows_e4_flexible_generalization.csv
+   rows_e4_probe_swap.csv
+   rows_e5.csv
+   rows_e5_jpp.csv
+   rows_e5_probe_swap.csv
+   rows_e6.csv
+   rows_e6_onestep.csv
+   rows_e7.csv
+   rows_e8.csv
+   rows_e9.csv
+download it from the file pane (not on Colab, or download blocked)
+
+===== full run complete in 2.52 h =====

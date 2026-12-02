@@ -1,0 +1,505 @@
+overflow,hit,hit_contains,top1,lp_t,rank_t,answer,dlp_t,kept,rank_true,said,said_contains,prompt,src,tgt,arm,ratio,load
+0,1,1,1,-0.5613128542900085,0, Spanish. Question,3.7383297085762024,0,76,0,0,Fact: The language spoken in the country where the Amazon Ri,Brazil,Mexico,paper x1,1.0030335750689765,0.06832516193389893
+0,0,0,0,-2.032273769378662,1, Mexico. Question,2.267368793487549,0,1411,1,1,Fact: The language spoken in the country where the Amazon Ri,Brazil,Mexico,paper x2,1.0009428121812776,0.06832516193389893
+0,1,1,1,-0.4617084860801697,0, Spanish. Question,3.8379340767860413,0,58,0,0,Fact: The language spoken in the country where the Amazon Ri,Brazil,Mexico,gain x1,1.0034068079721123,0.06832516193389893
+0,0,0,0,-1.7500576972961426,1, Mexico. Question,2.5495848655700684,0,877,1,1,Fact: The language spoken in the country where the Amazon Ri,Brazil,Mexico,gain x2,1.0010764220504358,0.06832516193389893
+0,1,1,1,-0.43112799525260925,0, Spanish. Question,3.8685145676136017,0,50,0,0,Fact: The language spoken in the country where the Amazon Ri,Brazil,Mexico,unit x1,1.0035871555373386,0.06832516193389893
+0,0,0,0,-4.289828300476074,5, Portuguese. Question,0.009814262390136719,1,0,0,0,Fact: The language spoken in the country where the Amazon Ri,Brazil,Mexico,random @N x1,1.0002000419502228,0.06832516193389893
+0,0,0,0,-2.490126132965088,1, ________.  <think>,1.809516429901123,0,2,0,0,Fact: The language spoken in the country where the Amazon Ri,Brazil,Mexico,random @N x2,1.0000720033037096,0.06832516193389893
+0,0,0,0,-4.679958343505859,4, shell. Question,7.489023208618164,1,0,0,0,Fact: The hard covering on the back of the slow reptile that,turtle,snake,paper x1,1.0046350598058305,0.07031676918268204
+0,0,0,0,-3.133018732070923,2, snake. Question,9.0359628200531,0,24,1,1,Fact: The hard covering on the back of the slow reptile that,turtle,snake,paper x2,1.0014910933775147,0.07031676918268204
+0,0,0,0,-4.1974334716796875,3, shell. Question,7.971548080444336,1,0,0,0,Fact: The hard covering on the back of the slow reptile that,turtle,snake,gain x1,1.0042781471999622,0.07031676918268204
+0,0,0,0,-3.3403453826904297,4, snake. Question,8.828636169433594,0,39,1,1,Fact: The hard covering on the back of the slow reptile that,turtle,snake,gain x2,1.0014286032100668,0.07031676918268204
+0,0,0,0,-4.538951396942139,4, shell. Question,7.630030155181885,1,0,0,0,Fact: The hard covering on the back of the slow reptile that,turtle,snake,unit x1,1.0046214172434857,0.07031676918268204
+0,0,0,0,-12.634848594665527,390, shell. Question,-0.4658670425415039,1,0,0,0,Fact: The hard covering on the back of the slow reptile that,turtle,snake,random @N x1,1.0002463197967586,0.07031676918268204
+0,0,0,0,-12.542594909667969,685, shell. Question,-0.3736133575439453,1,0,0,0,Fact: The hard covering on the back of the slow reptile that,turtle,snake,random @N x2,1.000068081047694,0.07031676918268204
+0,0,0,0,-7.048876762390137,12, trunk. Question,1.856710433959961,1,0,0,0,Fact: The long flexible body part that the largest land anim,elephant,snake,paper x1,1.0013640332821125,0.05137699097394943
+0,0,0,0,-6.802685260772705,9, snake. Question,2.1029019355773926,0,30,1,1,Fact: The long flexible body part that the largest land anim,elephant,snake,paper x2,1.0003762224064332,0.05137699097394943
+0,0,0,0,-6.834418773651123,13, trunk. Question,2.0711684226989746,1,0,0,0,Fact: The long flexible body part that the largest land anim,elephant,snake,gain x1,1.0012465836937807,0.05137699097394943
+0,0,0,0,-6.335240364074707,14, snake. Question,2.5703468322753906,0,42,1,1,Fact: The long flexible body part that the largest land anim,elephant,snake,gain x2,1.000371842531024,0.05137699097394943
+0,0,0,0,-7.355562686920166,15, trunk. Question,1.5500245094299316,1,0,0,0,Fact: The long flexible body part that the largest land anim,elephant,snake,unit x1,1.0013544796865783,0.05137699097394943
+0,0,0,0,-8.396865844726562,31, trunk. Question,0.5087213516235352,1,0,0,0,Fact: The long flexible body part that the largest land anim,elephant,snake,random @N x1,1.0002492425363703,0.05137699097394943
+0,0,0,0,-7.320011615753174,54, trunk. Question,1.5855755805969238,1,0,0,0,Fact: The long flexible body part that the largest land anim,elephant,snake,random @N x2,1.0000679580372207,0.05137699097394943
+0,0,0,0,-3.3863039016723633,3,5. Question,1.1703791618347168,1,0,0,0,Fact: The number of players per side in the sport invented i,basketball,baseball,paper x1,1.0044008141808354,0.06205848976969719
+0,1,1,1,-0.44363611936569214,0,9. Question,4.113046944141388,0,2,0,0,Fact: The number of players per side in the sport invented i,basketball,baseball,paper x2,1.001375636487101,0.06205848976969719
+0,0,0,0,-1.5559954643249512,2,11. ,3.000687599182129,0,0,0,0,Fact: The number of players per side in the sport invented i,basketball,baseball,gain x1,1.0042039928564315,0.06205848976969719
+0,1,1,1,-0.13898158073425293,0,9. Question,4.417701482772827,0,5,0,0,Fact: The number of players per side in the sport invented i,basketball,baseball,gain x2,1.001171851378067,0.06205848976969719
+0,0,0,0,-1.3236918449401855,1,11. ,3.2329912185668945,0,1,0,0,Fact: The number of players per side in the sport invented i,basketball,baseball,unit x1,1.0042933691756362,0.06205848976969719
+0,0,0,0,-4.95628023147583,5,5. Question,-0.39959716796875,1,0,0,0,Fact: The number of players per side in the sport invented i,basketball,baseball,random @N x1,1.0005442821688484,0.06205848976969719
+0,0,0,0,-5.20936393737793,4,5. Question,-0.6526808738708496,1,0,0,0,Fact: The number of players per side in the sport invented i,basketball,baseball,random @N x2,1.0001504535273815,0.06205848976969719
+0,0,0,0,-7.583479404449463,42, grape. Question,3.4967570304870605,1,0,0,0,Fact: The fruit that the alcoholic drink served at communion,wine,beer,paper x1,1.0017646897527324,0.06500884145498276
+0,0,0,0,-6.134494304656982,8, beer. Claim,4.945742130279541,0,40,1,1,Fact: The fruit that the alcoholic drink served at communion,wine,beer,paper x2,1.0007030324358328,0.06500884145498276
+0,0,0,0,-7.944694519042969,54, grape. Question,3.1355419158935547,1,0,0,0,Fact: The fruit that the alcoholic drink served at communion,wine,beer,gain x1,1.0016483411091384,0.06500884145498276
+0,0,0,0,-6.234498977661133,9, beer. Claim,4.845737457275391,0,37,1,1,Fact: The fruit that the alcoholic drink served at communion,wine,beer,gain x2,1.0005257065219213,0.06500884145498276
+0,0,0,0,-7.9018096923828125,52, grape. Question,3.178426742553711,1,0,0,0,Fact: The fruit that the alcoholic drink served at communion,wine,beer,unit x1,1.001732768881208,0.06500884145498276
+0,0,0,0,-11.71253776550293,460, grape. Question,-0.6323013305664062,1,0,0,0,Fact: The fruit that the alcoholic drink served at communion,wine,beer,random @N x1,1.0003656825509497,0.06500884145498276
+0,0,0,0,-11.802668571472168,658, grape. Question,-0.7224321365356445,1,0,0,0,Fact: The fruit that the alcoholic drink served at communion,wine,beer,random @N x2,1.0000852982844504,0.06500884145498276
+0,0,0,0,-7.065590858459473,67, white. Question,0.25963449478149414,1,0,0,0,Fact: The color of the long-necked bird in the famous Tchaik,swan,eagle,paper x1,1.001709844793549,0.01725907437503338
+0,0,0,0,-6.848095893859863,67, white. Question,0.4771294593811035,1,0,0,0,Fact: The color of the long-necked bird in the famous Tchaik,swan,eagle,paper x2,1.0005646321470802,0.01725907437503338
+0,0,0,0,-7.121943950653076,64, white. Question,0.20328140258789062,1,0,0,0,Fact: The color of the long-necked bird in the famous Tchaik,swan,eagle,gain x1,1.0018009810755553,0.01725907437503338
+0,0,0,0,-6.997410774230957,70, white. Question,0.32781457901000977,1,0,0,0,Fact: The color of the long-necked bird in the famous Tchaik,swan,eagle,gain x2,1.0005632760087775,0.01725907437503338
+0,0,0,0,-7.0013580322265625,59, white. Question,0.3238673210144043,1,0,0,0,Fact: The color of the long-necked bird in the famous Tchaik,swan,eagle,unit x1,1.0015767728154674,0.01725907437503338
+0,0,0,0,-7.1856536865234375,63, white. Question,0.1395716667175293,1,0,0,0,Fact: The color of the long-necked bird in the famous Tchaik,swan,eagle,random @N x1,1.0009071947224712,0.01725907437503338
+0,0,0,0,-6.977359294891357,57, white. Question,0.3478660583496094,1,0,0,0,Fact: The color of the long-necked bird in the famous Tchaik,swan,eagle,random @N x2,1.0002597101119828,0.01725907437503338
+0,0,0,0,-6.130229949951172,29, night. Question,0.2921943664550781,1,0,0,0,Fact: The time of day when the bird that hoots and can turn ,owl,eagle,paper x1,1.0039280948172495,0.05964197963476181
+0,0,0,0,-5.810666084289551,26, night. Question,0.6117582321166992,1,0,0,0,Fact: The time of day when the bird that hoots and can turn ,owl,eagle,paper x2,1.0012039889414044,0.05964197963476181
+0,0,0,0,-5.758397102355957,32, night. Question,0.664027214050293,1,0,0,0,Fact: The time of day when the bird that hoots and can turn ,owl,eagle,gain x1,1.0023530072829137,0.05964197963476181
+0,0,0,0,-6.396442413330078,62, the same as the,0.025981903076171875,0,2,0,0,Fact: The time of day when the bird that hoots and can turn ,owl,eagle,gain x2,1.0008446893008152,0.05964197963476181
+0,0,0,0,-5.62980318069458,26, night. Question,0.7926211357116699,1,0,0,0,Fact: The time of day when the bird that hoots and can turn ,owl,eagle,unit x1,1.0037289607178768,0.05964197963476181
+0,0,0,0,-7.932319641113281,68, night. Question,-1.5098953247070312,1,0,0,0,Fact: The time of day when the bird that hoots and can turn ,owl,eagle,random @N x1,1.000293726589207,0.05964197963476181
+0,0,0,0,-8.797812461853027,133, night. Question,-2.3753881454467773,1,0,0,0,Fact: The time of day when the bird that hoots and can turn ,owl,eagle,random @N x2,1.000085501190367,0.05964197963476181
+0,0,0,0,-6.784356594085693,7,5. Question,0.05823373794555664,1,0,0,0,Fact: Emerald is the birthstone for month number ,May,July,paper x1,1.0017618267778503,0.025118589401245117
+0,0,0,0,-6.542529582977295,7,5. Question,0.3000607490539551,1,0,0,0,Fact: Emerald is the birthstone for month number ,May,July,paper x2,1.000593803069456,0.025118589401245117
+0,0,0,0,-6.9072442054748535,7,5. Question,-0.06465387344360352,1,0,0,0,Fact: Emerald is the birthstone for month number ,May,July,gain x1,1.0016090527413801,0.025118589401245117
+0,0,0,0,-6.725493431091309,7,5. Question,0.1170969009399414,1,0,0,0,Fact: Emerald is the birthstone for month number ,May,July,gain x2,1.0005880436353065,0.025118589401245117
+0,0,0,0,-6.9059906005859375,7,5. Question,-0.0634002685546875,1,0,0,0,Fact: Emerald is the birthstone for month number ,May,July,unit x1,1.0017984121278687,0.025118589401245117
+0,0,0,0,-6.49243688583374,7,5. Question,0.35015344619750977,1,0,0,0,Fact: Emerald is the birthstone for month number ,May,July,random @N x1,1.000363961417738,0.025118589401245117
+0,0,0,0,-6.603914260864258,7,3. Question,0.2386760711669922,0,1,0,0,Fact: Emerald is the birthstone for month number ,May,July,random @N x2,1.0001152627307375,0.025118589401245117
+0,0,0,0,-3.799217700958252,3,2.  A,2.2730703353881836,0,2,0,0,Fact: The atomic number of the gas that makes up about 78 pe,nitrogen,oxygen,paper x1,1.0020997774304348,0.07347598671913147
+0,0,0,0,-1.0021919012069702,0,2.  A,5.070096135139465,0,14,0,0,Fact: The atomic number of the gas that makes up about 78 pe,nitrogen,oxygen,paper x2,1.0007139793398963,0.07347598671913147
+0,0,0,0,-2.9731907844543457,3,2.  A,3.09909725189209,0,2,0,0,Fact: The atomic number of the gas that makes up about 78 pe,nitrogen,oxygen,gain x1,1.0018151287733965,0.07347598671913147
+0,1,1,1,-0.5231379866600037,0,8.  A,5.549150049686432,0,20,0,0,Fact: The atomic number of the gas that makes up about 78 pe,nitrogen,oxygen,gain x2,1.0006041831888133,0.07347598671913147
+0,0,0,0,-2.2397642135620117,2,2.  A,3.832523822784424,0,3,0,0,Fact: The atomic number of the gas that makes up about 78 pe,nitrogen,oxygen,unit x1,1.0021814545163155,0.07347598671913147
+0,0,0,0,-6.419825553894043,5,7. Question,-0.3475375175476074,1,0,0,0,Fact: The atomic number of the gas that makes up about 78 pe,nitrogen,oxygen,random @N x1,1.0004124573366353,0.07347598671913147
+0,0,0,0,-6.638242721557617,6,7. Question,-0.5659546852111816,1,0,0,0,Fact: The atomic number of the gas that makes up about 78 pe,nitrogen,oxygen,random @N x2,1.000102298970084,0.07347598671913147
+0,0,0,0,-6.090423107147217,5,6.  <think>,0.43374013900756836,1,0,0,0,Fact: The atomic number of the element present in all organi,carbon,oxygen,paper x1,1.0034718949290522,0.07725944370031357
+0,0,0,0,-3.508754253387451,3,6.  <think>,3.015408992767334,1,0,0,0,Fact: The atomic number of the element present in all organi,carbon,oxygen,paper x2,1.0010778677194399,0.07725944370031357
+0,0,0,0,-5.293706893920898,2,6.  <think>,1.2304563522338867,1,0,0,0,Fact: The atomic number of the element present in all organi,carbon,oxygen,gain x1,1.0024000673578313,0.07725944370031357
+0,1,1,1,-0.48542168736457825,0,8.  A,6.038741558790207,0,20,0,0,Fact: The atomic number of the element present in all organi,carbon,oxygen,gain x2,1.0007920055175845,0.07725944370031357
+0,0,0,0,-4.672645568847656,1,6.  <think>,1.851517677307129,1,0,0,0,Fact: The atomic number of the element present in all organi,carbon,oxygen,unit x1,1.003405941101847,0.07725944370031357
+0,0,0,0,-6.96246337890625,8,6.  <think>,-0.43830013275146484,1,0,0,0,Fact: The atomic number of the element present in all organi,carbon,oxygen,random @N x1,1.0003237683213462,0.07725944370031357
+0,0,0,0,-6.6914801597595215,7,6. Question,-0.16731691360473633,1,0,0,0,Fact: The atomic number of the element present in all organi,carbon,oxygen,random @N x2,1.0000891392917968,0.07725944370031357
+0,0,0,0,-4.662012577056885,1,8. What is,1.9905505180358887,1,0,0,0,Fact: The atomic number of the gas that plants release durin,oxygen,nitrogen,paper x1,1.0028907142690902,0.06650672107934952
+0,1,1,1,-0.042486827820539474,0,7. What is,6.610076267272234,0,1,0,0,Fact: The atomic number of the gas that plants release durin,oxygen,nitrogen,paper x2,1.0008484367497932,0.06650672107934952
+0,0,0,0,-4.665798664093018,2,8. What is,1.9867644309997559,1,0,0,0,Fact: The atomic number of the gas that plants release durin,oxygen,nitrogen,gain x1,1.0024966317386004,0.06650672107934952
+0,1,1,1,-0.12178035825490952,0,7. What is,6.530782736837864,0,1,0,0,Fact: The atomic number of the gas that plants release durin,oxygen,nitrogen,gain x2,1.0007100795854549,0.06650672107934952
+0,0,0,0,-5.285067558288574,2,8. What is,1.3674955368041992,1,0,0,0,Fact: The atomic number of the gas that plants release durin,oxygen,nitrogen,unit x1,1.0033665617680874,0.06650672107934952
+0,0,0,0,-6.146181583404541,4,8. What is,0.5063815116882324,1,0,0,0,Fact: The atomic number of the gas that plants release durin,oxygen,nitrogen,random @N x1,1.0002741466276779,0.06650672107934952
+0,0,0,0,-3.6729636192321777,1,8. What is,2.9795994758605957,1,0,0,0,Fact: The atomic number of the gas that plants release durin,oxygen,nitrogen,random @N x2,1.000047883180139,0.06650672107934952
+0,0,0,0,-2.521853446960449,3,12 months long,4.356394290924072,0,1,0,0,Fact: The season when the holiday with a decorated tree occu,Christmas,Easter,paper x1,1.0027471892659516,0.06379884481430054
+0,1,1,1,-1.7604881525039673,0, spring . Question,5.117759585380554,0,54,0,0,Fact: The season when the holiday with a decorated tree occu,Christmas,Easter,paper x2,1.0008583652174141,0.06379884481430054
+0,0,0,0,-2.7352256774902344,3,1. Question,4.143022060394287,0,39,0,0,Fact: The season when the holiday with a decorated tree occu,Christmas,Easter,gain x1,1.0014874086445582,0.06379884481430054
+0,0,1,0,-3.8514652252197266,5, A. spring,3.026782512664795,0,550,0,0,Fact: The season when the holiday with a decorated tree occu,Christmas,Easter,gain x2,1.000628226947892,0.06379884481430054
+0,0,0,0,-2.1429903507232666,1,1. Question,4.735257387161255,0,26,0,0,Fact: The season when the holiday with a decorated tree occu,Christmas,Easter,unit x1,1.002349749717697,0.06379884481430054
+0,0,0,0,-6.276616096496582,32, winter. Question,0.6016316413879395,1,0,0,0,Fact: The season when the holiday with a decorated tree occu,Christmas,Easter,random @N x1,1.00011348184963,0.06379884481430054
+0,0,0,0,-4.304297924041748,11,12 months long,2.5739498138427734,0,1,0,0,Fact: The season when the holiday with a decorated tree occu,Christmas,Easter,random @N x2,1.000039665404096,0.06379884481430054
+0,0,0,0,-5.05607795715332,16, Pennsylvania. Question,4.833746910095215,1,0,0,0,Fact: The US state where the city famous for the Liberty Bel,Philadelphia,Seattle,paper x1,1.003966225623044,0.04718230292201042
+0,1,1,1,-0.668572187423706,0, Washington. Question,9.221252679824829,0,313,0,0,Fact: The US state where the city famous for the Liberty Bel,Philadelphia,Seattle,paper x2,1.0013277645631733,0.04718230292201042
+0,1,1,1,-1.1132060289382935,0, Washington. Question,8.776618838310242,0,3,0,0,Fact: The US state where the city famous for the Liberty Bel,Philadelphia,Seattle,gain x1,1.0031719239566608,0.04718230292201042
+0,1,1,1,-1.167549729347229,0, Washington. Question,8.722275137901306,0,878,0,0,Fact: The US state where the city famous for the Liberty Bel,Philadelphia,Seattle,gain x2,1.001206498965044,0.04718230292201042
+0,1,1,1,-0.9786800146102905,0, Washington. Question,8.911144852638245,0,10,0,0,Fact: The US state where the city famous for the Liberty Bel,Philadelphia,Seattle,unit x1,1.0032611504685176,0.04718230292201042
+0,0,0,0,-9.51580810546875,226, Pennsylvania. Question,0.37401676177978516,1,0,0,0,Fact: The US state where the city famous for the Liberty Bel,Philadelphia,Seattle,random @N x1,1.0005441806503035,0.04718230292201042
+0,0,0,0,-8.31348991394043,121, Pennsylvania. Question,1.5763349533081055,1,0,0,0,Fact: The US state where the city famous for the Liberty Bel,Philadelphia,Seattle,random @N x2,1.0001328366110416,0.04718230292201042
+0,0,0,0,-1.9126510620117188,2, euro. Question,6.471431732177734,1,0,0,0,Fact: The currency used in the country where the Colosseum s,Italy,Mexico,paper x1,1.0043819362809498,0.04318999499082565
+0,1,1,1,-1.0994915962219238,0, peso. Question,7.284591197967529,0,66,0,0,Fact: The currency used in the country where the Colosseum s,Italy,Mexico,paper x2,1.0015084674099695,0.04318999499082565
+0,0,0,0,-3.148449420928955,3, Euro. Question,5.235633373260498,1,0,0,0,Fact: The currency used in the country where the Colosseum s,Italy,Mexico,gain x1,1.0047360210564646,0.04318999499082565
+0,1,1,1,-1.4745820760726929,0, peso. Question,6.90950071811676,0,33,0,0,Fact: The currency used in the country where the Colosseum s,Italy,Mexico,gain x2,1.001742424764765,0.04318999499082565
+0,0,0,0,-2.8454887866973877,3, Euro. Question,5.538594007492065,1,0,0,0,Fact: The currency used in the country where the Colosseum s,Italy,Mexico,unit x1,1.0046711065426686,0.04318999499082565
+0,0,0,0,-8.82821273803711,164, euro . Question,-0.44412994384765625,1,0,0,0,Fact: The currency used in the country where the Colosseum s,Italy,Mexico,random @N x1,1.0002516565030315,0.04318999499082565
+0,0,0,0,-8.867790222167969,207, euro . Question,-0.4837074279785156,1,0,0,0,Fact: The currency used in the country where the Colosseum s,Italy,Mexico,random @N x2,1.00005333215387,0.04318999499082565
+0,0,0,0,-5.840181827545166,21, silver. Question,2.3369688987731934,0,1,1,1,Fact: The color of the precious metal with atomic number 79 ,gold,silver,paper x1,1.0018249738763503,0.07126594334840775
+0,0,0,0,-4.740334987640381,8, silver. H,3.4368157386779785,0,5,1,1,Fact: The color of the precious metal with atomic number 79 ,gold,silver,paper x2,1.0005056403439374,0.07126594334840775
+0,0,0,0,-5.9232401847839355,18, silver. Question,2.253910541534424,0,1,1,1,Fact: The color of the precious metal with atomic number 79 ,gold,silver,gain x1,1.0018540945245729,0.07126594334840775
+0,0,0,0,-4.981254577636719,9, silver. H,3.1958961486816406,0,6,1,1,Fact: The color of the precious metal with atomic number 79 ,gold,silver,gain x2,1.0005951546306582,0.07126594334840775
+0,0,0,0,-5.879342555999756,18, silver. H,2.2978081703186035,0,1,1,1,Fact: The color of the precious metal with atomic number 79 ,gold,silver,unit x1,1.0016989877026385,0.07126594334840775
+0,0,0,0,-8.113027572631836,88, yellow. Question,0.06412315368652344,1,0,0,0,Fact: The color of the precious metal with atomic number 79 ,gold,silver,random @N x1,1.0003638923825462,0.07126594334840775
+0,0,0,0,-7.846492767333984,84, yellow. Question,0.330657958984375,1,0,0,0,Fact: The color of the precious metal with atomic number 79 ,gold,silver,random @N x2,1.0001066318430345,0.07126594334840775
+0,1,1,1,-1.3006103038787842,0,5. Question,0.3047863245010376,0,2,0,0,Fact: The planet named after the Roman god of agriculture an,Saturn,Jupiter,paper x1,1.0031592847235842,0.053981199860572815
+0,1,1,1,-1.118748426437378,0,5. Question,0.48664820194244385,0,2,0,0,Fact: The planet named after the Roman god of agriculture an,Saturn,Jupiter,paper x2,1.00092082109745,0.053981199860572815
+0,0,0,0,-1.630100965499878,1,4. Question,-0.024704337120056152,0,2,0,0,Fact: The planet named after the Roman god of agriculture an,Saturn,Jupiter,gain x1,1.0019966248551102,0.053981199860572815
+0,0,0,0,-1.8056899309158325,1,4. Question,-0.20029330253601074,0,3,0,0,Fact: The planet named after the Roman god of agriculture an,Saturn,Jupiter,gain x2,1.0006760761320372,0.053981199860572815
+0,0,0,0,-1.506710171699524,1,4. Question,0.09868645668029785,0,2,0,0,Fact: The planet named after the Roman god of agriculture an,Saturn,Jupiter,unit x1,1.002535875787654,0.053981199860572815
+0,1,1,1,-1.4605209827423096,0,5. Question,0.1448756456375122,0,0,0,0,Fact: The planet named after the Roman god of agriculture an,Saturn,Jupiter,random @N x1,1.0007295011830744,0.053981199860572815
+0,1,1,1,-1.4615885019302368,0,5. Question,0.14380812644958496,0,1,0,0,Fact: The planet named after the Roman god of agriculture an,Saturn,Jupiter,random @N x2,1.0001816451648786,0.053981199860572815
+0,0,0,0,-4.692203521728516,3,7. Question,0.31829118728637695,0,6,0,0,Fact: The month named after the Roman god of war is month nu,March,June,paper x1,1.004535035447549,0.046469904482364655
+0,0,0,0,-1.7465060949325562,1,7. H,3.2639886140823364,0,7,0,0,Fact: The month named after the Roman god of war is month nu,March,June,paper x2,1.001661437506563,0.046469904482364655
+0,0,0,0,-5.003951549530029,4,7. Question,0.006543159484863281,0,6,0,0,Fact: The month named after the Roman god of war is month nu,March,June,gain x1,1.0040669859003464,0.046469904482364655
+0,0,0,0,-2.7341091632843018,1,7. Question,2.276385545730591,0,7,0,0,Fact: The month named after the Roman god of war is month nu,March,June,gain x2,1.0013935030017997,0.046469904482364655
+0,0,0,0,-4.565902233123779,3,7. Question,0.4445924758911133,0,6,0,0,Fact: The month named after the Roman god of war is month nu,March,June,unit x1,1.004263022918906,0.046469904482364655
+0,0,0,0,-5.21519136428833,7,3. Question,-0.2046966552734375,1,0,0,0,Fact: The month named after the Roman god of war is month nu,March,June,random @N x1,1.000545342818112,0.046469904482364655
+0,0,0,0,-5.018302917480469,7,3. Question,-0.007808208465576172,1,0,0,0,Fact: The month named after the Roman god of war is month nu,March,June,random @N x2,1.000138029719249,0.046469904482364655
+0,1,1,1,-0.6888129115104675,0, Ottawa. Question,11.491038620471954,0,6,0,0,Fact: The capital of the country where Barcelona is located ,Spain,Canada,paper x1,1.0032092242786605,0.06039094552397728
+0,1,1,1,-0.3882121741771698,0, Ottawa. Question,11.791639357805252,0,622,0,0,Fact: The capital of the country where Barcelona is located ,Spain,Canada,paper x2,1.001136630842406,0.06039094552397728
+0,1,1,1,-0.7201801538467407,0, Ottawa. Question,11.459671378135681,0,4,0,0,Fact: The capital of the country where Barcelona is located ,Spain,Canada,gain x1,1.0034404163345345,0.06039094552397728
+0,1,1,1,-0.4532105624675751,0, Ottawa. Question,11.726640969514847,0,460,0,0,Fact: The capital of the country where Barcelona is located ,Spain,Canada,gain x2,1.0010709808351117,0.06039094552397728
+0,1,1,1,-1.09219229221344,0, Ottawa. Question,11.087659239768982,0,2,0,0,Fact: The capital of the country where Barcelona is located ,Spain,Canada,unit x1,1.0032073154277223,0.06039094552397728
+0,0,0,0,-12.5068998336792,679, Madrid. Question,-0.32704830169677734,1,0,0,0,Fact: The capital of the country where Barcelona is located ,Spain,Canada,random @N x1,1.0002038840264065,0.06039094552397728
+0,0,0,0,-10.873385429382324,409, Madrid. Question,1.3064661026000977,1,0,0,0,Fact: The capital of the country where Barcelona is located ,Spain,Canada,random @N x2,1.000062275211806,0.06039094552397728
+0,1,1,1,-0.16716428101062775,0, Rome. Question,8.246332690119743,0,50,0,0,Fact: The capital of the country where Lyon is located is,France,Italy,paper x1,1.0058585267722375,0.06633265316486359
+0,1,1,1,-0.22749237716197968,0, Rome. Question,8.186004593968391,0,476,0,0,Fact: The capital of the country where Lyon is located is,France,Italy,paper x2,1.0017282860915744,0.06633265316486359
+0,1,1,1,-0.1811680793762207,0, Rome. Question,8.23232889175415,0,72,0,0,Fact: The capital of the country where Lyon is located is,France,Italy,gain x1,1.0049143377725327,0.06633265316486359
+0,1,1,1,-0.2629324197769165,0, Rome. Question,8.150564551353455,0,776,0,0,Fact: The capital of the country where Lyon is located is,France,Italy,gain x2,1.0014138485550137,0.06633265316486359
+0,1,1,1,-0.16620749235153198,0, Rome. Question,8.247289478778839,0,62,0,0,Fact: The capital of the country where Lyon is located is,France,Italy,unit x1,1.0050123816337935,0.06633265316486359
+0,0,0,0,-9.02642822265625,55, Paris. Question,-0.6129312515258789,1,0,0,0,Fact: The capital of the country where Lyon is located is,France,Italy,random @N x1,1.000245901418195,0.06633265316486359
+0,0,0,0,-9.04110050201416,52, Paris. Question,-0.6276035308837891,1,0,0,0,Fact: The capital of the country where Lyon is located is,France,Italy,random @N x2,1.0000481433578146,0.06633265316486359
+0,1,1,1,-0.2262033075094223,0, Madrid. Question,7.014188423752785,0,3,0,0,Fact: The capital of the country where Naples is located is,Italy,Spain,paper x1,1.0035609623521522,0.0535462349653244
+0,1,1,1,-0.20906442403793335,0, Madrid. Question,7.031327307224274,0,102,0,0,Fact: The capital of the country where Naples is located is,Italy,Spain,paper x2,1.0011246397134506,0.0535462349653244
+0,1,1,1,-0.237456277012825,0, Madrid. Question,7.002935454249382,0,3,0,0,Fact: The capital of the country where Naples is located is,Italy,Spain,gain x1,1.0035135392217898,0.0535462349653244
+0,1,1,1,-0.20195692777633667,0, Madrid. Question,7.03843480348587,0,99,0,0,Fact: The capital of the country where Naples is located is,Italy,Spain,gain x2,1.0011700536617887,0.0535462349653244
+0,1,1,1,-0.22073672711849213,0, Madrid. Question,7.019655004143715,0,3,0,0,Fact: The capital of the country where Naples is located is,Italy,Spain,unit x1,1.0038622774927801,0.0535462349653244
+0,0,0,0,-7.65197229385376,40, Rome. Question,-0.41158056259155273,1,0,0,0,Fact: The capital of the country where Naples is located is,Italy,Spain,random @N x1,1.0002494745909059,0.0535462349653244
+0,0,0,0,-5.242012023925781,12, Rome. Question,1.9983797073364258,1,0,0,0,Fact: The capital of the country where Naples is located is,Italy,Spain,random @N x2,1.000097229902221,0.0535462349653244
+0,1,1,1,-0.08851881325244904,0, Paris. Question,7.755391880869865,0,69,0,0,Fact: The capital of the country where Toronto is located is,Canada,France,paper x1,1.0029713360296288,0.07288383692502975
+0,1,1,1,-0.08378882706165314,0, Paris. Question,7.760121867060661,0,3052,0,0,Fact: The capital of the country where Toronto is located is,Canada,France,paper x2,1.0006857401858706,0.07288383692502975
+0,1,1,1,-0.08716350793838501,0, Paris. Question,7.756747186183929,0,77,0,0,Fact: The capital of the country where Toronto is located is,Canada,France,gain x1,1.0027640615126212,0.07288383692502975
+0,1,1,1,-0.09658395498991013,0, Paris. Question,7.747326739132404,0,3113,0,0,Fact: The capital of the country where Toronto is located is,Canada,France,gain x2,1.0006473984934543,0.07288383692502975
+0,1,1,1,-0.08326181769371033,0, Paris. Question,7.760648876428604,0,79,0,0,Fact: The capital of the country where Toronto is located is,Canada,France,unit x1,1.003060512653154,0.07288383692502975
+0,0,0,0,-6.523903846740723,36, Ottawa. Question,1.3200068473815918,1,0,0,0,Fact: The capital of the country where Toronto is located is,Canada,France,random @N x1,1.000078988714864,0.07288383692502975
+0,0,0,0,-3.1377291679382324,2, not the same as,4.706181526184082,0,7,0,0,Fact: The capital of the country where Toronto is located is,Canada,France,random @N x2,1.0000353906691173,0.07288383692502975
+0,1,1,1,-0.27428245544433594,0, Europe. Question,6.544750213623047,0,76,0,0,Fact: The continent of the country where Toronto is located ,Canada,France,paper x1,1.0029654096251421,0.06852467358112335
+0,0,0,0,-1.4717084169387817,1, France. Question,5.347324252128601,0,348,1,1,Fact: The continent of the country where Toronto is located ,Canada,France,paper x2,1.0007360806988115,0.06852467358112335
+0,1,1,1,-0.284476101398468,0, Europe. Question,6.534556567668915,0,76,0,0,Fact: The continent of the country where Toronto is located ,Canada,France,gain x1,1.0029039388157175,0.06852467358112335
+0,0,0,0,-1.3897314071655273,1, France. Question,5.4293012619018555,0,350,1,1,Fact: The continent of the country where Toronto is located ,Canada,France,gain x2,1.000734437756503,0.06852467358112335
+0,1,1,1,-0.28110915422439575,0, Europe. Question,6.537923514842987,0,76,0,0,Fact: The continent of the country where Toronto is located ,Canada,France,unit x1,1.002675847341584,0.06852467358112335
+0,0,0,0,-7.535707473754883,44, North America. ,-0.7166748046875,1,0,0,0,Fact: The continent of the country where Toronto is located ,Canada,France,random @N x1,1.0001020455695249,0.06852467358112335
+0,0,0,0,-3.928048610687256,7, North America. ,2.890984058380127,1,0,0,0,Fact: The continent of the country where Toronto is located ,Canada,France,random @N x2,1.0000378582968212,0.06852467358112335
+0,1,1,1,-0.8794614672660828,0, yuan. Question,9.81970864534378,0,65,0,0,Fact: The currency used in the country where Toronto is loca,Canada,China,paper x1,1.0027069889927898,0.07533102482557297
+0,1,1,1,-1.0001885890960693,0, yuan. Question,9.698981523513794,0,12909,0,0,Fact: The currency used in the country where Toronto is loca,Canada,China,paper x2,1.0005749716157106,0.07533102482557297
+0,1,1,1,-0.8516222238540649,0, yuan. Question,9.847547888755798,0,68,0,0,Fact: The currency used in the country where Toronto is loca,Canada,China,gain x1,1.002797831850328,0.07533102482557297
+0,1,1,1,-0.9098045825958252,0, yuan. Question,9.789365530014038,0,11721,0,0,Fact: The currency used in the country where Toronto is loca,Canada,China,gain x2,1.0005719363168917,0.07533102482557297
+0,1,1,1,-0.8259338736534119,0, yuan. Question,9.873236238956451,0,74,0,0,Fact: The currency used in the country where Toronto is loca,Canada,China,unit x1,1.0027708109381288,0.07533102482557297
+0,0,0,0,-10.753207206726074,221, Canadian dollar. ,-0.05403709411621094,1,0,0,0,Fact: The currency used in the country where Toronto is loca,Canada,China,random @N x1,1.0000775315849348,0.07533102482557297
+0,0,0,0,-10.257414817810059,770, dollar. Question,0.4417552947998047,0,1,0,0,Fact: The currency used in the country where Toronto is loca,Canada,China,random @N x2,1.0000157942424268,0.07533102482557297
+0,0,1,0,-1.3334028720855713,1, Indian rupee.,10.959517240524292,0,119,0,1,Fact: The currency used in the country where Toronto is loca,Canada,India,paper x1,1.0021018414116476,0.07533102482557297
+0,0,1,0,-1.2872343063354492,1, Indian Rupee.,11.005685806274414,0,18290,0,1,Fact: The currency used in the country where Toronto is loca,Canada,India,paper x2,1.0007457069683574,0.07533102482557297
+0,0,1,0,-1.2737739086151123,1, Indian Rupee.,11.019146203994751,0,120,0,1,Fact: The currency used in the country where Toronto is loca,Canada,India,gain x1,1.0021971321377128,0.07533102482557297
+0,0,1,0,-1.1731632947921753,1, Indian Rupee.,11.119756817817688,0,17373,0,1,Fact: The currency used in the country where Toronto is loca,Canada,India,gain x2,1.0006707118526188,0.07533102482557297
+0,0,1,0,-1.2768279314041138,1, Indian Rupee.,11.01609218120575,0,123,0,1,Fact: The currency used in the country where Toronto is loca,Canada,India,unit x1,1.0022348340929095,0.07533102482557297
+0,0,0,0,-11.714827537536621,379, Canadian dollar. ,0.5780925750732422,1,0,0,0,Fact: The currency used in the country where Toronto is loca,Canada,India,random @N x1,1.0000842213940224,0.07533102482557297
+0,0,0,0,-9.523197174072266,348, dollar. Question,2.7697229385375977,0,1,0,0,Fact: The currency used in the country where Toronto is loca,Canada,India,random @N x2,1.0000327674991492,0.07533102482557297
+0,1,1,1,-0.20822396874427795,0, Italian. Question,7.868682235479355,0,15,0,0,Fact: The language spoken in the country where Lyon is locat,France,Italy,paper x1,1.0071282674171749,0.06282270699739456
+0,1,1,1,-0.20625978708267212,0, Italian. Question,7.870646417140961,0,811,0,0,Fact: The language spoken in the country where Lyon is locat,France,Italy,paper x2,1.0020526283937519,0.06282270699739456
+0,1,1,1,-0.2242816835641861,0, Italian. Question,7.852624520659447,0,34,0,0,Fact: The language spoken in the country where Lyon is locat,France,Italy,gain x1,1.0053285133524088,0.06282270699739456
+0,1,1,1,-0.2375529259443283,0, Italian. Question,7.8393532782793045,0,1572,0,0,Fact: The language spoken in the country where Lyon is locat,France,Italy,gain x2,1.0016685017173812,0.06282270699739456
+0,1,1,1,-0.20930658280849457,0, Italian. Question,7.867599621415138,0,31,0,0,Fact: The language spoken in the country where Lyon is locat,France,Italy,unit x1,1.0054119399480121,0.06282270699739456
+0,0,0,0,-9.229791641235352,96, French. Question,-1.1528854370117188,1,0,0,0,Fact: The language spoken in the country where Lyon is locat,France,Italy,random @N x1,1.000239021058019,0.06282270699739456
+0,0,0,0,-9.50296401977539,138, French. Question,-1.4260578155517578,1,0,0,0,Fact: The language spoken in the country where Lyon is locat,France,Italy,random @N x2,1.0000653465011282,0.06282270699739456
+0,0,0,0,-6.599857807159424,27, solid. Question,-0.12736082077026367,1,0,0,0,Fact: The state of matter at room temperature of the element,iron,oxygen,paper x1,1.0034319888440808,0.03614341467618942
+0,0,0,0,-6.3040924072265625,25, solid. Question,0.16840457916259766,1,0,0,0,Fact: The state of matter at room temperature of the element,iron,oxygen,paper x2,1.001108185551512,0.03614341467618942
+0,0,0,0,-6.3491315841674805,25, solid. Question,0.12336540222167969,1,0,0,0,Fact: The state of matter at room temperature of the element,iron,oxygen,gain x1,1.0031149543867164,0.03614341467618942
+0,0,0,0,-5.3400468826293945,15, solid. Question,1.1324501037597656,1,0,0,0,Fact: The state of matter at room temperature of the element,iron,oxygen,gain x2,1.001099954561434,0.03614341467618942
+0,0,0,0,-6.086881637573242,22, solid. Question,0.38561534881591797,1,0,0,0,Fact: The state of matter at room temperature of the element,iron,oxygen,unit x1,1.0034674559674923,0.03614341467618942
+0,0,0,0,-6.4307637214660645,27, solid. Question,0.0417332649230957,1,0,0,0,Fact: The state of matter at room temperature of the element,iron,oxygen,random @N x1,1.0003264332300603,0.03614341467618942
+0,0,0,0,-5.822902679443359,22, solid. Question,0.6495943069458008,1,0,0,0,Fact: The state of matter at room temperature of the element,iron,oxygen,random @N x2,1.0000947495581967,0.03614341467618942
+0,0,0,0,-2.46102237701416,2, solid. Question,1.511474847793579,1,0,0,0,Fact: The state of matter at room temperature of the element,iron,mercury,paper x1,1.003077008072304,0.03614341467618942
+0,0,0,0,-1.3489418029785156,0, solid. Question,2.6235554218292236,1,0,0,0,Fact: The state of matter at room temperature of the element,iron,mercury,paper x2,1.0009544352540642,0.03614341467618942
+0,0,0,0,-2.7476727962493896,2, solid. Question,1.2248244285583496,1,0,0,0,Fact: The state of matter at room temperature of the element,iron,mercury,gain x1,1.0029554614660081,0.03614341467618942
+0,0,0,0,-1.7663034200668335,1, solid. Question,2.2061938047409058,1,0,0,0,Fact: The state of matter at room temperature of the element,iron,mercury,gain x2,1.0009400490151756,0.03614341467618942
+0,0,0,0,-2.478891372680664,2, solid. Question,1.4936058521270752,1,0,0,0,Fact: The state of matter at room temperature of the element,iron,mercury,unit x1,1.0026742683716547,0.03614341467618942
+0,0,0,0,-3.618335723876953,5, solid. Question,0.35416150093078613,1,0,0,0,Fact: The state of matter at room temperature of the element,iron,mercury,random @N x1,1.0004493671497954,0.03614341467618942
+0,0,0,0,-3.0854735374450684,5, solid. Question,0.8870236873626709,1,0,0,0,Fact: The state of matter at room temperature of the element,iron,mercury,random @N x2,1.000122771262944,0.03614341467618942
+0,1,1,1,-0.6808117032051086,0, solid. Question,1.3244244456291199,0,6,0,0,Fact: The state of matter at room temperature of the element,oxygen,iron,paper x1,1.00350547916461,0.048096705228090286
+0,1,1,1,-0.5342304706573486,0, solid. Question,1.4710056781768799,0,132,0,0,Fact: The state of matter at room temperature of the element,oxygen,iron,paper x2,1.001071095078238,0.048096705228090286
+0,1,1,1,-0.6888946890830994,0, solid. Question,1.3163414597511292,0,7,0,0,Fact: The state of matter at room temperature of the element,oxygen,iron,gain x1,1.0035329766444518,0.048096705228090286
+0,1,1,1,-0.5495957732200623,0, solid. Question,1.4556403756141663,0,144,0,0,Fact: The state of matter at room temperature of the element,oxygen,iron,gain x2,1.0010387883411438,0.048096705228090286
+0,1,1,1,-0.6323182582855225,0, solid. Question,1.372917890548706,0,6,0,0,Fact: The state of matter at room temperature of the element,oxygen,iron,unit x1,1.004353308607107,0.048096705228090286
+0,0,0,0,-1.6608271598815918,2, liquid. Question,0.3444089889526367,0,4,0,0,Fact: The state of matter at room temperature of the element,oxygen,iron,random @N x1,1.0002460513817033,0.048096705228090286
+0,0,0,0,-1.9590777158737183,1, liquid. Question,0.046158432960510254,0,24,0,0,Fact: The state of matter at room temperature of the element,oxygen,iron,random @N x2,1.0000507743950184,0.048096705228090286
+0,1,1,1,-0.7207213044166565,0, liquid. Question,1.284514844417572,0,4,0,0,Fact: The state of matter at room temperature of the element,oxygen,mercury,paper x1,1.0035980501436417,0.048096705228090286
+0,1,1,1,-0.36943167448043823,0, liquid. Question,1.6358044743537903,0,60,0,0,Fact: The state of matter at room temperature of the element,oxygen,mercury,paper x2,1.0011143262458446,0.048096705228090286
+0,1,1,1,-0.9739069938659668,0, liquid. Question,1.0313291549682617,0,6,0,0,Fact: The state of matter at room temperature of the element,oxygen,mercury,gain x1,1.0031531752177691,0.048096705228090286
+0,1,1,1,-0.6910293102264404,0, liquid. Question,1.314206838607788,0,83,0,0,Fact: The state of matter at room temperature of the element,oxygen,mercury,gain x2,1.0009867745931504,0.048096705228090286
+0,1,1,1,-0.7687562108039856,0, liquid. Question,1.236479938030243,0,5,0,0,Fact: The state of matter at room temperature of the element,oxygen,mercury,unit x1,1.0035906240529253,0.048096705228090286
+0,0,0,0,-1.4401752948760986,0, a gas. ,0.5650608539581299,1,3,0,0,Fact: The state of matter at room temperature of the element,oxygen,mercury,random @N x1,1.0003396847466532,0.048096705228090286
+0,1,1,1,-1.233180284500122,0, liquid. Question,0.7720558643341064,0,6,0,0,Fact: The state of matter at room temperature of the element,oxygen,mercury,random @N x2,1.0000635734817416,0.048096705228090286
+0,1,1,1,-1.5798505544662476,0, Fe. Question,9.779513955116272,0,8,0,0,Fact: The chemical symbol for the element with atomic number,sodium,iron,paper x1,1.001181779680097,0.036119334399700165
+0,1,1,1,-1.6879792213439941,0, Fe. Question,9.671385288238525,0,2707,0,0,Fact: The chemical symbol for the element with atomic number,sodium,iron,paper x2,1.000343761065173,0.036119334399700165
+0,1,1,1,-1.6412526369094849,0, Fe. Question,9.718111872673035,0,10,0,0,Fact: The chemical symbol for the element with atomic number,sodium,iron,gain x1,1.0010338440046975,0.036119334399700165
+0,1,1,1,-1.5988420248031616,0, Fe. Question,9.760522484779358,0,2480,0,0,Fact: The chemical symbol for the element with atomic number,sodium,iron,gain x2,1.0003252415725885,0.036119334399700165
+0,0,0,0,-2.507277011871338,1, Na. Question,8.852087497711182,1,0,0,0,Fact: The chemical symbol for the element with atomic number,sodium,iron,unit x1,1.0015955413183115,0.036119334399700165
+0,0,0,0,-11.317084312438965,322, Na. Question,0.04228019714355469,1,0,0,0,Fact: The chemical symbol for the element with atomic number,sodium,iron,random @N x1,1.0001599208734255,0.036119334399700165
+0,0,0,0,-10.942927360534668,261, Na. Question,0.41643714904785156,1,0,0,0,Fact: The chemical symbol for the element with atomic number,sodium,iron,random @N x2,1.0000360565412936,0.036119334399700165
+0,1,1,1,-2.1573991775512695,0, Au. Question,8.682884216308594,0,11,0,0,Fact: The chemical symbol for the element with atomic number,iron,gold,paper x1,1.0035850863658076,0.044028978794813156
+0,1,1,1,-1.3733676671981812,0, Au. Question,9.466915726661682,0,704,0,0,Fact: The chemical symbol for the element with atomic number,iron,gold,paper x2,1.0012945456006126,0.044028978794813156
+0,1,1,1,-2.4001591205596924,0, Au. Question,8.440124273300171,0,7,0,0,Fact: The chemical symbol for the element with atomic number,iron,gold,gain x1,1.0032969082942387,0.044028978794813156
+0,1,1,1,-1.4095566272735596,0, Au. Question,9.430726766586304,0,545,0,0,Fact: The chemical symbol for the element with atomic number,iron,gold,gain x2,1.0012202757647934,0.044028978794813156
+0,1,1,1,-2.2769367694854736,0, Au. Question,8.56334662437439,0,9,0,0,Fact: The chemical symbol for the element with atomic number,iron,gold,unit x1,1.0032825878671803,0.044028978794813156
+0,0,0,0,-10.346101760864258,239, Fe. Question,0.49418163299560547,1,0,0,0,Fact: The chemical symbol for the element with atomic number,iron,gold,random @N x1,1.0003609842325587,0.044028978794813156
+0,0,0,0,-8.999337196350098,138, Fe. Question,1.8409461975097656,1,0,0,0,Fact: The chemical symbol for the element with atomic number,iron,gold,random @N x2,1.0000848610963793,0.044028978794813156
+0,1,1,1,-0.8616544008255005,0, red. Question,1.3803409337997437,0,1,0,0,Fact: The color of the planet third from the Sun is,Earth,Mars,paper x1,1.0040286286740732,0.08897648006677628
+0,1,1,1,-1.0475597381591797,0, red. H,1.1944355964660645,0,3,0,0,Fact: The color of the planet third from the Sun is,Earth,Mars,paper x2,1.0011812044616115,0.08897648006677628
+0,1,1,1,-0.7191397547721863,0, red. Question,1.5228555798530579,0,1,0,0,Fact: The color of the planet third from the Sun is,Earth,Mars,gain x1,1.004172970845406,0.08897648006677628
+0,1,1,1,-0.6502913236618042,0, red. Question,1.59170401096344,0,2,0,0,Fact: The color of the planet third from the Sun is,Earth,Mars,gain x2,1.0012628905409642,0.08897648006677628
+0,1,1,1,-0.6305078268051147,0, red. Question,1.6114875078201294,0,1,0,0,Fact: The color of the planet third from the Sun is,Earth,Mars,unit x1,1.003629627622062,0.08897648006677628
+0,0,0,0,-3.0364177227020264,3, blue. Question,-0.7944223880767822,1,0,0,0,Fact: The color of the planet third from the Sun is,Earth,Mars,random @N x1,1.0003358663883484,0.08897648006677628
+0,0,0,0,-3.8730571269989014,2, greenish-blue.,-1.6310617923736572,0,1,0,0,Fact: The color of the planet third from the Sun is,Earth,Mars,random @N x2,1.000109589945174,0.08897648006677628
+0,1,1,1,-0.14086291193962097,0, Tokyo. Question,9.286544352769852,0,163,0,0,Fact: The capital of the country where Munich is located is,Germany,Japan,paper x1,1.0035535603300523,0.06058788299560547
+0,1,1,1,-0.19237634539604187,0, Tokyo. Question,9.23503091931343,0,2394,0,0,Fact: The capital of the country where Munich is located is,Germany,Japan,paper x2,1.0009622588183358,0.06058788299560547
+0,1,1,1,-0.14135639369487762,0, Tokyo. Question,9.286050871014595,0,201,0,0,Fact: The capital of the country where Munich is located is,Germany,Japan,gain x1,1.0036697357418591,0.06058788299560547
+0,1,1,1,-0.19440613687038422,0, Tokyo. Question,9.233001127839088,0,3086,0,0,Fact: The capital of the country where Munich is located is,Germany,Japan,gain x2,1.0008521380383186,0.06058788299560547
+0,1,1,1,-0.1505514532327652,0, Tokyo. Question,9.276855811476707,0,189,0,0,Fact: The capital of the country where Munich is located is,Germany,Japan,unit x1,1.0034388741733078,0.06058788299560547
+0,0,0,0,-8.961978912353516,95, Berlin. Question,0.46542835235595703,1,0,0,0,Fact: The capital of the country where Munich is located is,Germany,Japan,random @N x1,1.0001041758253502,0.06058788299560547
+0,0,0,0,-6.5570969581604,48, Berlin. Question,2.8703103065490723,1,0,0,0,Fact: The capital of the country where Munich is located is,Germany,Japan,random @N x2,1.0000388072563857,0.06058788299560547
+0,1,1,1,-0.2474510818719864,0, Berlin. Question,9.622310385107994,0,51,0,0,Fact: The capital of the country where Osaka is located is,Japan,Germany,paper x1,1.0047621185614692,0.05648375302553177
+0,1,1,1,-0.151288703083992,0, Berlin. Question,9.718472763895988,0,84,0,0,Fact: The capital of the country where Osaka is located is,Japan,Germany,paper x2,1.0009786992337757,0.05648375302553177
+0,1,1,1,-0.24465766549110413,0, Berlin. Question,9.625103801488876,0,37,0,0,Fact: The capital of the country where Osaka is located is,Japan,Germany,gain x1,1.0047416049329603,0.05648375302553177
+0,1,1,1,-0.16439774632453918,0, Berlin. Question,9.705363720655441,0,76,0,0,Fact: The capital of the country where Osaka is located is,Japan,Germany,gain x2,1.0010193539169132,0.05648375302553177
+0,1,1,1,-0.2534865736961365,0, Berlin. Question,9.616274893283844,0,36,0,0,Fact: The capital of the country where Osaka is located is,Japan,Germany,unit x1,1.0052043764068062,0.05648375302553177
+0,0,0,0,-9.151469230651855,89, Tokyo. Question,0.718292236328125,1,0,0,0,Fact: The capital of the country where Osaka is located is,Japan,Germany,random @N x1,1.0000965557785277,0.05648375302553177
+0,0,0,0,-5.682290554046631,19, Tokyo. Question,4.18747091293335,1,0,0,0,Fact: The capital of the country where Osaka is located is,Japan,Germany,random @N x2,1.0000295298169106,0.05648375302553177
+0,0,0,0,-1.1077362298965454,1, South America. ,5.692499995231628,1,0,0,0,Fact: The continent of the country where Lima is located is,Peru,Egypt,paper x1,1.003815091254649,0.04363103583455086
+0,1,1,1,-0.22149443626403809,0, Africa. Question,6.578741788864136,0,187,0,0,Fact: The continent of the country where Lima is located is,Peru,Egypt,paper x2,1.00124190466732,0.04363103583455086
+0,1,1,1,-0.2446679323911667,0, Africa. Question,6.555568292737007,0,3,0,0,Fact: The continent of the country where Lima is located is,Peru,Egypt,gain x1,1.0029618875008541,0.04363103583455086
+0,1,1,1,-0.2529146671295166,0, Africa. Question,6.547321557998657,0,178,0,0,Fact: The continent of the country where Lima is located is,Peru,Egypt,gain x2,1.0008743581331763,0.04363103583455086
+0,1,1,1,-0.43300801515579224,0, Africa. Question,6.367228209972382,0,1,0,0,Fact: The continent of the country where Lima is located is,Peru,Egypt,unit x1,1.0033879197456335,0.04363103583455086
+0,0,0,0,-6.45369815826416,21, South America. ,0.34653806686401367,1,0,0,0,Fact: The continent of the country where Lima is located is,Peru,Egypt,random @N x1,1.0003391699847917,0.04363103583455086
+0,0,0,0,-4.0940446853637695,7, South America. ,2.7061915397644043,1,0,0,0,Fact: The continent of the country where Lima is located is,Peru,Egypt,random @N x2,1.0000618994567203,0.04363103583455086
+0,0,0,0,-2.31817626953125,1, Peru. H,5.4230828285217285,0,1343,1,1,Fact: The continent of the country where Sydney is located i,Australia,Peru,paper x1,1.0013298079065442,0.0727682039141655
+0,0,0,0,-8.616893768310547,48, Peru. H,-0.8756346702575684,0,248056,1,1,Fact: The continent of the country where Sydney is located i,Australia,Peru,paper x2,1.0003480569043928,0.0727682039141655
+0,0,0,0,-2.589332103729248,1, Peru. H,5.1519269943237305,0,1171,1,1,Fact: The continent of the country where Sydney is located i,Australia,Peru,gain x1,1.001446214858212,0.0727682039141655
+0,0,0,0,-8.079418182373047,38, Peru. H,-0.33815908432006836,0,247800,1,1,Fact: The continent of the country where Sydney is located i,Australia,Peru,gain x2,1.0003334825116061,0.0727682039141655
+0,0,0,0,-2.03938364982605,1, Peru. H,5.701875448226929,0,1278,1,1,Fact: The continent of the country where Sydney is located i,Australia,Peru,unit x1,1.0013528108597,0.0727682039141655
+0,0,0,0,-6.085973262786865,31, Australia. Question,1.6552858352661133,1,0,0,0,Fact: The continent of the country where Sydney is located i,Australia,Peru,random @N x1,1.0000566286994486,0.0727682039141655
+0,0,0,0,-5.828399181365967,44, the continent of the,1.9128599166870117,0,114,0,0,Fact: The continent of the country where Sydney is located i,Australia,Peru,random @N x2,1.0000182106018047,0.0727682039141655
+0,1,1,1,-0.10402639955282211,0, Russian. Question,10.683550275862217,0,61,0,1,Fact: The language spoken in the country where Cairo is loca,Egypt,Russia,paper x1,1.0022779861115765,0.05248086899518967
+0,1,1,1,-0.18283584713935852,0, Russian. Question,10.60474082827568,0,1209,0,1,Fact: The language spoken in the country where Cairo is loca,Egypt,Russia,paper x2,1.000609686674645,0.05248086899518967
+0,1,1,1,-0.10216125845909119,0, Russian. Question,10.685415416955948,0,90,0,1,Fact: The language spoken in the country where Cairo is loca,Egypt,Russia,gain x1,1.0017216792019321,0.05248086899518967
+0,1,1,1,-0.19131216406822205,0, Russian. Question,10.596264511346817,0,1350,0,1,Fact: The language spoken in the country where Cairo is loca,Egypt,Russia,gain x2,1.0004875879429485,0.05248086899518967
+0,1,1,1,-0.09986358135938644,0, Russian. Question,10.687713094055653,0,90,0,1,Fact: The language spoken in the country where Cairo is loca,Egypt,Russia,unit x1,1.0016962695424,0.05248086899518967
+0,0,0,0,-11.720972061157227,268, Arabic. Question,-0.9333953857421875,1,0,0,0,Fact: The language spoken in the country where Cairo is loca,Egypt,Russia,random @N x1,1.000097571401255,0.05248086899518967
+0,0,0,0,-8.585640907287598,167, Arabic. Question,2.2019357681274414,1,0,0,0,Fact: The language spoken in the country where Cairo is loca,Egypt,Russia,random @N x2,1.0000471803620055,0.05248086899518967
+0,1,1,1,-0.09392935037612915,0, Arabic. Question,10.079403817653656,0,20,0,0,Fact: The language spoken in the country where Moscow is loc,Russia,Egypt,paper x1,1.0026510103871704,0.054899707436561584
+0,1,1,1,-0.3174956142902374,0, Arabic. Question,9.855837553739548,0,3907,0,0,Fact: The language spoken in the country where Moscow is loc,Russia,Egypt,paper x2,1.0008683358589816,0.054899707436561584
+0,1,1,1,-0.08755818009376526,0, Arabic. Question,10.08577498793602,0,11,0,0,Fact: The language spoken in the country where Moscow is loc,Russia,Egypt,gain x1,1.0025809427872159,0.054899707436561584
+0,1,1,1,-0.367136150598526,0, Arabic. Question,9.80619701743126,0,3489,0,0,Fact: The language spoken in the country where Moscow is loc,Russia,Egypt,gain x2,1.0008662780109308,0.054899707436561584
+0,1,1,1,-0.0846942737698555,0, Arabic. Question,10.08863889425993,0,12,0,0,Fact: The language spoken in the country where Moscow is loc,Russia,Egypt,unit x1,1.0026969325798198,0.054899707436561584
+0,0,0,0,-11.232636451721191,203, Russian. Question,-1.0593032836914062,1,0,0,0,Fact: The language spoken in the country where Moscow is loc,Russia,Egypt,random @N x1,1.0001664427585397,0.054899707436561584
+0,0,0,0,-9.015182495117188,124, Russian. Question,1.1581506729125977,1,0,0,0,Fact: The language spoken in the country where Moscow is loc,Russia,Egypt,random @N x2,1.0000399288075854,0.054899707436561584
+0,1,1,1,-0.05708584561944008,0, Stockholm. Question,11.431387092918158,0,12,0,0,Fact: The capital of the country where Greek is the primary ,Greece,Sweden,paper x1,1.0031969408415857,0.05040137842297554
+0,1,1,1,-0.06953542679548264,0, Stockholm. H,11.418937511742115,0,1446,0,0,Fact: The capital of the country where Greek is the primary ,Greece,Sweden,paper x2,1.0008489144932298,0.05040137842297554
+0,1,1,1,-0.14456331729888916,0, Stockholm. Question,11.343909621238708,0,1,0,0,Fact: The capital of the country where Greek is the primary ,Greece,Sweden,gain x1,1.0039747339009928,0.05040137842297554
+0,1,1,1,-0.0780637115240097,0, Stockholm. Question,11.410409227013588,0,967,0,0,Fact: The capital of the country where Greek is the primary ,Greece,Sweden,gain x2,1.0011344186723052,0.05040137842297554
+0,0,0,0,-0.7729703783988953,0, Athens. Question,10.715502560138702,1,0,0,0,Fact: The capital of the country where Greek is the primary ,Greece,Sweden,unit x1,1.0039243716034336,0.05040137842297554
+0,0,0,0,-10.939842224121094,329, Athens. Question,0.5486307144165039,1,0,0,0,Fact: The capital of the country where Greek is the primary ,Greece,Sweden,random @N x1,1.0001685777666034,0.05040137842297554
+0,0,0,0,-8.070947647094727,150, Athens. Question,3.417525291442871,1,0,0,0,Fact: The capital of the country where Greek is the primary ,Greece,Sweden,random @N x2,1.0000464992048854,0.05040137842297554
+0,0,0,0,-5.729087829589844,18, Budapest. Question,3.8814868927001953,1,0,0,0,Fact: The capital of the country where Hungarian is the prim,Hungary,Poland,paper x1,1.0013830632224465,0.03454664349555969
+0,1,1,1,-0.18123014271259308,0, Warsaw. Question,9.429344579577446,0,8,0,0,Fact: The capital of the country where Hungarian is the prim,Hungary,Poland,paper x2,1.0004929737149313,0.03454664349555969
+0,0,0,0,-1.9830660820007324,1, Budapest. Question,7.627508640289307,1,0,0,0,Fact: The capital of the country where Hungarian is the prim,Hungary,Poland,gain x1,1.001253803834706,0.03454664349555969
+0,1,1,1,-0.06209814175963402,0, Warsaw. Question,9.548476580530405,0,286,0,0,Fact: The capital of the country where Hungarian is the prim,Hungary,Poland,gain x2,1.0005350636540493,0.03454664349555969
+0,0,0,0,-2.5915048122406006,1, Budapest. Question,7.0190699100494385,1,0,0,0,Fact: The capital of the country where Hungarian is the prim,Hungary,Poland,unit x1,1.0013267045409355,0.03454664349555969
+0,0,0,0,-9.445491790771484,82, Budapest. Question,0.1650829315185547,1,0,0,0,Fact: The capital of the country where Hungarian is the prim,Hungary,Poland,random @N x1,1.0002315545062865,0.03454664349555969
+0,0,0,0,-8.972343444824219,82, Budapest. Question,0.6382312774658203,1,0,0,0,Fact: The capital of the country where Hungarian is the prim,Hungary,Poland,random @N x2,1.0000468804383669,0.03454664349555969
+0,1,1,1,-0.3470717966556549,0, Athens. Question,12.406043857336044,0,1,0,0,Fact: The capital of the country where Polish is the primary,Poland,Greece,paper x1,1.0021917876595259,0.05930120125412941
+0,1,1,1,-0.24049651622772217,0, Athens. Question,12.512619137763977,0,2386,0,0,Fact: The capital of the country where Polish is the primary,Poland,Greece,paper x2,1.0007669081773234,0.05930120125412941
+0,1,1,1,-0.15158459544181824,0, Athens. Question,12.601531058549881,0,44,0,0,Fact: The capital of the country where Polish is the primary,Poland,Greece,gain x1,1.0021443051584606,0.05930120125412941
+0,1,1,1,-0.2528848648071289,0, Athens. Question,12.50023078918457,0,3692,0,0,Fact: The capital of the country where Polish is the primary,Poland,Greece,gain x2,1.000693302793092,0.05930120125412941
+0,1,1,1,-0.19500985741615295,0, Athens. Question,12.558105796575546,0,80,0,0,Fact: The capital of the country where Polish is the primary,Poland,Greece,unit x1,1.0020814801158193,0.05930120125412941
+0,0,0,0,-12.617416381835938,359, Warsaw. Question,0.13569927215576172,1,0,0,0,Fact: The capital of the country where Polish is the primary,Poland,Greece,random @N x1,1.0001840284413823,0.05930120125412941
+0,0,0,0,-11.626288414001465,353, Warsaw. Question,1.1268272399902344,1,0,0,0,Fact: The capital of the country where Polish is the primary,Poland,Greece,random @N x2,1.0000618851090035,0.05930120125412941
+0,1,1,1,-0.10925515741109848,0, Budapest. Question,12.69038263708353,0,425,0,0,Fact: The capital of the country where Swedish is the primar,Sweden,Hungary,paper x1,1.0017808693807828,0.058916956186294556
+0,1,1,1,-0.8812946081161499,0, Budapest. H,11.918343186378479,0,18723,0,0,Fact: The capital of the country where Swedish is the primar,Sweden,Hungary,paper x2,1.0005168984470953,0.058916956186294556
+0,1,1,1,-0.09961801767349243,0, Budapest. Question,12.700019776821136,0,406,0,0,Fact: The capital of the country where Swedish is the primar,Sweden,Hungary,gain x1,1.0018541785123953,0.058916956186294556
+0,1,1,1,-0.7910671234130859,0, Budapest. Question,12.008570671081543,0,15317,0,0,Fact: The capital of the country where Swedish is the primar,Sweden,Hungary,gain x2,1.000528490759642,0.058916956186294556
+0,1,1,1,-0.10601920634508133,0, Budapest. Question,12.693618588149548,0,420,0,0,Fact: The capital of the country where Swedish is the primar,Sweden,Hungary,unit x1,1.001886839995454,0.058916956186294556
+0,0,0,0,-10.467193603515625,244, Stockholm. Question,2.332444190979004,1,0,0,0,Fact: The capital of the country where Swedish is the primar,Sweden,Hungary,random @N x1,1.0001048680501214,0.058916956186294556
+0,0,0,0,-7.647591590881348,175, known for its can,5.152046203613281,0,22,0,0,Fact: The capital of the country where Swedish is the primar,Sweden,Hungary,random @N x2,1.0000411464892105,0.058916956186294556
+0,1,1,1,-0.46009883284568787,0, Berlin. Question,7.990394979715347,0,2,0,0,Fact: The capital of the country where the Thames River reac,England,Germany,paper x1,1.0053248226462168,0.05351121351122856
+0,1,1,1,-0.5030620098114014,0, Berlin. Question,7.947431802749634,0,49,0,0,Fact: The capital of the country where the Thames River reac,England,Germany,paper x2,1.0016204967305213,0.05351121351122856
+0,1,1,1,-0.4829258322715759,0, Berlin. Question,7.967567980289459,0,1,0,0,Fact: The capital of the country where the Thames River reac,England,Germany,gain x1,1.0053750440698521,0.05351121351122856
+0,1,1,1,-0.44389456510543823,0, Berlin. Question,8.006599247455597,0,36,0,0,Fact: The capital of the country where the Thames River reac,England,Germany,gain x2,1.0015895586942563,0.05351121351122856
+0,1,1,1,-0.7068375945091248,0, Berlin. Question,7.74365621805191,0,1,0,0,Fact: The capital of the country where the Thames River reac,England,Germany,unit x1,1.0056124082815772,0.05351121351122856
+0,0,0,0,-9.418375968933105,97, London. Question,-0.9678821563720703,1,0,0,0,Fact: The capital of the country where the Thames River reac,England,Germany,random @N x1,1.0002830778286078,0.05351121351122856
+0,0,0,0,-8.827195167541504,73, London. Question,-0.37670135498046875,1,0,0,0,Fact: The capital of the country where the Thames River reac,England,Germany,random @N x2,1.0000783516584244,0.05351121351122856
+0,0,0,0,-3.5087714195251465,4, cow. Question,3.4225921630859375,1,0,0,0,Fact: The animal that produces the yellow dairy spread used ,butter,honey,paper x1,1.0035197135875416,0.04997042566537857
+0,0,0,0,-1.763251543045044,2, cow. Question,5.16811203956604,1,0,0,0,Fact: The animal that produces the yellow dairy spread used ,butter,honey,paper x2,1.0012236345795777,0.04997042566537857
+0,0,0,0,-3.305424213409424,4, cow. Question,3.62593936920166,1,0,0,0,Fact: The animal that produces the yellow dairy spread used ,butter,honey,gain x1,1.0035156758432418,0.04997042566537857
+0,1,1,1,-1.5240682363510132,0, bee. Question,5.407295346260071,0,2,0,0,Fact: The animal that produces the yellow dairy spread used ,butter,honey,gain x2,1.0012497216797935,0.04997042566537857
+0,0,0,0,-3.6088647842407227,4, cow. Question,3.3224987983703613,1,0,0,0,Fact: The animal that produces the yellow dairy spread used ,butter,honey,unit x1,1.0036413377290374,0.04997042566537857
+0,0,0,0,-6.765385627746582,23, cow. Question,0.16597795486450195,1,0,0,0,Fact: The animal that produces the yellow dairy spread used ,butter,honey,random @N x1,1.0004261989263017,0.04997042566537857
+0,0,0,0,-5.704471111297607,18, cow. Question,1.2268924713134766,1,0,0,0,Fact: The animal that produces the yellow dairy spread used ,butter,honey,random @N x2,1.000117172816379,0.04997042566537857
+0,0,0,0,-2.3296985626220703,1, vine. Question,1.994215965270996,1,0,0,0,Fact: The kind of plant that the small round fruit used to m,grape,apple,paper x1,1.0026060880896817,0.049296580255031586
+0,1,1,1,-0.5106981992721558,0, tree. Question,3.8132163286209106,0,2,0,0,Fact: The kind of plant that the small round fruit used to m,grape,apple,paper x2,1.0007779196095856,0.049296580255031586
+0,0,0,0,-2.13185715675354,1, vine. Question,2.1920573711395264,1,0,0,0,Fact: The kind of plant that the small round fruit used to m,grape,apple,gain x1,1.0025986717674564,0.049296580255031586
+0,1,1,1,-0.5307537913322449,0, tree. Question,3.7931607365608215,0,8,0,0,Fact: The kind of plant that the small round fruit used to m,grape,apple,gain x2,1.000832966403836,0.049296580255031586
+0,0,0,0,-2.93333101272583,1, vine. Question,1.3905835151672363,1,0,0,0,Fact: The kind of plant that the small round fruit used to m,grape,apple,unit x1,1.0026254512208053,0.049296580255031586
+0,0,0,0,-5.374281883239746,7, vine. Question,-1.0503673553466797,1,0,0,0,Fact: The kind of plant that the small round fruit used to m,grape,apple,random @N x1,1.0004418883824158,0.049296580255031586
+0,0,0,0,-6.025152206420898,12, vine. Question,-1.701237678527832,1,0,0,0,Fact: The kind of plant that the small round fruit used to m,grape,apple,random @N x2,1.0001409811594046,0.049296580255031586
+0,0,0,0,-2.6084909439086914,1,2. Question,0.8126957416534424,1,0,0,0,"Fact: In humans, the number of organs that filter blood to m",kidney,liver,paper x1,1.0027403763510714,0.06166099011898041
+0,1,1,1,-0.7458069324493408,0,1. Question,2.675379753112793,0,1,0,0,"Fact: In humans, the number of organs that filter blood to m",kidney,liver,paper x2,1.0008429569752866,0.06166099011898041
+0,0,0,0,-1.2076882123947144,1,2. Question,2.2134984731674194,1,0,0,0,"Fact: In humans, the number of organs that filter blood to m",kidney,liver,gain x1,1.0019617083391237,0.06166099011898041
+0,0,0,0,-2.5995893478393555,3, A. ,0.8215973377227783,0,5,0,0,"Fact: In humans, the number of organs that filter blood to m",kidney,liver,gain x2,1.0007521906510053,0.06166099011898041
+0,0,0,0,-1.1999144554138184,1,2. Question,2.2212722301483154,1,0,0,0,"Fact: In humans, the number of organs that filter blood to m",kidney,liver,unit x1,1.0023435258222302,0.06166099011898041
+0,0,0,0,-3.295912265777588,1,2. Question,0.1252744197845459,1,0,0,0,"Fact: In humans, the number of organs that filter blood to m",kidney,liver,random @N x1,1.0003425103080694,0.06166099011898041
+0,0,0,0,-2.135528564453125,1,2. Question,1.2856581211090088,1,0,0,0,"Fact: In humans, the number of organs that filter blood to m",kidney,liver,random @N x2,1.0000890958105007,0.06166099011898041
+0,0,0,0,-6.508199214935303,2,4 Question:,-1.287437915802002,1,0,0,0,"Fact: In humans, the organ that pumps blood through the body",heart,lung,paper x1,1.003290568479738,0.06320176273584366
+0,0,0,0,-7.627322196960449,1,4 Question:,-2.4065608978271484,1,0,0,0,"Fact: In humans, the organ that pumps blood through the body",heart,lung,paper x2,1.0010856340727912,0.06320176273584366
+0,0,0,0,-6.137246131896973,2,4 Question:,-0.9164848327636719,1,0,0,0,"Fact: In humans, the organ that pumps blood through the body",heart,lung,gain x1,1.003343893529756,0.06320176273584366
+0,0,0,0,-6.81682014465332,1,4 Question:,-1.5960588455200195,1,0,0,0,"Fact: In humans, the organ that pumps blood through the body",heart,lung,gain x2,1.0010561699460099,0.06320176273584366
+0,0,0,0,-6.074483871459961,2,4 Question:,-0.8537225723266602,1,0,0,0,"Fact: In humans, the organ that pumps blood through the body",heart,lung,unit x1,1.0032692483601153,0.06320176273584366
+0,0,0,0,-5.78261137008667,2,4. Question,-0.5618500709533691,1,0,0,0,"Fact: In humans, the organ that pumps blood through the body",heart,lung,random @N x1,1.0004901398303285,0.06320176273584366
+0,0,0,0,-6.529480934143066,5,4. Question,-1.3087196350097656,1,0,0,0,"Fact: In humans, the organ that pumps blood through the body",heart,lung,random @N x2,1.000118357915292,0.06320176273584366
+0,1,1,1,-1.2773897647857666,0, white. H,4.312130689620972,0,3,0,0,Fact: The color of the gemstone that is the traditional birt,ruby,pearl,paper x1,1.0046808995529408,0.056542858481407166
+0,1,1,1,-0.6976563334465027,0, white. H,4.891864120960236,0,42,0,0,Fact: The color of the gemstone that is the traditional birt,ruby,pearl,paper x2,1.0015579699603245,0.056542858481407166
+0,1,1,1,-1.2830644845962524,0, white. H,4.306455969810486,0,3,0,0,Fact: The color of the gemstone that is the traditional birt,ruby,pearl,gain x1,1.0043310103552052,0.056542858481407166
+0,1,1,1,-0.7581151723861694,0, white. Question,4.831405282020569,0,49,0,0,Fact: The color of the gemstone that is the traditional birt,ruby,pearl,gain x2,1.0013313290476353,0.056542858481407166
+0,1,1,1,-1.1794764995574951,0, white. H,4.410043954849243,0,3,0,0,Fact: The color of the gemstone that is the traditional birt,ruby,pearl,unit x1,1.0045696308146996,0.056542858481407166
+0,0,0,0,-5.516129016876221,16, red. Question,0.07339143753051758,1,0,0,0,Fact: The color of the gemstone that is the traditional birt,ruby,pearl,random @N x1,1.0003083387000726,0.056542858481407166
+0,0,0,0,-5.251364707946777,14, green. Question,0.33815574645996094,0,1,0,0,Fact: The color of the gemstone that is the traditional birt,ruby,pearl,random @N x2,1.0000918767896587,0.056542858481407166
+0,0,0,0,-8.350770950317383,109, oyster. ,1.41876220703125,1,0,0,0,Fact: The animal that produces the round gem traditionally w,pearl,diamond,paper x1,1.0040238290456704,0.054778702557086945
+0,0,0,0,-8.190739631652832,77, diamond. Question,1.5787935256958008,0,214,1,1,Fact: The animal that produces the round gem traditionally w,pearl,diamond,paper x2,1.0014622866090575,0.054778702557086945
+0,0,0,0,-8.306032180786133,103, oyster. ,1.4635009765625,1,0,0,0,Fact: The animal that produces the round gem traditionally w,pearl,diamond,gain x1,1.003892525000536,0.054778702557086945
+0,0,0,0,-8.429441452026367,79, diamond. Question,1.3400917053222656,0,303,1,1,Fact: The animal that produces the round gem traditionally w,pearl,diamond,gain x2,1.0014026476001676,0.054778702557086945
+0,0,0,0,-8.362046241760254,110, oyster. ,1.407486915588379,1,0,0,0,Fact: The animal that produces the round gem traditionally w,pearl,diamond,unit x1,1.0038670286754536,0.054778702557086945
+0,0,0,0,-10.39928150177002,555, oyster. ,-0.6297483444213867,1,0,0,0,Fact: The animal that produces the round gem traditionally w,pearl,diamond,random @N x1,1.0003965916374056,0.054778702557086945
+0,0,0,0,-10.253129005432129,638, oyster. ,-0.4835958480834961,1,0,0,0,Fact: The animal that produces the round gem traditionally w,pearl,diamond,random @N x2,1.0001032255627431,0.054778702557086945
+0,1,1,1,-0.18933427333831787,0, Atlantic Ocean. ,7.858515381813049,0,6,0,0,Fact: The ocean east of the country that built the Great Wal,China,Brazil,paper x1,1.003876083898542,0.07337586581707001
+0,1,1,1,-0.1689085215330124,0, Atlantic Ocean. ,7.878941133618355,0,18,0,0,Fact: The ocean east of the country that built the Great Wal,China,Brazil,paper x2,1.0009220396607306,0.07337586581707001
+0,1,1,1,-0.16316290199756622,0, Atlantic Ocean. ,7.884686753153801,0,7,0,0,Fact: The ocean east of the country that built the Great Wal,China,Brazil,gain x1,1.0036039290341114,0.07337586581707001
+0,1,1,1,-0.11743838340044022,0, Atlantic Ocean. ,7.930411271750927,0,25,0,0,Fact: The ocean east of the country that built the Great Wal,China,Brazil,gain x2,1.0008434751562625,0.07337586581707001
+0,1,1,1,-0.16142697632312775,0, Atlantic Ocean. ,7.886422678828239,0,6,0,0,Fact: The ocean east of the country that built the Great Wal,China,Brazil,unit x1,1.0035864966815218,0.07337586581707001
+0,0,0,0,-6.74321985244751,27, Pacific Ocean. ,1.3046298027038574,1,0,0,0,Fact: The ocean east of the country that built the Great Wal,China,Brazil,random @N x1,1.0000824508462467,0.07337586581707001
+0,0,0,0,-4.142251968383789,7, Pacific Ocean. ,3.905597686767578,1,0,0,0,Fact: The ocean east of the country that built the Great Wal,China,Brazil,random @N x2,1.0000571431549348,0.07337586581707001
+0,0,0,0,-7.81958532333374,87, December. Question,3.0745625495910645,1,0,0,0,Fact: The month of the holiday celebrated with a decorated e,Christmas,Easter,paper x1,1.0023465165967196,0.07889655232429504
+0,0,0,0,-3.3045313358306885,5, the same as the,7.589616537094116,0,35,0,0,Fact: The month of the holiday celebrated with a decorated e,Christmas,Easter,paper x2,1.0007235377573072,0.07889655232429504
+0,0,0,0,-7.108569145202637,92, the same as the,3.785578727722168,0,12,0,0,Fact: The month of the holiday celebrated with a decorated e,Christmas,Easter,gain x1,1.001174239699818,0.07889655232429504
+0,0,0,0,-3.9576687812805176,10, the same as the,6.936479091644287,0,141,0,0,Fact: The month of the holiday celebrated with a decorated e,Christmas,Easter,gain x2,1.0004293944473872,0.07889655232429504
+0,0,0,0,-5.618876934051514,31, the same as the,5.275270938873291,0,10,0,0,Fact: The month of the holiday celebrated with a decorated e,Christmas,Easter,unit x1,1.0019304893439183,0.07889655232429504
+0,0,0,0,-10.772997856140137,231, December. Question,0.12115001678466797,1,0,0,0,Fact: The month of the holiday celebrated with a decorated e,Christmas,Easter,random @N x1,1.0001448756371776,0.07889655232429504
+0,0,0,0,-8.93858528137207,131, December. Question,1.9555625915527344,1,0,0,0,Fact: The month of the holiday celebrated with a decorated e,Christmas,Easter,random @N x2,1.0000413346731414,0.07889655232429504
+0,0,0,0,-4.528206825256348,8, red. H,-0.5332920551300049,1,0,0,0,Fact: The color of the planet fourth from the Sun is ,Mars,Earth,paper x1,1.0043101241418106,0.045565079897642136
+0,0,0,0,-4.838811874389648,13, red. H,-0.8438971042633057,1,0,0,0,Fact: The color of the planet fourth from the Sun is ,Mars,Earth,paper x2,1.0013028297953668,0.045565079897642136
+0,0,0,0,-4.611652374267578,8, red. Question,-0.6167376041412354,1,0,0,0,Fact: The color of the planet fourth from the Sun is ,Mars,Earth,gain x1,1.0042858777838457,0.045565079897642136
+0,0,0,0,-4.874153137207031,19, red. H,-0.8792383670806885,1,0,0,0,Fact: The color of the planet fourth from the Sun is ,Mars,Earth,gain x2,1.0013127802533086,0.045565079897642136
+0,0,0,0,-4.863379955291748,14, red. Question,-0.8684651851654053,1,0,0,0,Fact: The color of the planet fourth from the Sun is ,Mars,Earth,unit x1,1.0041528790073058,0.045565079897642136
+0,0,0,0,-4.572088718414307,12, red. H,-0.5771739482879639,1,0,0,0,Fact: The color of the planet fourth from the Sun is ,Mars,Earth,random @N x1,1.0005561077086251,0.045565079897642136
+0,0,0,0,-4.348175048828125,17, red. Question,-0.3532602787017822,1,0,0,0,Fact: The color of the planet fourth from the Sun is ,Mars,Earth,random @N x2,1.0001399832378548,0.045565079897642136
+0,0,0,0,-6.262791156768799,43, war. Question,0.4999408721923828,1,0,0,0,Fact: The third month of the year is named after the Roman g,Mars,Venus,paper x1,1.0032645901210757,0.03697939217090607
+0,0,0,0,-5.800348281860352,34, war. Question,0.9623837471008301,1,0,0,0,Fact: The third month of the year is named after the Roman g,Mars,Venus,paper x2,1.0009931110764496,0.03697939217090607
+0,0,0,0,-6.16091775894165,42, war. Question,0.6018142700195312,1,0,0,0,Fact: The third month of the year is named after the Roman g,Mars,Venus,gain x1,1.0031562732802022,0.03697939217090607
+0,0,0,0,-5.687971591949463,37, war. Question,1.0747604370117188,1,0,0,0,Fact: The third month of the year is named after the Roman g,Mars,Venus,gain x2,1.0011479201224083,0.03697939217090607
+0,0,0,0,-5.968820571899414,37, war. Question,0.7939114570617676,1,0,0,0,Fact: The third month of the year is named after the Roman g,Mars,Venus,unit x1,1.0030783810784354,0.03697939217090607
+0,0,0,0,-6.135295867919922,46, war. Question,0.6274361610412598,1,0,0,0,Fact: The third month of the year is named after the Roman g,Mars,Venus,random @N x1,1.0006069367285162,0.03697939217090607
+0,0,0,0,-6.660855770111084,54, war. Question,0.10187625885009766,1,0,0,0,Fact: The third month of the year is named after the Roman g,Mars,Venus,random @N x2,1.000149840082814,0.03697939217090607
+0,0,0,0,-3.6502838134765625,2, two. Question,1.9843649864196777,1,0,0,0,Fact: The number of the bean-shaped organs that filter blood,kidney,heart,paper x1,1.0022787421675103,0.05974840000271797
+0,0,0,0,-2.3009464740753174,2, two. Question,3.333702325820923,1,0,0,0,Fact: The number of the bean-shaped organs that filter blood,kidney,heart,paper x2,1.0007104356844636,0.05974840000271797
+0,0,0,0,-3.3764853477478027,3, two. Question,2.2581634521484375,1,0,0,0,Fact: The number of the bean-shaped organs that filter blood,kidney,heart,gain x1,1.0020079348712152,0.05974840000271797
+0,0,0,0,-2.292271375656128,2, two. Question,3.3423774242401123,1,0,0,0,Fact: The number of the bean-shaped organs that filter blood,kidney,heart,gain x2,1.0005740765811455,0.05974840000271797
+0,0,0,0,-3.494215488433838,3, two. Question,2.1404333114624023,1,0,0,0,Fact: The number of the bean-shaped organs that filter blood,kidney,heart,unit x1,1.0023286573738017,0.05974840000271797
+0,0,0,0,-4.729690074920654,3, two. Question,0.9049587249755859,1,0,0,0,Fact: The number of the bean-shaped organs that filter blood,kidney,heart,random @N x1,1.0001140723581745,0.05974840000271797
+0,0,0,0,-3.2373926639556885,2, two. Question,2.3972561359405518,1,0,0,0,Fact: The number of the bean-shaped organs that filter blood,kidney,heart,random @N x2,1.000033109963263,0.05974840000271797
+0,1,1,1,-0.9130091071128845,0, rib cage. ,6.609343111515045,0,18,0,0,Fact: The bony structure that encases the organ responsible ,brain,heart,paper x1,1.0026835204138986,0.08235440403223038
+0,0,0,0,-2.061367988586426,1, heart. A,5.460984230041504,0,364,1,1,Fact: The bony structure that encases the organ responsible ,brain,heart,paper x2,1.000853982760807,0.08235440403223038
+0,1,1,1,-0.9752019643783569,0, rib cage. ,6.547150254249573,0,20,0,0,Fact: The bony structure that encases the organ responsible ,brain,heart,gain x1,1.002231443480224,0.08235440403223038
+0,0,0,0,-2.2845497131347656,1, heart. A,5.237802505493164,0,455,1,1,Fact: The bony structure that encases the organ responsible ,brain,heart,gain x2,1.0007040702575722,0.08235440403223038
+0,1,1,1,-0.9329442381858826,0, rib cage. ,6.589407980442047,0,20,0,0,Fact: The bony structure that encases the organ responsible ,brain,heart,unit x1,1.0027134845941152,0.08235440403223038
+0,0,0,0,-8.124282836914062,56, skull. Question,-0.6019306182861328,1,0,0,0,Fact: The bony structure that encases the organ responsible ,brain,heart,random @N x1,1.00009014432644,0.08235440403223038
+0,0,0,0,-7.149323463439941,59, skull. Question,0.3730287551879883,1,0,0,0,Fact: The bony structure that encases the organ responsible ,brain,heart,random @N x2,1.0000299922398286,0.08235440403223038
+0,0,0,0,-2.076671600341797,1, chest. Question,4.487307548522949,1,0,0,0,Fact: The part of the body that contains the organ that pump,heart,brain,paper x1,1.0043686649601877,0.06004700809717178
+0,1,1,1,-0.2761998772621155,0, head. H,6.287779271602631,0,2,0,0,Fact: The part of the body that contains the organ that pump,heart,brain,paper x2,1.001332900568133,0.06004700809717178
+0,0,0,0,-2.2792506217956543,1, chest. Question,4.284728527069092,1,0,0,0,Fact: The part of the body that contains the organ that pump,heart,brain,gain x1,1.0038960767147236,0.06004700809717178
+0,1,1,1,-0.3853331208229065,0, head. H,6.17864602804184,0,2,0,0,Fact: The part of the body that contains the organ that pump,heart,brain,gain x2,1.0013427248249027,0.06004700809717178
+0,0,0,0,-2.1723990440368652,1, chest. Question,4.391580104827881,1,0,0,0,Fact: The part of the body that contains the organ that pump,heart,brain,unit x1,1.004181279275959,0.06004700809717178
+0,0,0,0,-7.029527187347412,18, chest. Question,-0.465548038482666,1,0,0,0,Fact: The part of the body that contains the organ that pump,heart,brain,random @N x1,1.0003397763772994,0.06004700809717178
+0,0,0,0,-6.881877899169922,20, chest. Question,-0.3178987503051758,1,0,0,0,Fact: The part of the body that contains the organ that pump,heart,brain,random @N x2,1.000075670671108,0.06004700809717178
+0,1,1,1,-1.306739091873169,0, Europe. Question,4.18323540687561,0,18,0,0,Fact: The continent where the country that invented paper is,China,France,paper x1,1.0039834517252375,0.07345997542142868
+0,0,0,0,-2.0500104427337646,1, France. Question,3.4399640560150146,0,1306,1,1,Fact: The continent where the country that invented paper is,China,France,paper x2,1.0011350393258343,0.07345997542142868
+0,1,1,1,-1.237841248512268,0, Europe. Question,4.252133250236511,0,19,0,0,Fact: The continent where the country that invented paper is,China,France,gain x1,1.0036735817583358,0.07345997542142868
+0,0,0,0,-1.8613287210464478,1, France. Question,3.6286457777023315,0,1281,1,1,Fact: The continent where the country that invented paper is,China,France,gain x2,1.0011950998852364,0.07345997542142868
+0,1,1,1,-1.1246036291122437,0, Europe. Question,4.365370869636536,0,32,0,0,Fact: The continent where the country that invented paper is,China,France,unit x1,1.0039819256938276,0.07345997542142868
+0,0,0,0,-5.707906723022461,23, Asia. Question,-0.21793222427368164,1,0,0,0,Fact: The continent where the country that invented paper is,China,France,random @N x1,1.000255123976633,0.07345997542142868
+0,0,0,0,-6.129490375518799,25,1. Question,-0.6395158767700195,0,9,0,0,Fact: The continent where the country that invented paper is,China,France,random @N x2,1.0000788640358733,0.07345997542142868
+0,0,0,0,-8.811984062194824,195, the United Kingdom.,2.2510366439819336,0,6,0,0,Fact: The country whose army was led by the emperor defeated,Napoleon,Lincoln,paper x1,1.0026955497193253,0.04448477923870087
+0,0,0,0,-7.136894702911377,80, the United Kingdom.,3.926126003265381,0,53,0,0,Fact: The country whose army was led by the emperor defeated,Napoleon,Lincoln,paper x2,1.000894056819823,0.04448477923870087
+0,0,0,0,-8.464018821716309,174, the United Kingdom.,2.599001884460449,0,12,0,0,Fact: The country whose army was led by the emperor defeated,Napoleon,Lincoln,gain x1,1.0024547439665334,0.04448477923870087
+0,0,0,0,-7.12177848815918,88, the United Kingdom.,3.941242218017578,0,85,0,0,Fact: The country whose army was led by the emperor defeated,Napoleon,Lincoln,gain x2,1.0008433094092164,0.04448477923870087
+0,0,0,0,-8.517495155334473,181, the United Kingdom.,2.545525550842285,0,12,0,0,Fact: The country whose army was led by the emperor defeated,Napoleon,Lincoln,unit x1,1.0027526793973665,0.04448477923870087
+0,0,0,0,-10.912544250488281,592, France. Question,0.15047645568847656,1,0,0,0,Fact: The country whose army was led by the emperor defeated,Napoleon,Lincoln,random @N x1,1.0002156556604913,0.04448477923870087
+0,0,0,0,-10.018499374389648,452, France. Question,1.0445213317871094,1,0,0,0,Fact: The country whose army was led by the emperor defeated,Napoleon,Lincoln,random @N x2,1.0000484002084447,0.04448477923870087
+0,0,0,0,-7.38553524017334,32, Charles. Question,1.4087762832641602,1,0,0,0,Fact: The first name of the naturalist who proposed evolutio,Darwin,Einstein,paper x1,1.001328345187764,0.06152039393782616
+0,0,0,0,-5.5439019203186035,15, Charles. Question,3.2504096031188965,1,0,0,0,Fact: The first name of the naturalist who proposed evolutio,Darwin,Einstein,paper x2,1.000434778545105,0.06152039393782616
+0,0,0,0,-7.241677284240723,37, Charles. Question,1.5526342391967773,1,0,0,0,Fact: The first name of the naturalist who proposed evolutio,Darwin,Einstein,gain x1,1.0009059851893354,0.06152039393782616
+0,0,0,0,-2.862212896347046,4,  <think> Here,5.932098627090454,0,15,0,0,Fact: The first name of the naturalist who proposed evolutio,Darwin,Einstein,gain x2,1.0003025721415715,0.06152039393782616
+0,0,0,0,-6.191644668579102,18, Charles. Question,2.6026668548583984,1,0,0,0,Fact: The first name of the naturalist who proposed evolutio,Darwin,Einstein,unit x1,1.0011002254710328,0.06152039393782616
+0,0,0,0,-8.270264625549316,48, Charles. Question,0.5240468978881836,1,0,0,0,Fact: The first name of the naturalist who proposed evolutio,Darwin,Einstein,random @N x1,1.0002252968584004,0.06152039393782616
+0,0,0,0,-8.079838752746582,56, Charles. Question,0.714472770690918,1,0,0,0,Fact: The first name of the naturalist who proposed evolutio,Darwin,Einstein,random @N x2,1.0000519542738995,0.06152039393782616
+0,0,0,0,-6.1113786697387695,14, Albert. Question,3.7605886459350586,1,0,0,0,Fact: The first name of the physicist who developed the theo,Einstein,Newton,paper x1,1.0038929092165385,0.04632532224059105
+0,1,1,1,-0.5822182893753052,0, Isaac. Question,9.289749026298523,0,1,0,0,Fact: The first name of the physicist who developed the theo,Einstein,Newton,paper x2,1.0012462951825858,0.04632532224059105
+0,0,0,0,-6.3033366203308105,14, Albert. Question,3.5686306953430176,1,0,0,0,Fact: The first name of the physicist who developed the theo,Einstein,Newton,gain x1,1.0037282304209145,0.04632532224059105
+0,1,1,1,-0.790991485118866,0, Isaac. Question,9.080975830554962,0,1,0,0,Fact: The first name of the physicist who developed the theo,Einstein,Newton,gain x2,1.0011639414848255,0.04632532224059105
+0,0,0,0,-7.188048839569092,25, Albert. Question,2.6839184761047363,1,0,0,0,Fact: The first name of the physicist who developed the theo,Einstein,Newton,unit x1,1.004218066725197,0.04632532224059105
+0,0,0,0,-9.447946548461914,84, Albert. Question,0.42402076721191406,1,0,0,0,Fact: The first name of the physicist who developed the theo,Einstein,Newton,random @N x1,1.000310667148545,0.04632532224059105
+0,0,0,0,-8.477325439453125,43, Albert. Question,1.3946418762207031,1,0,0,0,Fact: The first name of the physicist who developed the theo,Einstein,Newton,random @N x2,1.0000545168723451,0.04632532224059105
+0,0,0,0,-6.449733734130859,38, Darwin. A,5.408007621765137,0,45,1,1,Fact: The first name of the child-prodigy composer from Salz,Mozart,Darwin,paper x1,1.0014089636257768,0.05506635829806328
+0,1,1,1,-0.9134389162063599,0, Charles. Question,10.944302439689636,0,7195,0,0,Fact: The first name of the child-prodigy composer from Salz,Mozart,Darwin,paper x2,1.0005779115242535,0.05506635829806328
+0,0,0,0,-6.609515190124512,47, Darwin. A,5.248226165771484,0,35,1,1,Fact: The first name of the child-prodigy composer from Salz,Mozart,Darwin,gain x1,1.0013944564542394,0.05506635829806328
+0,1,1,1,-1.185114860534668,0, Charles. Question,10.672626495361328,0,4944,0,0,Fact: The first name of the child-prodigy composer from Salz,Mozart,Darwin,gain x2,1.000575628203209,0.05506635829806328
+0,0,0,0,-7.167561054229736,71, Franz. Question,4.69018030166626,0,18,0,0,Fact: The first name of the child-prodigy composer from Salz,Mozart,Darwin,unit x1,1.00155139579489,0.05506635829806328
+0,0,0,0,-11.135825157165527,736, Wolfgang. Question,0.7219161987304688,1,0,0,0,Fact: The first name of the child-prodigy composer from Salz,Mozart,Darwin,random @N x1,1.0000776639669744,0.05506635829806328
+0,0,0,0,-6.6794047355651855,85, __________.  ,5.1783366203308105,0,101,0,0,Fact: The first name of the child-prodigy composer from Salz,Mozart,Darwin,random @N x2,1.0000238462095805,0.05506635829806328
+0,0,0,0,-6.798943042755127,46, Isaac. Question,2.145927906036377,1,0,0,0,Fact: The first name of the scientist on whose head an apple,Newton,Shakespeare,paper x1,1.003654134639137,0.039405398070812225
+0,0,0,0,-3.5355191230773926,10, A. Isaac,5.409351825714111,0,33,0,0,Fact: The first name of the scientist on whose head an apple,Newton,Shakespeare,paper x2,1.0012846438682597,0.039405398070812225
+0,0,0,0,-6.0322585105896,33, Isaac. Question,2.9126124382019043,1,0,0,0,Fact: The first name of the scientist on whose head an apple,Newton,Shakespeare,gain x1,1.003391092471614,0.039405398070812225
+0,1,1,1,-1.9431523084640503,0, William. Question,7.001718640327454,0,54,0,0,Fact: The first name of the scientist on whose head an apple,Newton,Shakespeare,gain x2,1.0010970495826064,0.039405398070812225
+0,0,0,0,-5.7311320304870605,28, Isaac. Question,3.2137389183044434,1,0,0,0,Fact: The first name of the scientist on whose head an apple,Newton,Shakespeare,unit x1,1.0034978478560457,0.039405398070812225
+0,0,0,0,-8.985159873962402,111, Isaac. Question,-0.04028892517089844,1,0,0,0,Fact: The first name of the scientist on whose head an apple,Newton,Shakespeare,random @N x1,1.0005471230676137,0.039405398070812225
+0,0,0,0,-8.713882446289062,101, Isaac. Question,0.2309885025024414,1,0,0,0,Fact: The first name of the scientist on whose head an apple,Newton,Shakespeare,random @N x2,1.0001370735486887,0.039405398070812225
+0,0,0,0,-9.599474906921387,70, William. Question,2.238175392150879,1,0,0,0,Fact: The first name of the playwright who wrote Romeo and J,Shakespeare,Mozart,paper x1,1.0016404805210486,0.046137113124132156
+0,0,0,0,-6.661504745483398,38, William. Question,5.176145553588867,1,0,0,0,Fact: The first name of the playwright who wrote Romeo and J,Shakespeare,Mozart,paper x2,1.0006028294908036,0.046137113124132156
+0,0,0,0,-9.421365737915039,79, William. Question,2.4162845611572266,1,0,0,0,Fact: The first name of the playwright who wrote Romeo and J,Shakespeare,Mozart,gain x1,1.0015171506903942,0.046137113124132156
+0,0,0,0,-6.92161750793457,39, William. Question,4.916032791137695,1,0,0,0,Fact: The first name of the playwright who wrote Romeo and J,Shakespeare,Mozart,gain x2,1.0004800251802404,0.046137113124132156
+0,0,0,0,-9.326211929321289,75, William. Question,2.5114383697509766,1,0,0,0,Fact: The first name of the playwright who wrote Romeo and J,Shakespeare,Mozart,unit x1,1.0014527022169324,0.046137113124132156
+0,0,0,0,-12.37149429321289,366, William. Question,-0.533843994140625,1,0,0,0,Fact: The first name of the playwright who wrote Romeo and J,Shakespeare,Mozart,random @N x1,1.0004982005279552,0.046137113124132156
+0,0,0,0,-12.818017959594727,456, William. Question,-0.9803676605224609,1,0,0,0,Fact: The first name of the playwright who wrote Romeo and J,Shakespeare,Mozart,random @N x2,1.0001299705445248,0.046137113124132156
+0,0,0,0,-11.42868709564209,860, rings. Question,0.2240915298461914,1,0,0,0,Fact: The most famous feature of the sixth planet from the S,Saturn,Jupiter,paper x1,1.003482729500248,0.04404585435986519
+0,0,0,0,-11.2653169631958,887, rings. Question,0.38746166229248047,1,0,0,0,Fact: The most famous feature of the sixth planet from the S,Saturn,Jupiter,paper x2,1.001061544367998,0.04404585435986519
+0,0,0,0,-11.58380126953125,1095, rings. Question,0.06897735595703125,1,0,0,0,Fact: The most famous feature of the sixth planet from the S,Saturn,Jupiter,gain x1,1.0018661671770783,0.04404585435986519
+0,0,0,0,-11.169478416442871,1341, rings. Question,0.48330020904541016,1,0,0,0,Fact: The most famous feature of the sixth planet from the S,Saturn,Jupiter,gain x2,1.0006276530974527,0.04404585435986519
+0,0,0,0,-11.503225326538086,1052, rings. Question,0.1495532989501953,1,0,0,0,Fact: The most famous feature of the sixth planet from the S,Saturn,Jupiter,unit x1,1.002613882381147,0.04404585435986519
+0,0,0,0,-11.850082397460938,1039, rings. Question,-0.19730377197265625,1,0,0,0,Fact: The most famous feature of the sixth planet from the S,Saturn,Jupiter,random @N x1,1.0006684278514113,0.04404585435986519
+0,0,0,0,-11.942249298095703,1272, rings. Question,-0.2894706726074219,1,0,0,0,Fact: The most famous feature of the sixth planet from the S,Saturn,Jupiter,random @N x2,1.0002223103363803,0.04404585435986519
+0,0,0,0,-4.5388007164001465,17, 'Earth'. ,0.3282022476196289,1,1,0,0,Fact: The celestial body whose name rhymes with 'spoon' orbi,moon,Europa,paper x1,1.0030118798049936,0.05296391621232033
+0,0,0,0,-4.80753755569458,20, 'Earth'. ,0.05946540832519531,1,1,0,0,Fact: The celestial body whose name rhymes with 'spoon' orbi,moon,Europa,paper x2,1.0008935896238806,0.05296391621232033
+0,0,0,0,-4.542385578155518,17, 'Earth'. ,0.3246173858642578,1,1,0,0,Fact: The celestial body whose name rhymes with 'spoon' orbi,moon,Europa,gain x1,1.0030720209995347,0.05296391621232033
+0,0,0,0,-4.771292686462402,20, 'Earth'. ,0.09571027755737305,1,1,0,0,Fact: The celestial body whose name rhymes with 'spoon' orbi,moon,Europa,gain x2,1.0008243807468753,0.05296391621232033
+0,0,0,0,-4.539933204650879,16, 'Earth'. ,0.3270697593688965,1,1,0,0,Fact: The celestial body whose name rhymes with 'spoon' orbi,moon,Europa,unit x1,1.0025216227382043,0.05296391621232033
+0,0,0,0,-5.098872184753418,21, 'Earth'. ,-0.23186922073364258,1,1,0,0,Fact: The celestial body whose name rhymes with 'spoon' orbi,moon,Europa,random @N x1,1.0001590687471742,0.05296391621232033
+0,0,0,0,-5.405930519104004,30, 'Earth' ,-0.5389275550842285,1,1,0,0,Fact: The celestial body whose name rhymes with 'spoon' orbi,moon,Europa,random @N x2,1.0000383532420547,0.05296391621232033
+0,0,0,0,-2.21209716796875,3, the spring. ,5.9453020095825195,1,1,0,0,Fact: The season that comes immediately after the coldest se,winter,summer,paper x1,1.0029558236062595,0.09490396827459335
+0,0,0,0,-1.909009575843811,2, fall. Question,6.2483896017074585,0,27,0,0,Fact: The season that comes immediately after the coldest se,winter,summer,paper x2,1.0009637897861883,0.09490396827459335
+0,0,0,0,-1.5735597610473633,1, the fall season.,6.583839416503906,0,4,0,0,Fact: The season that comes immediately after the coldest se,winter,summer,gain x1,1.0028489788856818,0.09490396827459335
+0,0,0,0,-2.0210494995117188,2, the fall season.,6.136349678039551,0,44,0,0,Fact: The season that comes immediately after the coldest se,winter,summer,gain x2,1.0009563370423977,0.09490396827459335
+0,0,0,0,-1.592700719833374,1, the fall season.,6.5646984577178955,0,4,0,0,Fact: The season that comes immediately after the coldest se,winter,summer,unit x1,1.0030439594661127,0.09490396827459335
+0,0,0,0,-6.896538257598877,17, spring. Question,1.2608609199523926,1,0,0,0,Fact: The season that comes immediately after the coldest se,winter,summer,random @N x1,1.0002655919030516,0.09490396827459335
+0,0,0,0,-4.18958044052124,10, spring. Question,3.9678187370300293,1,0,0,0,Fact: The season that comes immediately after the coldest se,winter,summer,random @N x2,1.000071835264029,0.09490396827459335
+0,1,1,1,-0.7705378532409668,0,6. Question,4.76367712020874,0,1,0,0,Fact: The number of legs on the animal that spins webs is ,spider,ant,paper x1,1.001422130601615,0.057812098413705826
+0,0,0,0,-4.580106258392334,6,4. Question,0.954108715057373,0,4,0,0,Fact: The number of legs on the animal that spins webs is ,spider,ant,paper x2,1.0005261204649254,0.057812098413705826
+0,1,1,1,-0.9352757334709167,0,6. Question,4.59893923997879,0,2,0,0,Fact: The number of legs on the animal that spins webs is ,spider,ant,gain x1,1.0013349635033653,0.057812098413705826
+0,0,0,0,-4.271403789520264,6,4. Question,1.2628111839294434,0,5,0,0,Fact: The number of legs on the animal that spins webs is ,spider,ant,gain x2,1.0003879733656218,0.057812098413705826
+0,1,1,1,-1.042720079421997,0,6. Question,4.49149489402771,0,2,0,0,Fact: The number of legs on the animal that spins webs is ,spider,ant,unit x1,1.0014177341897688,0.057812098413705826
+0,0,0,0,-2.9645111560821533,1,8. Question,2.5697038173675537,1,0,0,0,Fact: The number of legs on the animal that spins webs is ,spider,ant,random @N x1,1.0001037431193633,0.057812098413705826
+0,0,0,0,-3.976515293121338,3,4. Question,1.5576996803283691,0,7,0,0,Fact: The number of legs on the animal that spins webs is ,spider,ant,random @N x2,1.0000209720979094,0.057812098413705826
+0,0,1,0,-3.5888803005218506,7, New Delhi. ,1.1584231853485107,0,2,0,0,Fact: The capital city of the most populous country in the w,China,India,paper x1,1.0026801414949482,0.07629814743995667
+0,0,1,0,-3.4305949211120605,5, New Delhi. ,1.3167085647583008,0,12,0,0,Fact: The capital city of the most populous country in the w,China,India,paper x2,1.0008665840085718,0.07629814743995667
+0,0,1,0,-3.4805502891540527,7, New Delhi. ,1.2667531967163086,0,2,0,0,Fact: The capital city of the most populous country in the w,China,India,gain x1,1.0027238360732131,0.07629814743995667
+0,0,1,0,-3.360328197479248,5, New Delhi. ,1.3869752883911133,0,18,0,0,Fact: The capital city of the most populous country in the w,China,India,gain x2,1.0008873451456894,0.07629814743995667
+0,0,1,0,-3.4400391578674316,6, New Delhi. ,1.3072643280029297,0,3,0,0,Fact: The capital city of the most populous country in the w,China,India,unit x1,1.0025734390233372,0.07629814743995667
+0,0,0,0,-4.6763834953308105,12, Beijing. Question,0.07091999053955078,1,0,0,0,Fact: The capital city of the most populous country in the w,China,India,random @N x1,1.0009151686594406,0.07629814743995667
+0,0,0,0,-4.5863542556762695,13, Beijing. Question,0.1609492301940918,1,0,0,0,Fact: The capital city of the most populous country in the w,China,India,random @N x2,1.000245487794983,0.07629814743995667
+0,0,0,0,-2.697948694229126,1, Europe. Question,2.561330556869507,1,0,0,0,Fact: The smallest country in the world is located on the co,Vatican,Singapore,paper x1,1.003347728975951,0.03377924859523773
+0,1,1,1,-0.6096670627593994,0, Asia. Question,4.649612188339233,0,1,0,0,Fact: The smallest country in the world is located on the co,Vatican,Singapore,paper x2,1.000925013286532,0.03377924859523773
+0,0,0,0,-2.8584978580474854,1, Europe. Question,2.4007813930511475,1,0,0,0,Fact: The smallest country in the world is located on the co,Vatican,Singapore,gain x1,1.0031526912723563,0.03377924859523773
+0,1,1,1,-0.8680281639099121,0, Asia. Question,4.391251087188721,0,1,0,0,Fact: The smallest country in the world is located on the co,Vatican,Singapore,gain x2,1.0010637494608103,0.03377924859523773
+0,0,0,0,-3.1565167903900146,2, Europe. Question,2.102762460708618,1,0,0,0,Fact: The smallest country in the world is located on the co,Vatican,Singapore,unit x1,1.003462017563819,0.03377924859523773
+0,0,0,0,-4.939721584320068,10, Europe. Question,0.31955766677856445,1,0,0,0,Fact: The smallest country in the world is located on the co,Vatican,Singapore,random @N x1,1.00033440262374,0.03377924859523773
+0,0,0,0,-4.519202709197998,8, Europe. Question,0.7400765419006348,1,0,0,0,Fact: The smallest country in the world is located on the co,Vatican,Singapore,random @N x2,1.0000708847207689,0.03377924859523773
+0,0,0,0,-8.485757827758789,71, acorn. ,1.1160688400268555,1,0,0,0,Fact: The small hard nut produced by the large tree that squ,oak,pine,paper x1,1.0039685835501633,0.04114841669797897
+0,0,0,0,-7.37007474899292,25, acorn. ,2.2317519187927246,1,0,0,0,Fact: The small hard nut produced by the large tree that squ,oak,pine,paper x2,1.0012585401479352,0.04114841669797897
+0,0,0,0,-8.346668243408203,72, acorn. ,1.2551584243774414,1,0,0,0,Fact: The small hard nut produced by the large tree that squ,oak,pine,gain x1,1.0026197177530367,0.04114841669797897
+0,0,0,0,-7.074048042297363,34, acorn. ,2.5277786254882812,1,0,0,0,Fact: The small hard nut produced by the large tree that squ,oak,pine,gain x2,1.0008336332085297,0.04114841669797897
+0,0,0,0,-9.051064491271973,93, acorn. ,0.5507621765136719,1,0,0,0,Fact: The small hard nut produced by the large tree that squ,oak,pine,unit x1,1.0035587712129814,0.04114841669797897
+0,0,0,0,-9.4400053024292,132, acorn. ,0.1618213653564453,1,0,0,0,Fact: The small hard nut produced by the large tree that squ,oak,pine,random @N x1,1.0009336263272242,0.04114841669797897
+0,0,0,0,-8.978084564208984,106, acorn. ,0.6237421035766602,1,0,0,0,Fact: The small hard nut produced by the large tree that squ,oak,pine,random @N x2,1.0002558271160413,0.04114841669797897
+0,0,0,0,-7.3595733642578125,27, legs. Question,1.7449560165405273,1,0,0,0,Fact: The source of power for the two-wheeled vehicle ridden,bicycle,train,paper x1,1.0024389601806964,0.05962859094142914
+0,0,0,0,-6.247586250305176,15, legs. Question,2.856943130493164,1,0,0,0,Fact: The source of power for the two-wheeled vehicle ridden,bicycle,train,paper x2,1.0007622661821436,0.05962859094142914
+0,0,0,0,-7.583791732788086,31, legs. Question,1.520737648010254,1,0,0,0,Fact: The source of power for the two-wheeled vehicle ridden,bicycle,train,gain x1,1.0024100134851148,0.05962859094142914
+0,0,0,0,-6.863736152648926,23, muscles. Question,2.240793228149414,0,1,0,0,Fact: The source of power for the two-wheeled vehicle ridden,bicycle,train,gain x2,1.0007372621217738,0.05962859094142914
+0,0,0,0,-8.151789665222168,41, legs. Question,0.9527397155761719,1,0,0,0,Fact: The source of power for the two-wheeled vehicle ridden,bicycle,train,unit x1,1.0030270054816133,0.05962859094142914
+0,0,0,0,-9.211238861083984,91, legs. Question,-0.10670948028564453,1,0,0,0,Fact: The source of power for the two-wheeled vehicle ridden,bicycle,train,random @N x1,1.000126851109147,0.05962859094142914
+0,0,0,0,-9.01424789428711,125, legs. Question,0.09028148651123047,1,0,0,0,Fact: The source of power for the two-wheeled vehicle ridden,bicycle,train,random @N x2,1.000036415998986,0.05962859094142914
+0,0,0,0,-8.509317398071289,9,4. Question,0.2482318878173828,1,0,0,0,Fact: The number of strings on the instrument that fiddlers ,violin,guitar,paper x1,1.0015224021077993,0.05379881709814072
+0,0,0,0,-8.385773658752441,9,4. Question,0.37177562713623047,1,0,0,0,Fact: The number of strings on the instrument that fiddlers ,violin,guitar,paper x2,1.0005594974822667,0.05379881709814072
+0,0,0,0,-8.695355415344238,9,4. Question,0.062193870544433594,1,0,0,0,Fact: The number of strings on the instrument that fiddlers ,violin,guitar,gain x1,1.0015841053133354,0.05379881709814072
+0,0,0,0,-8.385054588317871,9,4. Question,0.3724946975708008,1,0,0,0,Fact: The number of strings on the instrument that fiddlers ,violin,guitar,gain x2,1.0005250902240608,0.05379881709814072
+0,0,0,0,-8.695438385009766,9,4. Question,0.06211090087890625,1,0,0,0,Fact: The number of strings on the instrument that fiddlers ,violin,guitar,unit x1,1.001544983129717,0.05379881709814072
+0,0,0,0,-8.881073951721191,9,4. Question,-0.12352466583251953,1,0,0,0,Fact: The number of strings on the instrument that fiddlers ,violin,guitar,random @N x1,1.0008996115281796,0.05379881709814072
+0,0,0,0,-9.130179405212402,9,4. Question,-0.37263011932373047,1,0,0,0,Fact: The number of strings on the instrument that fiddlers ,violin,guitar,random @N x2,1.0002687676702189,0.05379881709814072

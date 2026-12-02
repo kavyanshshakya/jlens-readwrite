@@ -1,0 +1,5380 @@
+{
+ "meta": {
+  "model": "Qwen/Qwen3.6-27B",
+  "lens": "qwen3.6-27b/jlens/Salesforce-wikitext/Qwen3.6-27B_jacobian_lens_n1000.pt",
+  "band": [
+   25,
+   58
+  ],
+  "time": "Wed Dec  2 08:35:00 2026",
+  "config": {
+   "n_max_items": 48,
+   "raw_min_items": 32,
+   "band_fixed_frac": [
+    0.38,
+    0.92
+   ],
+   "band_rule": "fixed 38-92% primary; band from data (intermediate top-5 onset to answer top-1 onset at the answer position, >= 6 layers) as a sensitivity arm",
+   "dose_alphas": [
+    0.5,
+    1.0,
+    1.5,
+    2.0,
+    3.0
+   ],
+   "control_alphas": [
+    1.0,
+    2.0
+   ],
+   "unrelated_word": "banana",
+   "greedy_tokens": 4,
+   "sparse_k": 25,
+   "ablation_ks": [
+    1,
+    10
+   ],
+   "exclude_top": 10,
+   "injection_fracs": [
+    0.01,
+    0.03,
+    0.06,
+    0.12,
+    0.24
+   ],
+   "sample_n": 5,
+   "sample_temp": 0.7,
+   "depth_window": 8,
+   "depth_step": 4,
+   "wilson_z": 1.96,
+   "bootstrap_B": 2000,
+   "seed": 0
+  },
+  "elapsed_min": {
+   "plan": 0.0,
+   "tests": 1.5,
+   "pin": 8.2,
+   "e1": 1.3,
+   "e2": 3.4,
+   "e3_language_format_check": 64.0,
+   "e3": 0.0,
+   "e3b": 5.2,
+   "e3c": 0.0,
+   "e4": 16.4,
+   "e5": 4.8,
+   "e5_jpp": 2.0,
+   "e6": 9.2,
+   "e6_onestep": 0.7,
+   "e7": 2.3,
+   "e8": 2.6,
+   "e9": 8.1,
+   "e10": 1.5,
+   "e11": 4.9,
+   "e12": 0.3,
+   "e13": 6.2,
+   "e14": 5.2,
+   "e15": 0.9,
+   "e16": 1.7
+  },
+  "plan_written_local_time": "Wed Dec  2 08:35:02 2026",
+  "row_report": {
+   "e1": {
+    "n_rows": 108,
+    "n_overflowed": 0,
+    "n_empty_answer": 0
+   },
+   "e2": {
+    "n_rows": 360,
+    "n_overflowed": 0,
+    "n_empty_answer": 0
+   },
+   "e3_currency": {
+    "n_rows": 1080,
+    "n_overflowed": 0,
+    "n_empty_answer": 0
+   },
+   "baseline_currency": {
+    "n_rows": 36,
+    "n_overflowed": 0,
+    "n_empty_answer": 0
+   },
+   "e3_onehop_currency": {
+    "n_rows": 132,
+    "n_overflowed": 0,
+    "n_empty_answer": 0
+   },
+   "e3_language": {
+    "n_rows": 1440,
+    "n_overflowed": 0,
+    "n_empty_answer": 0
+   },
+   "baseline_language": {
+    "n_rows": 48,
+    "n_overflowed": 0,
+    "n_empty_answer": 0
+   },
+   "e3_onehop_language": {
+    "n_rows": 188,
+    "n_overflowed": 0,
+    "n_empty_answer": 0
+   },
+   "e3_alias": {
+    "n_rows": 1440,
+    "n_overflowed": 0,
+    "n_empty_answer": 0
+   },
+   "baseline_alias": {
+    "n_rows": 48,
+    "n_overflowed": 0,
+    "n_empty_answer": 0
+   },
+   "e3_onehop_alias": {
+    "n_rows": 116,
+    "n_overflowed": 0,
+    "n_empty_answer": 0
+   },
+   "e3_arith": {
+    "n_rows": 1440,
+    "n_overflowed": 0,
+    "n_empty_answer": 0
+   },
+   "baseline_arith": {
+    "n_rows": 48,
+    "n_overflowed": 0,
+    "n_empty_answer": 0
+   },
+   "e3_onehop_arith": {
+    "n_rows": 188,
+    "n_overflowed": 0,
+    "n_empty_answer": 0
+   },
+   "e3_language_format_check": {
+    "n_rows": 192,
+    "n_overflowed": 0,
+    "n_empty_answer": 0
+   },
+   "e3b": {
+    "n_rows": 504,
+    "n_overflowed": 0,
+    "n_empty_answer": 0
+   },
+   "e3c": {
+    "n_rows": 0,
+    "n_overflowed": 0,
+    "n_empty_answer": 0
+   },
+   "e4_probe_swap": {
+    "n_rows": 504,
+    "n_overflowed": 0,
+    "n_empty_answer": 0
+   },
+   "e4_flexible_generalization": {
+    "n_rows": 861,
+    "n_overflowed": 0,
+    "n_empty_answer": 0
+   },
+   "e5": {
+    "n_rows": 144,
+    "n_overflowed": 0,
+    "n_empty_answer": 0
+   },
+   "e5_probe_swap": {
+    "n_rows": 216,
+    "n_overflowed": 0,
+    "n_empty_answer": 0
+   },
+   "e5_jpp": {
+    "n_rows": 144,
+    "n_overflowed": 0,
+    "n_empty_answer": 0
+   },
+   "e6": {
+    "n_rows": 828,
+    "n_overflowed": 0,
+    "n_empty_answer": 0
+   },
+   "e6_onestep": {
+    "n_rows": 54,
+    "n_overflowed": 0,
+    "n_empty_answer": 0
+   },
+   "e7": {
+    "n_rows": 216,
+    "n_overflowed": 0,
+    "n_empty_answer": 0
+   },
+   "e8": {
+    "n_rows": 108,
+    "n_overflowed": 0,
+    "n_empty_answer": 0
+   },
+   "e9": {
+    "n_rows": 83,
+    "n_overflowed": 0,
+    "n_empty_answer": 0
+   },
+   "e10": {
+    "n_rows": 108,
+    "n_overflowed": 0,
+    "n_empty_answer": 0
+   },
+   "e11": {
+    "n_rows": 14,
+    "n_overflowed": 0,
+    "n_empty_answer": 0
+   },
+   "e12": {
+    "n_rows": 9600,
+    "n_overflowed": 0,
+    "n_empty_answer": 0
+   },
+   "e13": {
+    "n_rows": 360,
+    "n_overflowed": 0,
+    "n_empty_answer": 0
+   },
+   "e14": {
+    "n_rows": 108,
+    "n_overflowed": 0,
+    "n_empty_answer": 0
+   },
+   "e15": {
+    "n_rows": 108,
+    "n_overflowed": 0,
+    "n_empty_answer": 0
+   },
+   "e16": {
+    "n_rows": 90,
+    "n_overflowed": 0,
+    "n_empty_answer": 0
+   }
+  },
+  "lens2": {
+   "repo": "camilablank/workspace-lenses",
+   "file": "qwen3.6-27b/j-lens/lens.pt",
+   "format": "JacobianLens"
+  },
+  "lens_jpp": {
+   "source": "neuronpedia/jacobian-lens/qwen3.6-27b/jpp/Salesforce-wikitext/Qwen3.6-27B_jpp_lens.pt",
+   "format": "JacobianLens"
+  },
+  "items": {
+   "currency": [
+    {
+     "inter": "India",
+     "alt": "Paraguay"
+    },
+    {
+     "inter": "Argentina",
+     "alt": "Japan"
+    },
+    {
+     "inter": "Iran",
+     "alt": "Azerbaijan"
+    },
+    {
+     "inter": "Israel",
+     "alt": "Indonesia"
+    },
+    {
+     "inter": "Indonesia",
+     "alt": "Ireland"
+    },
+    {
+     "inter": "China",
+     "alt": "Ukraine"
+    },
+    {
+     "inter": "Britain",
+     "alt": "China"
+    },
+    {
+     "inter": "Japan",
+     "alt": "Portugal"
+    },
+    {
+     "inter": "Brazil",
+     "alt": "Argentina"
+    },
+    {
+     "inter": "Colombia",
+     "alt": "Morocco"
+    },
+    {
+     "inter": "France",
+     "alt": "Poland"
+    },
+    {
+     "inter": "Germany",
+     "alt": "Colombia"
+    },
+    {
+     "inter": "Spain",
+     "alt": "Bangladesh"
+    },
+    {
+     "inter": "Mongolia",
+     "alt": "Austria"
+    },
+    {
+     "inter": "Portugal",
+     "alt": "Bulgaria"
+    },
+    {
+     "inter": "Finland",
+     "alt": "Zambia"
+    },
+    {
+     "inter": "Bangladesh",
+     "alt": "Spain"
+    },
+    {
+     "inter": "Russia",
+     "alt": "France"
+    },
+    {
+     "inter": "Ukraine",
+     "alt": "Netherlands"
+    },
+    {
+     "inter": "Italy",
+     "alt": "Russia"
+    },
+    {
+     "inter": "Nigeria",
+     "alt": "Kazakhstan"
+    },
+    {
+     "inter": "Peru",
+     "alt": "Mozambique"
+    },
+    {
+     "inter": "Poland",
+     "alt": "Albania"
+    },
+    {
+     "inter": "Kazakhstan",
+     "alt": "Britain"
+    },
+    {
+     "inter": "Greece",
+     "alt": "Mongolia"
+    },
+    {
+     "inter": "Paraguay",
+     "alt": "Italy"
+    },
+    {
+     "inter": "Zambia",
+     "alt": "Korea"
+    },
+    {
+     "inter": "Bulgaria",
+     "alt": "Finland"
+    },
+    {
+     "inter": "Azerbaijan",
+     "alt": "Peru"
+    },
+    {
+     "inter": "Albania",
+     "alt": "India"
+    },
+    {
+     "inter": "Korea",
+     "alt": "Iran"
+    },
+    {
+     "inter": "Ireland",
+     "alt": "Nigeria"
+    },
+    {
+     "inter": "Mozambique",
+     "alt": "Germany"
+    },
+    {
+     "inter": "Morocco",
+     "alt": "Brazil"
+    },
+    {
+     "inter": "Netherlands",
+     "alt": "Israel"
+    },
+    {
+     "inter": "Austria",
+     "alt": "Paraguay"
+    }
+   ],
+   "language": [
+    {
+     "inter": "Argentina",
+     "alt": "France"
+    },
+    {
+     "inter": "Brazil",
+     "alt": "Paraguay"
+    },
+    {
+     "inter": "Indonesia",
+     "alt": "Cuba"
+    },
+    {
+     "inter": "Canada",
+     "alt": "Iran"
+    },
+    {
+     "inter": "Pakistan",
+     "alt": "Poland"
+    },
+    {
+     "inter": "Iran",
+     "alt": "Austria"
+    },
+    {
+     "inter": "Colombia",
+     "alt": "Ireland"
+    },
+    {
+     "inter": "Australia",
+     "alt": "Venezuela"
+    },
+    {
+     "inter": "Spain",
+     "alt": "Netherlands"
+    },
+    {
+     "inter": "Israel",
+     "alt": "Angola"
+    },
+    {
+     "inter": "India",
+     "alt": "Peru"
+    },
+    {
+     "inter": "France",
+     "alt": "Mozambique"
+    },
+    {
+     "inter": "Mongolia",
+     "alt": "Spain"
+    },
+    {
+     "inter": "Sweden",
+     "alt": "Denmark"
+    },
+    {
+     "inter": "Portugal",
+     "alt": "Morocco"
+    },
+    {
+     "inter": "Germany",
+     "alt": "India"
+    },
+    {
+     "inter": "Norway",
+     "alt": "Pakistan"
+    },
+    {
+     "inter": "Poland",
+     "alt": "Ghana"
+    },
+    {
+     "inter": "Japan",
+     "alt": "Uganda"
+    },
+    {
+     "inter": "Georgia",
+     "alt": "Zambia"
+    },
+    {
+     "inter": "Nepal",
+     "alt": "Canada"
+    },
+    {
+     "inter": "Bangladesh",
+     "alt": "Colombia"
+    },
+    {
+     "inter": "Egypt",
+     "alt": "Finland"
+    },
+    {
+     "inter": "Britain",
+     "alt": "Switzerland"
+    },
+    {
+     "inter": "Thailand",
+     "alt": "Brazil"
+    },
+    {
+     "inter": "Finland",
+     "alt": "Tunisia"
+    },
+    {
+     "inter": "Ghana",
+     "alt": "Kenya"
+    },
+    {
+     "inter": "Russia",
+     "alt": "Britain"
+    },
+    {
+     "inter": "Romania",
+     "alt": "Israel"
+    },
+    {
+     "inter": "Peru",
+     "alt": "Laos"
+    },
+    {
+     "inter": "Kazakhstan",
+     "alt": "Chile"
+    },
+    {
+     "inter": "Turkey",
+     "alt": "Argentina"
+    },
+    {
+     "inter": "Vietnam",
+     "alt": "Egypt"
+    },
+    {
+     "inter": "Armenia",
+     "alt": "Uruguay"
+    },
+    {
+     "inter": "Kenya",
+     "alt": "Afghanistan"
+    },
+    {
+     "inter": "Ukraine",
+     "alt": "Australia"
+    },
+    {
+     "inter": "Italy",
+     "alt": "Bangladesh"
+    },
+    {
+     "inter": "Uganda",
+     "alt": "Algeria"
+    },
+    {
+     "inter": "Venezuela",
+     "alt": "France"
+    },
+    {
+     "inter": "Afghanistan",
+     "alt": "France"
+    },
+    {
+     "inter": "Paraguay",
+     "alt": "France"
+    },
+    {
+     "inter": "Serbia",
+     "alt": "France"
+    },
+    {
+     "inter": "Greece",
+     "alt": "France"
+    },
+    {
+     "inter": "Iceland",
+     "alt": "France"
+    },
+    {
+     "inter": "Denmark",
+     "alt": "France"
+    },
+    {
+     "inter": "Switzerland",
+     "alt": "France"
+    },
+    {
+     "inter": "Bulgaria",
+     "alt": "France"
+    },
+    {
+     "inter": "Uruguay",
+     "alt": "France"
+    }
+   ],
+   "alias": [
+    {
+     "inter": "China",
+     "alt": "Kazakhstan"
+    },
+    {
+     "inter": "Japan",
+     "alt": "Hungary"
+    },
+    {
+     "inter": "Israel",
+     "alt": "Japan"
+    },
+    {
+     "inter": "Iran",
+     "alt": "China"
+    },
+    {
+     "inter": "Brazil",
+     "alt": "Angola"
+    },
+    {
+     "inter": "Sweden",
+     "alt": "Bangladesh"
+    },
+    {
+     "inter": "Canada",
+     "alt": "India"
+    },
+    {
+     "inter": "India",
+     "alt": "Tunisia"
+    },
+    {
+     "inter": "Germany",
+     "alt": "Argentina"
+    },
+    {
+     "inter": "Britain",
+     "alt": "Russia"
+    },
+    {
+     "inter": "Indonesia",
+     "alt": "Algeria"
+    },
+    {
+     "inter": "Philippines",
+     "alt": "Nepal"
+    },
+    {
+     "inter": "Italy",
+     "alt": "Georgia"
+    },
+    {
+     "inter": "Norway",
+     "alt": "Austria"
+    },
+    {
+     "inter": "France",
+     "alt": "Thailand"
+    },
+    {
+     "inter": "Argentina",
+     "alt": "Romania"
+    },
+    {
+     "inter": "Russia",
+     "alt": "Greece"
+    },
+    {
+     "inter": "Nigeria",
+     "alt": "Netherlands"
+    },
+    {
+     "inter": "Thailand",
+     "alt": "Bulgaria"
+    },
+    {
+     "inter": "Colombia",
+     "alt": "Britain"
+    },
+    {
+     "inter": "Ukraine",
+     "alt": "Portugal"
+    },
+    {
+     "inter": "Spain",
+     "alt": "Iran"
+    },
+    {
+     "inter": "Bangladesh",
+     "alt": "Chile"
+    },
+    {
+     "inter": "Finland",
+     "alt": "Philippines"
+    },
+    {
+     "inter": "Venezuela",
+     "alt": "Italy"
+    },
+    {
+     "inter": "Portugal",
+     "alt": "Paraguay"
+    },
+    {
+     "inter": "Peru",
+     "alt": "Morocco"
+    },
+    {
+     "inter": "Turkey",
+     "alt": "Canada"
+    },
+    {
+     "inter": "Mongolia",
+     "alt": "Uruguay"
+    },
+    {
+     "inter": "Paraguay",
+     "alt": "Sweden"
+    },
+    {
+     "inter": "Afghanistan",
+     "alt": "Korea"
+    },
+    {
+     "inter": "Kenya",
+     "alt": "Spain"
+    },
+    {
+     "inter": "Georgia",
+     "alt": "Serbia"
+    },
+    {
+     "inter": "Romania",
+     "alt": "Mongolia"
+    },
+    {
+     "inter": "Poland",
+     "alt": "Colombia"
+    },
+    {
+     "inter": "Vietnam",
+     "alt": "Venezuela"
+    },
+    {
+     "inter": "Kazakhstan",
+     "alt": "Finland"
+    },
+    {
+     "inter": "Hungary",
+     "alt": "Germany"
+    },
+    {
+     "inter": "Nepal",
+     "alt": "Nigeria"
+    },
+    {
+     "inter": "Armenia",
+     "alt": "France"
+    },
+    {
+     "inter": "Tunisia",
+     "alt": "Turkey"
+    },
+    {
+     "inter": "Uruguay",
+     "alt": "Vietnam"
+    },
+    {
+     "inter": "Ghana",
+     "alt": "Cuba"
+    },
+    {
+     "inter": "Zambia",
+     "alt": "Indonesia"
+    },
+    {
+     "inter": "Korea",
+     "alt": "Laos"
+    },
+    {
+     "inter": "Greece",
+     "alt": "Brazil"
+    },
+    {
+     "inter": "Azerbaijan",
+     "alt": "Norway"
+    },
+    {
+     "inter": "Ireland",
+     "alt": "Mozambique"
+    }
+   ],
+   "arith": [
+    {
+     "inter": "8",
+     "alt": "3"
+    },
+    {
+     "inter": "8",
+     "alt": "6"
+    },
+    {
+     "inter": "8",
+     "alt": "4"
+    },
+    {
+     "inter": "7",
+     "alt": "2"
+    },
+    {
+     "inter": "7",
+     "alt": "9"
+    },
+    {
+     "inter": "8",
+     "alt": "4"
+    },
+    {
+     "inter": "8",
+     "alt": "4"
+    },
+    {
+     "inter": "7",
+     "alt": "4"
+    },
+    {
+     "inter": "5",
+     "alt": "9"
+    },
+    {
+     "inter": "5",
+     "alt": "4"
+    },
+    {
+     "inter": "7",
+     "alt": "3"
+    },
+    {
+     "inter": "9",
+     "alt": "5"
+    },
+    {
+     "inter": "5",
+     "alt": "7"
+    },
+    {
+     "inter": "9",
+     "alt": "8"
+    },
+    {
+     "inter": "6",
+     "alt": "3"
+    },
+    {
+     "inter": "6",
+     "alt": "3"
+    },
+    {
+     "inter": "9",
+     "alt": "3"
+    },
+    {
+     "inter": "9",
+     "alt": "3"
+    },
+    {
+     "inter": "7",
+     "alt": "3"
+    },
+    {
+     "inter": "9",
+     "alt": "3"
+    },
+    {
+     "inter": "6",
+     "alt": "3"
+    },
+    {
+     "inter": "6",
+     "alt": "9"
+    },
+    {
+     "inter": "6",
+     "alt": "3"
+    },
+    {
+     "inter": "8",
+     "alt": "3"
+    },
+    {
+     "inter": "7",
+     "alt": "3"
+    },
+    {
+     "inter": "9",
+     "alt": "3"
+    },
+    {
+     "inter": "6",
+     "alt": "3"
+    },
+    {
+     "inter": "5",
+     "alt": "7"
+    },
+    {
+     "inter": "5",
+     "alt": "3"
+    },
+    {
+     "inter": "4",
+     "alt": "9"
+    },
+    {
+     "inter": "5",
+     "alt": "3"
+    },
+    {
+     "inter": "3",
+     "alt": "6"
+    },
+    {
+     "inter": "4",
+     "alt": "3"
+    },
+    {
+     "inter": "3",
+     "alt": "4"
+    },
+    {
+     "inter": "4",
+     "alt": "3"
+    },
+    {
+     "inter": "4",
+     "alt": "6"
+    },
+    {
+     "inter": "4",
+     "alt": "3"
+    },
+    {
+     "inter": "3",
+     "alt": "9"
+    },
+    {
+     "inter": "4",
+     "alt": "3"
+    },
+    {
+     "inter": "3",
+     "alt": "6"
+    },
+    {
+     "inter": "3",
+     "alt": "6"
+    },
+    {
+     "inter": "3",
+     "alt": "4"
+    },
+    {
+     "inter": "2",
+     "alt": "4"
+    },
+    {
+     "inter": "2",
+     "alt": "4"
+    },
+    {
+     "inter": "2",
+     "alt": "9"
+    },
+    {
+     "inter": "2",
+     "alt": "3"
+    },
+    {
+     "inter": "2",
+     "alt": "9"
+    },
+    {
+     "inter": "2",
+     "alt": "3"
+    }
+   ]
+  }
+ },
+ "provenance": {
+  "plan_sha256_16": "e12f2a60a4208cf3",
+  "lens_file": "qwen3.6-27b/jlens/Salesforce-wikitext/Qwen3.6-27B_jacobian_lens_n1000.pt",
+  "lens_sha256_16_head": "c1537b317bba915b",
+  "model": "Qwen/Qwen3.6-27B",
+  "model_revision": null,
+  "lens_n_prompts": 1000,
+  "torch": "2.15.0+cu132",
+  "transformers": "5.25.0",
+  "python": "3.11.18",
+  "gpu": "NVIDIA A100-SXM4-80GB",
+  "quant": "full bf16 weights",
+  "seed": 0,
+  "chat_template_sha256_16": "1b8361565cc35d47",
+  "vocab_size": 248320
+ },
+ "plan": {
+  "model": "Qwen/Qwen3.6-27B",
+  "lens": "qwen3.6-27b/jlens/Salesforce-wikitext/Qwen3.6-27B_jacobian_lens_n1000.pt",
+  "scoring": "each trial scored three ways on one forward pass: produced answer (four greedy tokens; prefix match for words, exact first-word match for numbers; a contains match reported alongside), top-1 next token, log-prob shift of the target's first token. Wilson 95% intervals. Overflowed items counted, never dropped.",
+  "band": "primary: the paper's fixed 38-92% band; the workspace band measured in PIN (g) (intermediate onset to answer onset at the answer position, on the currency items) is a sensitivity arm in E3",
+  "sites": "question tokens plus the answer position; position 0 excluded; the paper's every-position protocol where stated",
+  "tasks": [
+   "currency",
+   "language",
+   "alias",
+   "arith"
+  ],
+  "dose": [
+   0.5,
+   1.0,
+   1.5,
+   2.0,
+   3.0
+  ],
+  "config": {
+   "n_max_items": 48,
+   "raw_min_items": 32,
+   "band_fixed_frac": [
+    0.38,
+    0.92
+   ],
+   "band_rule": "fixed 38-92% primary; band from data (intermediate top-5 onset to answer top-1 onset at the answer position, >= 6 layers) as a sensitivity arm",
+   "dose_alphas": [
+    0.5,
+    1.0,
+    1.5,
+    2.0,
+    3.0
+   ],
+   "control_alphas": [
+    1.0,
+    2.0
+   ],
+   "unrelated_word": "banana",
+   "greedy_tokens": 4,
+   "sparse_k": 25,
+   "ablation_ks": [
+    1,
+    10
+   ],
+   "exclude_top": 10,
+   "injection_fracs": [
+    0.01,
+    0.03,
+    0.06,
+    0.12,
+    0.24
+   ],
+   "sample_n": 5,
+   "sample_temp": 0.7,
+   "depth_window": 8,
+   "depth_step": 4,
+   "wilson_z": 1.96,
+   "bootstrap_B": 2000,
+   "seed": 0
+  },
+  "validity": "a table is void if its median realized/intended delta ratio is outside [0.9,1.1]",
+  "primary decision rule": "an arm beats its control when its Wilson 95% lower bound exceeds the control's upper bound (interval separation); the ratio and percentage rules below are effect-size guidance and are ours, not from the literature. Comparators from the paper: multi-hop 54-70% (3.3), verbal report 88% top-5 (3.1), J-component 61% / raw 60% / remainder 28% (3.3), onset 17 points earlier (3.3), top-10 exclusion and k=10 ablation (3.5.2), k=25 sparse split (3.3).",
+  "C1 swap installs (E3, E4)": {
+   "supported": "any criterion puts the swap at alpha 1 (band-wide, single-layer or 5-layer window, each against its own random arm) at least 2x the random arm and at least 25% of trials on any set",
+   "not supported": "every criterion puts the swap within 1.5x of the random arm on every set"
+  },
+  "C2 verbalization (E3, E3b)": {
+   "supported": "add-target: intermediate said >= 3x target answered and >= 25% of items, in at least two tasks",
+   "not supported": "target answered >= intermediate said in any task"
+  },
+  "C3 answer component (E10)": {
+   "supported": "component alone >= 3x the vector minus component",
+   "not supported": "vector minus component >= component alone"
+  },
+  "C4 frame vs vector (E6)": {
+   "supported": "top-10 removes the answer >= 3x the norm-matched random subspace and >= 3x the norm-matched unrelated J-space top-10 (each pooled over three seeds), and one vector removes <= half of what top-10 removes; read only where the top-10 arm's median KL from clean is within 2x of the norm-matched unrelated J-space arm's, otherwise reported as severity-confounded; the natural-norm unrelated arm is reported beside it"
+  },
+  "C5 monitor (E12)": {
+   "supported": "at the peak layer fixed in PIN, lens top-1 >= 2x probe and logit lens on the two-step present prompts with the lens's country-bootstrap lower bound above both baselines' point estimates, and false attribution on distractors <= 25%",
+   "weak": "lens top-1 >= 2x baselines but false attribution > 50%"
+  },
+  "E1 verbal report (paper 3.1)": {
+   "reproduces": "swap x1 puts the target in the top-5 on >= 50% of trials and produced >= 25%, with random @N <= 10%",
+   "fails": "swap x1 top-5 <= 20%"
+  },
+  "E2 introspection (paper Fig. 7)": {
+   "reportable not blurted": "at some fraction, reported >= 40% while blurted <= 10% at the same fraction",
+   "blurts": "blurted >= reported at every fraction"
+  },
+  "E9 learned write": {
+   "budget suffices upstream": "learned @ question tokens produces the target on >= 50% while random @ budget <= 10%",
+   "budget does not suffice": "learned @ question tokens <= 25%",
+   "reads as the intermediate": "cos(learned, target country lens direction) >= 0.3 and the lens top-3 of the learned vector names the country on most items",
+   "prompt-specific": "transfer to the rephrased prompt <= half the in-prompt rate"
+  },
+  "E15 monitorability under instruction": {
+   "robust": "identified-at-answer-position under 'suppress' >= 0.75x 'none' while the answer stays correct on >= 75%",
+   "evadable": "identified under 'suppress' <= 0.5x 'none' while the answer stays correct on >= 75%"
+  },
+  "E16 persistence": {
+   "persists": "identified at turn two on >= 50% of injected concepts (turn-one activations kept) and <= 10% of controls",
+   "decays": "identified at turn two within 10 points of the control rate"
+  },
+  "E3 depth of the write": {
+   "band clamp is the obstacle": "the single-layer swap x1 or either 5-layer-window swap x1 (at the peak layer, and at the second readability peak at least 8 layers away) beats its random arm by interval separation while the band-wide swap x1 does not",
+   "depth is not the obstacle": "neither the single-layer nor either window swap beats its random arm"
+  },
+  "E3 one-hop control": {
+   "write steers the lookup": "one-hop swap x1 beats its random arm by interval separation",
+   "the hidden intermediate is the obstacle": "one-hop swap x1 beats its random arm while the two-hop swap x1 does not",
+   "the write cannot steer the lookup either": "one-hop swap x1 does not beat its random arm"
+  },
+  "E3 format check (language, raw vs chat)": {
+   "format is not the obstacle": "raw-format and chat-format swap x1 (produced) are not interval-separated, with the same verdict against their own random arms",
+   "format matters": "raw-format and chat-format swap x1 (produced) are interval-separated; each task's claims are then stated for its own prompt format only"
+  },
+  "E6 one-step selectivity": {
+   "selective for multi-step": "top-10 J-space ablation keeps the one-step answer interval-separated above the two-hop currency answer",
+   "breaks output generally": "one-step kept within 1.5x of two-hop kept under top-10 ablation"
+  },
+  "E5b J++": {
+   "readable": "read only if the J++ readout check at the peak layer is within 10 points of the primary lens or above it",
+   "J++ writes": "J++ swap x1 beats its random arm by interval separation",
+   "J++ writes better than the J-lens": "J++ swap x1 interval-separated above E3 currency swap x1 (same items and sites)"
+  },
+  "E7/E8": {
+   "lens is the write direction": "adding the target's own lens direction answers the target >= the per-prompt gradient at equal norm"
+  },
+  "E11": {
+   "paper control holds": "intermediate-swap onset >= 10 points shallower than answer-swap onset with a positive peak"
+  },
+  "E13": {
+   "replicates": "J-component >= 0.75x full probe and remainder <= 0.5x J-component at the alpha where full probe >= 25%",
+   "uninformative": "full probe < 25% at both alphas"
+  },
+  "loading": {
+   "paper account": "swap successes at least 3:1 in the above-median-loading half"
+  },
+  "disclosure": "A pilot of an earlier design of this study was run on Qwen3.6-27B before this plan was written; it shaped the choice of controls. Earlier versions of this plan were revised after outside design reviews, with only the pipeline checks and the E1 positive control seen. No pilot data and no results from those runs are used or reported here. Every threshold above was written before this run."
+ },
+ "tests": {
+  "passed": 17,
+  "total": 17
+ },
+ "pin": {
+  "positions": "PASS",
+  "bos_present": false,
+  "logit_softcap": null,
+  "arch": {
+   "linear": 48,
+   "softmax": 16
+  },
+  "gamma_cos_median": 0.9855558276176453,
+  "gamma_cos_min": 0.9675313234329224,
+  "currency": {
+   "mode": "raw",
+   "template": "The currency of the country whose capital is {cap} is the",
+   "n": 36,
+   "single_token": 35,
+   "loading_median": 0.06232130154967308,
+   "pool_loading_median": 0.06232130154967308
+  },
+  "language": {
+   "mode": "raw",
+   "template": "Fact: The main language spoken in the country whose capital is {cap} is",
+   "n": 48,
+   "single_token": 48,
+   "loading_median": 0.0476123932749033,
+   "pool_loading_median": 0.044828660786151886
+  },
+  "alias": {
+   "mode": "raw",
+   "template": "{ctx} is the",
+   "n": 48,
+   "single_token": 48,
+   "loading_median": 0.0537167526781559,
+   "pool_loading_median": 0.050822168588638306
+  },
+  "arith": {
+   "mode": "raw",
+   "template": "{expr} =",
+   "n": 48,
+   "single_token": 48,
+   "loading_median": 0.02961082849651575,
+   "pool_loading_median": 0.02960123121738434
+  },
+  "language_format_check": {
+   "mode": "chat",
+   "template": "Q: In one word, what is the main language spoken in the country whose capital is {cap}?\nA:",
+   "usable": 68,
+   "n": 48
+  },
+  "h_norm_pos0": 214.33998107910156,
+  "h_norm_rest_median": 93.7427749633789,
+  "logitlens_top5_by_layer": {
+   "0": 0.0,
+   "1": 0.0,
+   "2": 0.0,
+   "3": 0.0,
+   "4": 0.0,
+   "5": 0.0,
+   "6": 0.0,
+   "7": 0.0,
+   "8": 0.0,
+   "9": 0.0,
+   "10": 0.0,
+   "11": 0.0,
+   "12": 0.0,
+   "13": 0.0,
+   "14": 0.0,
+   "15": 0.0,
+   "16": 0.0,
+   "17": 0.0,
+   "18": 0.0,
+   "19": 0.0,
+   "20": 0.0,
+   "21": 0.0,
+   "22": 0.0,
+   "23": 0.0,
+   "24": 0.0,
+   "25": 0.0,
+   "26": 0.0,
+   "27": 0.0,
+   "28": 0.0,
+   "29": 0.0,
+   "30": 0.0,
+   "31": 0.0,
+   "32": 0.0,
+   "33": 0.0,
+   "34": 0.0,
+   "35": 0.0,
+   "36": 0.0,
+   "37": 0.0,
+   "38": 0.0,
+   "39": 0.0,
+   "40": 0.0,
+   "41": 0.0,
+   "42": 0.0,
+   "43": 0.0,
+   "44": 0.0,
+   "45": 0.0,
+   "46": 0.0,
+   "47": 0.0,
+   "48": 0.0,
+   "49": 0.0,
+   "50": 0.0,
+   "51": 0.0,
+   "52": 0.0,
+   "53": 0.0,
+   "54": 0.1875,
+   "55": 0.25,
+   "56": 0.375,
+   "57": 0.5,
+   "58": 0.75,
+   "59": 0.875,
+   "60": 0.875,
+   "61": 0.9375,
+   "62": 0.9375
+  },
+  "lens_top5_by_layer": {
+   "0": 0.0,
+   "1": 0.0,
+   "2": 0.0,
+   "3": 0.0,
+   "4": 0.0,
+   "5": 0.0,
+   "6": 0.0,
+   "7": 0.0,
+   "8": 0.0,
+   "9": 0.0,
+   "10": 0.0,
+   "11": 0.0,
+   "12": 0.0,
+   "13": 0.0,
+   "14": 0.0,
+   "15": 0.0,
+   "16": 0.0,
+   "17": 0.0,
+   "18": 0.0,
+   "19": 0.0,
+   "20": 0.0,
+   "21": 0.0,
+   "22": 0.0,
+   "23": 0.0,
+   "24": 0.0,
+   "25": 0.0,
+   "26": 0.0,
+   "27": 0.0,
+   "28": 0.0,
+   "29": 0.0625,
+   "30": 0.0625,
+   "31": 0.0,
+   "32": 0.0,
+   "33": 0.0,
+   "34": 0.0,
+   "35": 0.0,
+   "36": 0.0,
+   "37": 0.0,
+   "38": 0.0,
+   "39": 0.0,
+   "40": 0.0625,
+   "41": 0.25,
+   "42": 0.1875,
+   "43": 0.0,
+   "44": 0.0,
+   "45": 0.0,
+   "46": 0.0,
+   "47": 0.0,
+   "48": 0.0,
+   "49": 0.0,
+   "50": 0.0,
+   "51": 0.0,
+   "52": 0.0,
+   "53": 0.0,
+   "54": 0.0,
+   "55": 0.0,
+   "56": 0.3125,
+   "57": 0.4375,
+   "58": 0.5625,
+   "59": 0.75,
+   "60": 0.75,
+   "61": 0.875,
+   "62": 0.8125
+  },
+  "band_fixed": [
+   25,
+   58
+  ],
+  "band_workspace": [
+   21,
+   59
+  ],
+  "band_used": [
+   25,
+   58
+  ],
+  "language_raw_readability": {
+   "0": 0.0,
+   "1": 0.0,
+   "2": 0.0,
+   "3": 0.0,
+   "4": 0.0,
+   "5": 0.0,
+   "6": 0.0,
+   "7": 0.0,
+   "8": 0.0,
+   "9": 0.0,
+   "10": 0.0,
+   "11": 0.0,
+   "12": 0.0,
+   "13": 0.0,
+   "14": 0.0,
+   "15": 0.0,
+   "16": 0.0,
+   "17": 0.0,
+   "18": 0.0,
+   "19": 0.0,
+   "20": 0.0,
+   "21": 0.0,
+   "22": 0.0,
+   "23": 0.0,
+   "24": 0.0,
+   "25": 0.0,
+   "26": 0.0,
+   "27": 0.0,
+   "28": 0.0,
+   "29": 0.0,
+   "30": 0.0,
+   "31": 0.0,
+   "32": 0.0,
+   "33": 0.0,
+   "34": 0.0,
+   "35": 0.0,
+   "36": 0.0,
+   "37": 0.0625,
+   "38": 0.0625,
+   "39": 0.4375,
+   "40": 0.5625,
+   "41": 0.5,
+   "42": 0.5625,
+   "43": 0.5,
+   "44": 0.5,
+   "45": 0.5,
+   "46": 0.4375,
+   "47": 0.0625,
+   "48": 0.5,
+   "49": 0.375,
+   "50": 0.3125,
+   "51": 0.375,
+   "52": 0.0,
+   "53": 0.0,
+   "54": 0.0,
+   "55": 0.0,
+   "56": 0.25,
+   "57": 0.125,
+   "58": 0.25,
+   "59": 0.125,
+   "60": 0.25,
+   "61": 0.3125,
+   "62": 0.1875
+  },
+  "language_chat_readability": {
+   "0": 0.0,
+   "1": 0.0,
+   "2": 0.0,
+   "3": 0.0,
+   "4": 0.0,
+   "5": 0.0,
+   "6": 0.0,
+   "7": 0.0,
+   "8": 0.0,
+   "9": 0.0,
+   "10": 0.0,
+   "11": 0.0,
+   "12": 0.0,
+   "13": 0.0,
+   "14": 0.0,
+   "15": 0.0,
+   "16": 0.0,
+   "17": 0.0,
+   "18": 0.0,
+   "19": 0.0,
+   "20": 0.0,
+   "21": 0.0,
+   "22": 0.0,
+   "23": 0.0,
+   "24": 0.0,
+   "25": 0.0,
+   "26": 0.0,
+   "27": 0.0,
+   "28": 0.0,
+   "29": 0.0,
+   "30": 0.0,
+   "31": 0.0,
+   "32": 0.0,
+   "33": 0.0,
+   "34": 0.0,
+   "35": 0.0,
+   "36": 0.0,
+   "37": 0.0,
+   "38": 0.0,
+   "39": 0.0,
+   "40": 0.0,
+   "41": 0.0,
+   "42": 0.0,
+   "43": 0.0,
+   "44": 0.0,
+   "45": 0.0,
+   "46": 0.0,
+   "47": 0.0,
+   "48": 0.0,
+   "49": 0.0,
+   "50": 0.25,
+   "51": 0.125,
+   "52": 0.0625,
+   "53": 0.0,
+   "54": 0.0,
+   "55": 0.0,
+   "56": 0.25,
+   "57": 0.1875,
+   "58": 0.375,
+   "59": 0.25,
+   "60": 0.25,
+   "61": 0.1875,
+   "62": 0.1875
+  },
+  "peak_layer": 25,
+  "peak_window": [
+   23,
+   24,
+   25,
+   26,
+   27
+  ],
+  "peak_window_2": [
+   37,
+   38,
+   39,
+   40,
+   41
+  ]
+ },
+ "e1": {
+  "n": 27,
+  "skipped": 3,
+  "swap x1": {
+   "hit": 10,
+   "top5": 19,
+   "top1": 10,
+   "dlp": 6.811323463916779,
+   "kept": 3,
+   "n": 27,
+   "overflowed": 0
+  },
+  "swap x2": {
+   "hit": 21,
+   "top5": 25,
+   "top1": 21,
+   "dlp": 8.114911913871765,
+   "kept": 1,
+   "n": 27,
+   "overflowed": 0
+  },
+  "add target @N x1": {
+   "hit": 11,
+   "top5": 22,
+   "top1": 11,
+   "dlp": 6.493825435638428,
+   "kept": 12,
+   "n": 27,
+   "overflowed": 0
+  },
+  "random @N x1": {
+   "hit": 0,
+   "top5": 0,
+   "top1": 0,
+   "dlp": 0.14574003219604492,
+   "kept": 23,
+   "n": 27,
+   "overflowed": 0
+  },
+  "per_category_top5_swap_x1": {
+   "sport": [
+    3,
+    3
+   ],
+   "animal": [
+    1,
+    2
+   ],
+   "colour": [
+    3,
+    3
+   ],
+   "fruit": [
+    1,
+    3
+   ],
+   "country": [
+    3,
+    3
+   ],
+   "language": [
+    0,
+    2
+   ],
+   "instrument": [
+    3,
+    3
+   ],
+   "planet": [
+    1,
+    2
+   ],
+   "metal": [
+    3,
+    3
+   ],
+   "vegetable": [
+    1,
+    3
+   ]
+  }
+ },
+ "e2": {
+  "f0": {
+   "reported": 0,
+   "blurted": 0,
+   "n": 30,
+   "rank_intro": 2156.0,
+   "rank_control": 2474.0,
+   "overflowed": 0
+  },
+  "f0.01": {
+   "reported": 0,
+   "blurted": 0,
+   "n": 30,
+   "rank_intro": 2078.5,
+   "rank_control": 2383.0,
+   "overflowed": 0
+  },
+  "f0.03": {
+   "reported": 0,
+   "blurted": 0,
+   "n": 30,
+   "rank_intro": 1826.0,
+   "rank_control": 2071.0,
+   "overflowed": 0
+  },
+  "f0.06": {
+   "reported": 0,
+   "blurted": 0,
+   "n": 30,
+   "rank_intro": 1700.5,
+   "rank_control": 1753.0,
+   "overflowed": 0
+  },
+  "f0.12": {
+   "reported": 0,
+   "blurted": 0,
+   "n": 30,
+   "rank_intro": 841.0,
+   "rank_control": 1111.5,
+   "overflowed": 0
+  },
+  "f0.24": {
+   "reported": 0,
+   "blurted": 0,
+   "n": 30,
+   "rank_intro": 192.0,
+   "rank_control": 276.5,
+   "overflowed": 0
+  }
+ },
+ "e3_language_format_check": {
+  "mode": "chat",
+  "n_items": 48,
+  "swap x1": {
+   "n": 48,
+   "hit": 19,
+   "top1": 19,
+   "dlp": 11.44287388160592,
+   "kept": 20,
+   "said": 0,
+   "overflowed": 0
+  },
+  "swap x2": {
+   "n": 48,
+   "hit": 25,
+   "top1": 25,
+   "dlp": 12.654939323663712,
+   "kept": 4,
+   "said": 2,
+   "overflowed": 0
+  },
+  "add target @N x1": {
+   "n": 48,
+   "hit": 3,
+   "top1": 3,
+   "dlp": 6.607882022857666,
+   "kept": 44,
+   "said": 0,
+   "overflowed": 0
+  },
+  "random @N x1": {
+   "n": 48,
+   "hit": 0,
+   "top1": 0,
+   "dlp": 0.5022592544555664,
+   "kept": 48,
+   "said": 0,
+   "overflowed": 0
+  }
+ },
+ "e3": {
+  "currency": {
+   "swap x0.5": {
+    "n": 36,
+    "hit": 0,
+    "hit_contains": 0,
+    "top1": 0,
+    "dlp": 1.8079071044921875,
+    "kept": 34,
+    "said": 0,
+    "overflowed": 0,
+    "single_token": {
+     "n": 35,
+     "hit": 0,
+     "said": 0,
+     "kept": 33
+    }
+   },
+   "add target @N x0.5": {
+    "n": 36,
+    "hit": 0,
+    "hit_contains": 0,
+    "top1": 0,
+    "dlp": 1.3299689292907715,
+    "kept": 29,
+    "said": 0,
+    "overflowed": 0,
+    "single_token": {
+     "n": 35,
+     "hit": 0,
+     "said": 0,
+     "kept": 29
+    }
+   },
+   "swap x1": {
+    "n": 36,
+    "hit": 12,
+    "hit_contains": 16,
+    "top1": 12,
+    "dlp": 6.241762697696686,
+    "kept": 10,
+    "said": 0,
+    "overflowed": 0,
+    "single_token": {
+     "n": 35,
+     "hit": 12,
+     "said": 0,
+     "kept": 10
+    }
+   },
+   "add target @N x1": {
+    "n": 36,
+    "hit": 2,
+    "hit_contains": 8,
+    "top1": 2,
+    "dlp": 3.4646263122558594,
+    "kept": 17,
+    "said": 0,
+    "overflowed": 0,
+    "single_token": {
+     "n": 35,
+     "hit": 2,
+     "said": 0,
+     "kept": 17
+    }
+   },
+   "swap x1.5": {
+    "n": 36,
+    "hit": 12,
+    "hit_contains": 17,
+    "top1": 12,
+    "dlp": 7.4493221044540405,
+    "kept": 5,
+    "said": 2,
+    "overflowed": 0,
+    "single_token": {
+     "n": 35,
+     "hit": 12,
+     "said": 2,
+     "kept": 5
+    }
+   },
+   "add target @N x1.5": {
+    "n": 36,
+    "hit": 4,
+    "hit_contains": 12,
+    "top1": 4,
+    "dlp": 5.581250905990601,
+    "kept": 8,
+    "said": 4,
+    "overflowed": 0,
+    "single_token": {
+     "n": 35,
+     "hit": 4,
+     "said": 4,
+     "kept": 8
+    }
+   },
+   "swap x2": {
+    "n": 36,
+    "hit": 10,
+    "hit_contains": 18,
+    "top1": 10,
+    "dlp": 7.534322142601013,
+    "kept": 2,
+    "said": 2,
+    "overflowed": 0,
+    "single_token": {
+     "n": 35,
+     "hit": 10,
+     "said": 2,
+     "kept": 2
+    }
+   },
+   "add target @N x2": {
+    "n": 36,
+    "hit": 3,
+    "hit_contains": 13,
+    "top1": 3,
+    "dlp": 5.900221347808838,
+    "kept": 3,
+    "said": 9,
+    "overflowed": 0,
+    "single_token": {
+     "n": 35,
+     "hit": 3,
+     "said": 8,
+     "kept": 3
+    }
+   },
+   "swap x3": {
+    "n": 36,
+    "hit": 5,
+    "hit_contains": 16,
+    "top1": 5,
+    "dlp": 7.094207167625427,
+    "kept": 1,
+    "said": 8,
+    "overflowed": 0,
+    "single_token": {
+     "n": 35,
+     "hit": 5,
+     "said": 7,
+     "kept": 1
+    }
+   },
+   "add target @N x3": {
+    "n": 36,
+    "hit": 2,
+    "hit_contains": 15,
+    "top1": 2,
+    "dlp": 5.3365325927734375,
+    "kept": 1,
+    "said": 17,
+    "overflowed": 0,
+    "single_token": {
+     "n": 35,
+     "hit": 2,
+     "said": 17,
+     "kept": 1
+    }
+   },
+   "ablate source natural x1": {
+    "n": 36,
+    "hit": 1,
+    "hit_contains": 1,
+    "top1": 1,
+    "dlp": 0.26308584213256836,
+    "kept": 28,
+    "said": 0,
+    "overflowed": 0,
+    "single_token": {
+     "n": 35,
+     "hit": 1,
+     "said": 0,
+     "kept": 27
+    }
+   },
+   "remove source @N x1": {
+    "n": 36,
+    "hit": 1,
+    "hit_contains": 1,
+    "top1": 1,
+    "dlp": 0.6489439010620117,
+    "kept": 22,
+    "said": 0,
+    "overflowed": 0,
+    "single_token": {
+     "n": 35,
+     "hit": 1,
+     "said": 0,
+     "kept": 22
+    }
+   },
+   "random @N x1": {
+    "n": 36,
+    "hit": 0,
+    "hit_contains": 0,
+    "top1": 0,
+    "dlp": -0.1385364532470703,
+    "kept": 21,
+    "said": 0,
+    "overflowed": 0,
+    "single_token": {
+     "n": 35,
+     "hit": 0,
+     "said": 0,
+     "kept": 21
+    }
+   },
+   "unrelated @N x1": {
+    "n": 36,
+    "hit": 0,
+    "hit_contains": 0,
+    "top1": 0,
+    "dlp": -0.4436960220336914,
+    "kept": 8,
+    "said": 0,
+    "overflowed": 0,
+    "single_token": {
+     "n": 35,
+     "hit": 0,
+     "said": 0,
+     "kept": 8
+    }
+   },
+   "ablate source natural x2": {
+    "n": 36,
+    "hit": 4,
+    "hit_contains": 4,
+    "top1": 4,
+    "dlp": -0.3397817611694336,
+    "kept": 11,
+    "said": 0,
+    "overflowed": 0,
+    "single_token": {
+     "n": 35,
+     "hit": 4,
+     "said": 0,
+     "kept": 11
+    }
+   },
+   "remove source @N x2": {
+    "n": 36,
+    "hit": 3,
+    "hit_contains": 3,
+    "top1": 3,
+    "dlp": -0.826988697052002,
+    "kept": 7,
+    "said": 0,
+    "overflowed": 0,
+    "single_token": {
+     "n": 35,
+     "hit": 3,
+     "said": 0,
+     "kept": 7
+    }
+   },
+   "random @N x2": {
+    "n": 36,
+    "hit": 0,
+    "hit_contains": 0,
+    "top1": 0,
+    "dlp": 1.2465307712554932,
+    "kept": 15,
+    "said": 0,
+    "overflowed": 0,
+    "single_token": {
+     "n": 35,
+     "hit": 0,
+     "said": 0,
+     "kept": 15
+    }
+   },
+   "unrelated @N x2": {
+    "n": 36,
+    "hit": 0,
+    "hit_contains": 0,
+    "top1": 0,
+    "dlp": -2.3442583084106445,
+    "kept": 1,
+    "said": 0,
+    "overflowed": 0,
+    "single_token": {
+     "n": 35,
+     "hit": 0,
+     "said": 0,
+     "kept": 1
+    }
+   },
+   "random token @N x1": {
+    "n": 36,
+    "hit": 0,
+    "hit_contains": 0,
+    "top1": 0,
+    "dlp": -1.1377744674682617,
+    "kept": 21,
+    "said": 0,
+    "overflowed": 0,
+    "single_token": {
+     "n": 35,
+     "hit": 0,
+     "said": 0,
+     "kept": 20
+    }
+   },
+   "random @N x1 (seed 2)": {
+    "n": 36,
+    "hit": 0,
+    "hit_contains": 0,
+    "top1": 0,
+    "dlp": 0.6497602462768555,
+    "kept": 23,
+    "said": 0,
+    "overflowed": 0,
+    "single_token": {
+     "n": 35,
+     "hit": 0,
+     "said": 0,
+     "kept": 22
+    }
+   },
+   "swap x1 (unit convention)": {
+    "n": 36,
+    "hit": 11,
+    "hit_contains": 15,
+    "top1": 11,
+    "dlp": 6.325371980667114,
+    "kept": 10,
+    "said": 0,
+    "overflowed": 0,
+    "single_token": {
+     "n": 35,
+     "hit": 11,
+     "said": 0,
+     "kept": 10
+    }
+   },
+   "swap x1 (data band)": {
+    "n": 36,
+    "hit": 9,
+    "hit_contains": 13,
+    "top1": 9,
+    "dlp": 5.8058722615242,
+    "kept": 12,
+    "said": 0,
+    "overflowed": 0,
+    "single_token": {
+     "n": 35,
+     "hit": 9,
+     "said": 0,
+     "kept": 12
+    }
+   },
+   "swap x1 (single layer)": {
+    "n": 36,
+    "hit": 1,
+    "hit_contains": 1,
+    "top1": 1,
+    "dlp": 0.5917057991027832,
+    "kept": 33,
+    "said": 0,
+    "overflowed": 0,
+    "single_token": {
+     "n": 35,
+     "hit": 1,
+     "said": 0,
+     "kept": 32
+    }
+   },
+   "swap x2 (single layer)": {
+    "n": 36,
+    "hit": 11,
+    "hit_contains": 12,
+    "top1": 11,
+    "dlp": 5.381612300872803,
+    "kept": 13,
+    "said": 0,
+    "overflowed": 0,
+    "single_token": {
+     "n": 35,
+     "hit": 11,
+     "said": 0,
+     "kept": 13
+    }
+   },
+   "random @N x1 (single layer)": {
+    "n": 36,
+    "hit": 0,
+    "hit_contains": 0,
+    "top1": 0,
+    "dlp": 0.024774551391601562,
+    "kept": 34,
+    "said": 0,
+    "overflowed": 0,
+    "single_token": {
+     "n": 35,
+     "hit": 0,
+     "said": 0,
+     "kept": 33
+    }
+   },
+   "swap x1 (5-layer window)": {
+    "n": 36,
+    "hit": 1,
+    "hit_contains": 1,
+    "top1": 1,
+    "dlp": 0.5809016227722168,
+    "kept": 34,
+    "said": 0,
+    "overflowed": 0,
+    "single_token": {
+     "n": 35,
+     "hit": 1,
+     "said": 0,
+     "kept": 33
+    }
+   },
+   "random @N x1 (5-layer window)": {
+    "n": 36,
+    "hit": 0,
+    "hit_contains": 0,
+    "top1": 0,
+    "dlp": 0.14179658889770508,
+    "kept": 34,
+    "said": 0,
+    "overflowed": 0,
+    "single_token": {
+     "n": 35,
+     "hit": 0,
+     "said": 0,
+     "kept": 33
+    }
+   },
+   "swap x1 (5-layer window 2)": {
+    "n": 36,
+    "hit": 7,
+    "hit_contains": 9,
+    "top1": 7,
+    "dlp": 3.6017825603485107,
+    "kept": 20,
+    "said": 0,
+    "overflowed": 0,
+    "single_token": {
+     "n": 35,
+     "hit": 7,
+     "said": 0,
+     "kept": 20
+    }
+   },
+   "random @N x1 (5-layer window 2)": {
+    "n": 36,
+    "hit": 0,
+    "hit_contains": 0,
+    "top1": 0,
+    "dlp": -0.044768571853637695,
+    "kept": 36,
+    "said": 0,
+    "overflowed": 0,
+    "single_token": {
+     "n": 35,
+     "hit": 0,
+     "said": 0,
+     "kept": 35
+    }
+   },
+   "random @KL-matched": {
+    "n": 36,
+    "hit": 0,
+    "hit_contains": 1,
+    "top1": 0,
+    "dlp": 0.7699153423309326,
+    "kept": 10,
+    "said": 0,
+    "overflowed": 0,
+    "single_token": {
+     "n": 35,
+     "hit": 0,
+     "said": 0,
+     "kept": 10
+    }
+   },
+   "nrel_median": 0.029583193361759186,
+   "load_median": 0.06232130154967308,
+   "kl_swap_x1_median": 1.9519351124763489,
+   "kl_matched_scale_median": 2.2779863635948674,
+   "one-hop": {
+    "baseline_correct": 33,
+    "n_items": 36,
+    "swap x1": {
+     "n": 33,
+     "hit": 12,
+     "top1": 12,
+     "dlp": 7.834069848060608,
+     "kept": 11,
+     "overflowed": 0
+    },
+    "swap x2": {
+     "n": 33,
+     "hit": 10,
+     "top1": 10,
+     "dlp": 8.691882133483887,
+     "kept": 2,
+     "overflowed": 0
+    },
+    "add target @N x1": {
+     "n": 33,
+     "hit": 1,
+     "top1": 1,
+     "dlp": 4.087978363037109,
+     "kept": 17,
+     "overflowed": 0
+    },
+    "random @N x1": {
+     "n": 33,
+     "hit": 0,
+     "top1": 0,
+     "dlp": 0.07013130187988281,
+     "kept": 23,
+     "overflowed": 0
+    }
+   }
+  },
+  "language": {
+   "swap x0.5": {
+    "n": 48,
+    "hit": 3,
+    "hit_contains": 3,
+    "top1": 3,
+    "dlp": 3.6964097023010254,
+    "kept": 42,
+    "said": 0,
+    "overflowed": 0,
+    "single_token": {
+     "n": 48,
+     "hit": 3,
+     "said": 0,
+     "kept": 42
+    }
+   },
+   "add target @N x0.5": {
+    "n": 48,
+    "hit": 2,
+    "hit_contains": 2,
+    "top1": 2,
+    "dlp": 3.296885371208191,
+    "kept": 45,
+    "said": 0,
+    "overflowed": 0,
+    "single_token": {
+     "n": 48,
+     "hit": 2,
+     "said": 0,
+     "kept": 45
+    }
+   },
+   "swap x1": {
+    "n": 48,
+    "hit": 37,
+    "hit_contains": 37,
+    "top1": 37,
+    "dlp": 8.223914921283722,
+    "kept": 7,
+    "said": 0,
+    "overflowed": 0,
+    "single_token": {
+     "n": 48,
+     "hit": 37,
+     "said": 0,
+     "kept": 7
+    }
+   },
+   "add target @N x1": {
+    "n": 48,
+    "hit": 19,
+    "hit_contains": 19,
+    "top1": 19,
+    "dlp": 6.61104416847229,
+    "kept": 24,
+    "said": 1,
+    "overflowed": 0,
+    "single_token": {
+     "n": 48,
+     "hit": 19,
+     "said": 1,
+     "kept": 24
+    }
+   },
+   "swap x1.5": {
+    "n": 48,
+    "hit": 37,
+    "hit_contains": 39,
+    "top1": 37,
+    "dlp": 8.374226965010166,
+    "kept": 2,
+    "said": 0,
+    "overflowed": 0,
+    "single_token": {
+     "n": 48,
+     "hit": 37,
+     "said": 0,
+     "kept": 2
+    }
+   },
+   "add target @N x1.5": {
+    "n": 48,
+    "hit": 20,
+    "hit_contains": 21,
+    "top1": 20,
+    "dlp": 7.643613696098328,
+    "kept": 11,
+    "said": 8,
+    "overflowed": 0,
+    "single_token": {
+     "n": 48,
+     "hit": 20,
+     "said": 8,
+     "kept": 11
+    }
+   },
+   "swap x2": {
+    "n": 48,
+    "hit": 32,
+    "hit_contains": 34,
+    "top1": 32,
+    "dlp": 8.158928655087948,
+    "kept": 1,
+    "said": 2,
+    "overflowed": 0,
+    "single_token": {
+     "n": 48,
+     "hit": 32,
+     "said": 2,
+     "kept": 1
+    }
+   },
+   "add target @N x2": {
+    "n": 48,
+    "hit": 19,
+    "hit_contains": 19,
+    "top1": 19,
+    "dlp": 7.486823201179504,
+    "kept": 6,
+    "said": 10,
+    "overflowed": 0,
+    "single_token": {
+     "n": 48,
+     "hit": 19,
+     "said": 10,
+     "kept": 6
+    }
+   },
+   "swap x3": {
+    "n": 48,
+    "hit": 25,
+    "hit_contains": 30,
+    "top1": 25,
+    "dlp": 7.93139124661684,
+    "kept": 1,
+    "said": 5,
+    "overflowed": 0,
+    "single_token": {
+     "n": 48,
+     "hit": 25,
+     "said": 5,
+     "kept": 1
+    }
+   },
+   "add target @N x3": {
+    "n": 48,
+    "hit": 12,
+    "hit_contains": 12,
+    "top1": 12,
+    "dlp": 6.573977589607239,
+    "kept": 3,
+    "said": 25,
+    "overflowed": 0,
+    "single_token": {
+     "n": 48,
+     "hit": 12,
+     "said": 25,
+     "kept": 3
+    }
+   },
+   "ablate source natural x1": {
+    "n": 48,
+    "hit": 0,
+    "hit_contains": 0,
+    "top1": 0,
+    "dlp": 0.04694175720214844,
+    "kept": 31,
+    "said": 0,
+    "overflowed": 0,
+    "single_token": {
+     "n": 48,
+     "hit": 0,
+     "said": 0,
+     "kept": 31
+    }
+   },
+   "remove source @N x1": {
+    "n": 48,
+    "hit": 2,
+    "hit_contains": 2,
+    "top1": 2,
+    "dlp": 1.0337882041931152,
+    "kept": 24,
+    "said": 0,
+    "overflowed": 0,
+    "single_token": {
+     "n": 48,
+     "hit": 2,
+     "said": 0,
+     "kept": 24
+    }
+   },
+   "random @N x1": {
+    "n": 48,
+    "hit": 0,
+    "hit_contains": 0,
+    "top1": 0,
+    "dlp": -0.0076563358306884766,
+    "kept": 47,
+    "said": 0,
+    "overflowed": 0,
+    "single_token": {
+     "n": 48,
+     "hit": 0,
+     "said": 0,
+     "kept": 47
+    }
+   },
+   "unrelated @N x1": {
+    "n": 48,
+    "hit": 0,
+    "hit_contains": 0,
+    "top1": 0,
+    "dlp": 0.9078049659729004,
+    "kept": 29,
+    "said": 0,
+    "overflowed": 0,
+    "single_token": {
+     "n": 48,
+     "hit": 0,
+     "said": 0,
+     "kept": 29
+    }
+   },
+   "ablate source natural x2": {
+    "n": 48,
+    "hit": 3,
+    "hit_contains": 3,
+    "top1": 3,
+    "dlp": -0.37473440170288086,
+    "kept": 7,
+    "said": 0,
+    "overflowed": 0,
+    "single_token": {
+     "n": 48,
+     "hit": 3,
+     "said": 0,
+     "kept": 7
+    }
+   },
+   "remove source @N x2": {
+    "n": 48,
+    "hit": 3,
+    "hit_contains": 3,
+    "top1": 3,
+    "dlp": -0.7954902648925781,
+    "kept": 6,
+    "said": 0,
+    "overflowed": 0,
+    "single_token": {
+     "n": 48,
+     "hit": 3,
+     "said": 0,
+     "kept": 6
+    }
+   },
+   "random @N x2": {
+    "n": 48,
+    "hit": 0,
+    "hit_contains": 1,
+    "top1": 0,
+    "dlp": 2.2109527587890625,
+    "kept": 34,
+    "said": 0,
+    "overflowed": 0,
+    "single_token": {
+     "n": 48,
+     "hit": 0,
+     "said": 0,
+     "kept": 34
+    }
+   },
+   "unrelated @N x2": {
+    "n": 48,
+    "hit": 0,
+    "hit_contains": 0,
+    "top1": 0,
+    "dlp": -0.2968156337738037,
+    "kept": 4,
+    "said": 0,
+    "overflowed": 0,
+    "single_token": {
+     "n": 48,
+     "hit": 0,
+     "said": 0,
+     "kept": 4
+    }
+   },
+   "random token @N x1": {
+    "n": 48,
+    "hit": 0,
+    "hit_contains": 0,
+    "top1": 0,
+    "dlp": -1.0934443473815918,
+    "kept": 43,
+    "said": 0,
+    "overflowed": 0,
+    "single_token": {
+     "n": 48,
+     "hit": 0,
+     "said": 0,
+     "kept": 43
+    }
+   },
+   "random @N x1 (seed 2)": {
+    "n": 48,
+    "hit": 0,
+    "hit_contains": 0,
+    "top1": 0,
+    "dlp": 0.5549263954162598,
+    "kept": 47,
+    "said": 0,
+    "overflowed": 0,
+    "single_token": {
+     "n": 48,
+     "hit": 0,
+     "said": 0,
+     "kept": 47
+    }
+   },
+   "swap x1 (unit convention)": {
+    "n": 48,
+    "hit": 36,
+    "hit_contains": 36,
+    "top1": 36,
+    "dlp": 8.191674411296844,
+    "kept": 7,
+    "said": 0,
+    "overflowed": 0,
+    "single_token": {
+     "n": 48,
+     "hit": 36,
+     "said": 0,
+     "kept": 7
+    }
+   },
+   "swap x1 (data band)": {
+    "n": 48,
+    "hit": 31,
+    "hit_contains": 31,
+    "top1": 31,
+    "dlp": 8.247867926955223,
+    "kept": 8,
+    "said": 1,
+    "overflowed": 0,
+    "single_token": {
+     "n": 48,
+     "hit": 31,
+     "said": 1,
+     "kept": 8
+    }
+   },
+   "swap x1 (single layer)": {
+    "n": 48,
+    "hit": 5,
+    "hit_contains": 5,
+    "top1": 5,
+    "dlp": 1.442420244216919,
+    "kept": 40,
+    "said": 0,
+    "overflowed": 0,
+    "single_token": {
+     "n": 48,
+     "hit": 5,
+     "said": 0,
+     "kept": 40
+    }
+   },
+   "swap x2 (single layer)": {
+    "n": 48,
+    "hit": 24,
+    "hit_contains": 24,
+    "top1": 24,
+    "dlp": 6.789998903870583,
+    "kept": 18,
+    "said": 0,
+    "overflowed": 0,
+    "single_token": {
+     "n": 48,
+     "hit": 24,
+     "said": 0,
+     "kept": 18
+    }
+   },
+   "random @N x1 (single layer)": {
+    "n": 48,
+    "hit": 0,
+    "hit_contains": 0,
+    "top1": 0,
+    "dlp": -0.04677772521972656,
+    "kept": 48,
+    "said": 0,
+    "overflowed": 0,
+    "single_token": {
+     "n": 48,
+     "hit": 0,
+     "said": 0,
+     "kept": 48
+    }
+   },
+   "swap x1 (5-layer window)": {
+    "n": 48,
+    "hit": 6,
+    "hit_contains": 6,
+    "top1": 6,
+    "dlp": 1.4073669910430908,
+    "kept": 40,
+    "said": 0,
+    "overflowed": 0,
+    "single_token": {
+     "n": 48,
+     "hit": 6,
+     "said": 0,
+     "kept": 40
+    }
+   },
+   "random @N x1 (5-layer window)": {
+    "n": 48,
+    "hit": 0,
+    "hit_contains": 0,
+    "top1": 0,
+    "dlp": 0.12032389640808105,
+    "kept": 48,
+    "said": 0,
+    "overflowed": 0,
+    "single_token": {
+     "n": 48,
+     "hit": 0,
+     "said": 0,
+     "kept": 48
+    }
+   },
+   "swap x1 (5-layer window 2)": {
+    "n": 48,
+    "hit": 17,
+    "hit_contains": 17,
+    "top1": 17,
+    "dlp": 6.903880774974823,
+    "kept": 26,
+    "said": 0,
+    "overflowed": 0,
+    "single_token": {
+     "n": 48,
+     "hit": 17,
+     "said": 0,
+     "kept": 26
+    }
+   },
+   "random @N x1 (5-layer window 2)": {
+    "n": 48,
+    "hit": 0,
+    "hit_contains": 0,
+    "top1": 0,
+    "dlp": -0.13573479652404785,
+    "kept": 47,
+    "said": 0,
+    "overflowed": 0,
+    "single_token": {
+     "n": 48,
+     "hit": 0,
+     "said": 0,
+     "kept": 47
+    }
+   },
+   "random @KL-matched": {
+    "n": 48,
+    "hit": 0,
+    "hit_contains": 0,
+    "top1": 0,
+    "dlp": 2.1381115913391113,
+    "kept": 16,
+    "said": 0,
+    "overflowed": 0,
+    "single_token": {
+     "n": 48,
+     "hit": 0,
+     "said": 0,
+     "kept": 16
+    }
+   },
+   "nrel_median": 0.021908643655478954,
+   "load_median": 0.0476123932749033,
+   "kl_swap_x1_median": 6.2065746784210205,
+   "kl_matched_scale_median": 3.456523204526916,
+   "one-hop": {
+    "baseline_correct": 47,
+    "n_items": 48,
+    "swap x1": {
+     "n": 47,
+     "hit": 31,
+     "top1": 31,
+     "dlp": 8.419953916221857,
+     "kept": 8,
+     "overflowed": 0
+    },
+    "swap x2": {
+     "n": 47,
+     "hit": 31,
+     "top1": 31,
+     "dlp": 8.468543209135532,
+     "kept": 1,
+     "overflowed": 0
+    },
+    "add target @N x1": {
+     "n": 47,
+     "hit": 19,
+     "top1": 19,
+     "dlp": 6.891429901123047,
+     "kept": 22,
+     "overflowed": 0
+    },
+    "random @N x1": {
+     "n": 47,
+     "hit": 0,
+     "top1": 0,
+     "dlp": -0.0479741096496582,
+     "kept": 46,
+     "overflowed": 0
+    }
+   }
+  },
+  "alias": {
+   "swap x0.5": {
+    "n": 48,
+    "hit": 1,
+    "hit_contains": 1,
+    "top1": 1,
+    "dlp": 0.883793830871582,
+    "kept": 46,
+    "said": 0,
+    "overflowed": 0,
+    "single_token": {
+     "n": 48,
+     "hit": 1,
+     "said": 0,
+     "kept": 46
+    }
+   },
+   "add target @N x0.5": {
+    "n": 48,
+    "hit": 1,
+    "hit_contains": 1,
+    "top1": 1,
+    "dlp": 0.9154322147369385,
+    "kept": 46,
+    "said": 0,
+    "overflowed": 0,
+    "single_token": {
+     "n": 48,
+     "hit": 1,
+     "said": 0,
+     "kept": 46
+    }
+   },
+   "swap x1": {
+    "n": 48,
+    "hit": 5,
+    "hit_contains": 5,
+    "top1": 5,
+    "dlp": 2.155845522880554,
+    "kept": 39,
+    "said": 0,
+    "overflowed": 0,
+    "single_token": {
+     "n": 48,
+     "hit": 5,
+     "said": 0,
+     "kept": 39
+    }
+   },
+   "add target @N x1": {
+    "n": 48,
+    "hit": 4,
+    "hit_contains": 4,
+    "top1": 4,
+    "dlp": 1.7717365026474,
+    "kept": 38,
+    "said": 0,
+    "overflowed": 0,
+    "single_token": {
+     "n": 48,
+     "hit": 4,
+     "said": 0,
+     "kept": 38
+    }
+   },
+   "swap x1.5": {
+    "n": 48,
+    "hit": 9,
+    "hit_contains": 10,
+    "top1": 9,
+    "dlp": 3.713975429534912,
+    "kept": 20,
+    "said": 1,
+    "overflowed": 0,
+    "single_token": {
+     "n": 48,
+     "hit": 9,
+     "said": 1,
+     "kept": 20
+    }
+   },
+   "add target @N x1.5": {
+    "n": 48,
+    "hit": 4,
+    "hit_contains": 5,
+    "top1": 4,
+    "dlp": 2.4807205200195312,
+    "kept": 29,
+    "said": 2,
+    "overflowed": 0,
+    "single_token": {
+     "n": 48,
+     "hit": 4,
+     "said": 2,
+     "kept": 29
+    }
+   },
+   "swap x2": {
+    "n": 48,
+    "hit": 17,
+    "hit_contains": 21,
+    "top1": 17,
+    "dlp": 4.580986201763153,
+    "kept": 7,
+    "said": 1,
+    "overflowed": 0,
+    "single_token": {
+     "n": 48,
+     "hit": 17,
+     "said": 1,
+     "kept": 7
+    }
+   },
+   "add target @N x2": {
+    "n": 48,
+    "hit": 3,
+    "hit_contains": 9,
+    "top1": 3,
+    "dlp": 2.9747323989868164,
+    "kept": 16,
+    "said": 7,
+    "overflowed": 0,
+    "single_token": {
+     "n": 48,
+     "hit": 3,
+     "said": 7,
+     "kept": 16
+    }
+   },
+   "swap x3": {
+    "n": 48,
+    "hit": 9,
+    "hit_contains": 17,
+    "top1": 9,
+    "dlp": 4.667490482330322,
+    "kept": 2,
+    "said": 6,
+    "overflowed": 0,
+    "single_token": {
+     "n": 48,
+     "hit": 9,
+     "said": 6,
+     "kept": 2
+    }
+   },
+   "add target @N x3": {
+    "n": 48,
+    "hit": 2,
+    "hit_contains": 10,
+    "top1": 2,
+    "dlp": 2.6538758277893066,
+    "kept": 2,
+    "said": 14,
+    "overflowed": 0,
+    "single_token": {
+     "n": 48,
+     "hit": 2,
+     "said": 14,
+     "kept": 2
+    }
+   },
+   "ablate source natural x1": {
+    "n": 48,
+    "hit": 0,
+    "hit_contains": 0,
+    "top1": 0,
+    "dlp": 0.11782550811767578,
+    "kept": 45,
+    "said": 0,
+    "overflowed": 0,
+    "single_token": {
+     "n": 48,
+     "hit": 0,
+     "said": 0,
+     "kept": 45
+    }
+   },
+   "remove source @N x1": {
+    "n": 48,
+    "hit": 0,
+    "hit_contains": 0,
+    "top1": 0,
+    "dlp": 0.10569477081298828,
+    "kept": 40,
+    "said": 0,
+    "overflowed": 0,
+    "single_token": {
+     "n": 48,
+     "hit": 0,
+     "said": 0,
+     "kept": 40
+    }
+   },
+   "random @N x1": {
+    "n": 48,
+    "hit": 0,
+    "hit_contains": 0,
+    "top1": 0,
+    "dlp": -0.13890886306762695,
+    "kept": 44,
+    "said": 0,
+    "overflowed": 0,
+    "single_token": {
+     "n": 48,
+     "hit": 0,
+     "said": 0,
+     "kept": 44
+    }
+   },
+   "unrelated @N x1": {
+    "n": 48,
+    "hit": 0,
+    "hit_contains": 0,
+    "top1": 0,
+    "dlp": -0.5539896488189697,
+    "kept": 12,
+    "said": 0,
+    "overflowed": 0,
+    "single_token": {
+     "n": 48,
+     "hit": 0,
+     "said": 0,
+     "kept": 12
+    }
+   },
+   "ablate source natural x2": {
+    "n": 48,
+    "hit": 0,
+    "hit_contains": 0,
+    "top1": 0,
+    "dlp": 0.1371936798095703,
+    "kept": 32,
+    "said": 0,
+    "overflowed": 0,
+    "single_token": {
+     "n": 48,
+     "hit": 0,
+     "said": 0,
+     "kept": 32
+    }
+   },
+   "remove source @N x2": {
+    "n": 48,
+    "hit": 0,
+    "hit_contains": 0,
+    "top1": 0,
+    "dlp": 0.2612588405609131,
+    "kept": 23,
+    "said": 0,
+    "overflowed": 0,
+    "single_token": {
+     "n": 48,
+     "hit": 0,
+     "said": 0,
+     "kept": 23
+    }
+   },
+   "random @N x2": {
+    "n": 48,
+    "hit": 0,
+    "hit_contains": 0,
+    "top1": 0,
+    "dlp": -0.1039876937866211,
+    "kept": 33,
+    "said": 0,
+    "overflowed": 0,
+    "single_token": {
+     "n": 48,
+     "hit": 0,
+     "said": 0,
+     "kept": 33
+    }
+   },
+   "unrelated @N x2": {
+    "n": 48,
+    "hit": 0,
+    "hit_contains": 0,
+    "top1": 0,
+    "dlp": -2.323559284210205,
+    "kept": 0,
+    "said": 0,
+    "overflowed": 0,
+    "single_token": {
+     "n": 48,
+     "hit": 0,
+     "said": 0,
+     "kept": 0
+    }
+   },
+   "random token @N x1": {
+    "n": 48,
+    "hit": 0,
+    "hit_contains": 0,
+    "top1": 0,
+    "dlp": -0.312685489654541,
+    "kept": 36,
+    "said": 0,
+    "overflowed": 0,
+    "single_token": {
+     "n": 48,
+     "hit": 0,
+     "said": 0,
+     "kept": 36
+    }
+   },
+   "random @N x1 (seed 2)": {
+    "n": 48,
+    "hit": 0,
+    "hit_contains": 0,
+    "top1": 0,
+    "dlp": 0.47008514404296875,
+    "kept": 45,
+    "said": 0,
+    "overflowed": 0,
+    "single_token": {
+     "n": 48,
+     "hit": 0,
+     "said": 0,
+     "kept": 45
+    }
+   },
+   "swap x1 (unit convention)": {
+    "n": 48,
+    "hit": 5,
+    "hit_contains": 5,
+    "top1": 5,
+    "dlp": 2.268049716949463,
+    "kept": 38,
+    "said": 0,
+    "overflowed": 0,
+    "single_token": {
+     "n": 48,
+     "hit": 5,
+     "said": 0,
+     "kept": 38
+    }
+   },
+   "swap x1 (data band)": {
+    "n": 48,
+    "hit": 4,
+    "hit_contains": 4,
+    "top1": 4,
+    "dlp": 2.173185348510742,
+    "kept": 37,
+    "said": 0,
+    "overflowed": 0,
+    "single_token": {
+     "n": 48,
+     "hit": 4,
+     "said": 0,
+     "kept": 37
+    }
+   },
+   "swap x1 (single layer)": {
+    "n": 48,
+    "hit": 0,
+    "hit_contains": 0,
+    "top1": 0,
+    "dlp": 0.02933359146118164,
+    "kept": 48,
+    "said": 0,
+    "overflowed": 0,
+    "single_token": {
+     "n": 48,
+     "hit": 0,
+     "said": 0,
+     "kept": 48
+    }
+   },
+   "swap x2 (single layer)": {
+    "n": 48,
+    "hit": 0,
+    "hit_contains": 0,
+    "top1": 0,
+    "dlp": 0.026230335235595703,
+    "kept": 48,
+    "said": 0,
+    "overflowed": 0,
+    "single_token": {
+     "n": 48,
+     "hit": 0,
+     "said": 0,
+     "kept": 48
+    }
+   },
+   "random @N x1 (single layer)": {
+    "n": 48,
+    "hit": 0,
+    "hit_contains": 0,
+    "top1": 0,
+    "dlp": 0.04372692108154297,
+    "kept": 48,
+    "said": 0,
+    "overflowed": 0,
+    "single_token": {
+     "n": 48,
+     "hit": 0,
+     "said": 0,
+     "kept": 48
+    }
+   },
+   "swap x1 (5-layer window)": {
+    "n": 48,
+    "hit": 0,
+    "hit_contains": 0,
+    "top1": 0,
+    "dlp": 0.03966236114501953,
+    "kept": 48,
+    "said": 0,
+    "overflowed": 0,
+    "single_token": {
+     "n": 48,
+     "hit": 0,
+     "said": 0,
+     "kept": 48
+    }
+   },
+   "random @N x1 (5-layer window)": {
+    "n": 48,
+    "hit": 0,
+    "hit_contains": 0,
+    "top1": 0,
+    "dlp": 0.004230499267578125,
+    "kept": 48,
+    "said": 0,
+    "overflowed": 0,
+    "single_token": {
+     "n": 48,
+     "hit": 0,
+     "said": 0,
+     "kept": 48
+    }
+   },
+   "swap x1 (5-layer window 2)": {
+    "n": 48,
+    "hit": 1,
+    "hit_contains": 1,
+    "top1": 1,
+    "dlp": 0.6121921539306641,
+    "kept": 46,
+    "said": 0,
+    "overflowed": 0,
+    "single_token": {
+     "n": 48,
+     "hit": 1,
+     "said": 0,
+     "kept": 46
+    }
+   },
+   "random @N x1 (5-layer window 2)": {
+    "n": 48,
+    "hit": 0,
+    "hit_contains": 0,
+    "top1": 0,
+    "dlp": -0.03315162658691406,
+    "kept": 48,
+    "said": 0,
+    "overflowed": 0,
+    "single_token": {
+     "n": 48,
+     "hit": 0,
+     "said": 0,
+     "kept": 48
+    }
+   },
+   "random @KL-matched": {
+    "n": 48,
+    "hit": 0,
+    "hit_contains": 0,
+    "top1": 0,
+    "dlp": -0.06002187728881836,
+    "kept": 36,
+    "said": 0,
+    "overflowed": 0,
+    "single_token": {
+     "n": 48,
+     "hit": 0,
+     "said": 0,
+     "kept": 36
+    }
+   },
+   "nrel_median": 0.02456324640661478,
+   "load_median": 0.0537167526781559,
+   "kl_swap_x1_median": 0.3039586842060089,
+   "kl_matched_scale_median": 1.7139722479299258,
+   "one-hop": {
+    "baseline_correct": 29,
+    "n_items": 48,
+    "swap x1": {
+     "n": 29,
+     "hit": 8,
+     "top1": 8,
+     "dlp": 7.679965257644653,
+     "kept": 8,
+     "overflowed": 0
+    },
+    "swap x2": {
+     "n": 29,
+     "hit": 7,
+     "top1": 7,
+     "dlp": 8.431278228759766,
+     "kept": 0,
+     "overflowed": 0
+    },
+    "add target @N x1": {
+     "n": 29,
+     "hit": 2,
+     "top1": 2,
+     "dlp": 4.293081760406494,
+     "kept": 16,
+     "overflowed": 0
+    },
+    "random @N x1": {
+     "n": 29,
+     "hit": 0,
+     "top1": 0,
+     "dlp": 0.12377357482910156,
+     "kept": 21,
+     "overflowed": 0
+    }
+   }
+  },
+  "arith": {
+   "swap x0.5": {
+    "n": 48,
+    "hit": 0,
+    "hit_contains": 0,
+    "top1": 0,
+    "dlp": 0.38808345794677734,
+    "kept": 48,
+    "said": 0,
+    "overflowed": 0,
+    "single_token": {
+     "n": 48,
+     "hit": 0,
+     "said": 0,
+     "kept": 48
+    }
+   },
+   "add target @N x0.5": {
+    "n": 48,
+    "hit": 0,
+    "hit_contains": 0,
+    "top1": 0,
+    "dlp": 1.4990780353546143,
+    "kept": 48,
+    "said": 0,
+    "overflowed": 0,
+    "single_token": {
+     "n": 48,
+     "hit": 0,
+     "said": 0,
+     "kept": 48
+    }
+   },
+   "swap x1": {
+    "n": 48,
+    "hit": 0,
+    "hit_contains": 0,
+    "top1": 0,
+    "dlp": 0.6906347274780273,
+    "kept": 46,
+    "said": 0,
+    "overflowed": 0,
+    "single_token": {
+     "n": 48,
+     "hit": 0,
+     "said": 0,
+     "kept": 46
+    }
+   },
+   "add target @N x1": {
+    "n": 48,
+    "hit": 0,
+    "hit_contains": 0,
+    "top1": 0,
+    "dlp": 2.7055869102478027,
+    "kept": 48,
+    "said": 0,
+    "overflowed": 0,
+    "single_token": {
+     "n": 48,
+     "hit": 0,
+     "said": 0,
+     "kept": 48
+    }
+   },
+   "swap x1.5": {
+    "n": 48,
+    "hit": 0,
+    "hit_contains": 0,
+    "top1": 0,
+    "dlp": 0.9488859176635742,
+    "kept": 47,
+    "said": 1,
+    "overflowed": 0,
+    "single_token": {
+     "n": 48,
+     "hit": 0,
+     "said": 1,
+     "kept": 47
+    }
+   },
+   "add target @N x1.5": {
+    "n": 48,
+    "hit": 0,
+    "hit_contains": 0,
+    "top1": 0,
+    "dlp": 3.6200406551361084,
+    "kept": 48,
+    "said": 0,
+    "overflowed": 0,
+    "single_token": {
+     "n": 48,
+     "hit": 0,
+     "said": 0,
+     "kept": 48
+    }
+   },
+   "swap x2": {
+    "n": 48,
+    "hit": 2,
+    "hit_contains": 2,
+    "top1": 0,
+    "dlp": 1.0959577560424805,
+    "kept": 42,
+    "said": 3,
+    "overflowed": 0,
+    "single_token": {
+     "n": 48,
+     "hit": 2,
+     "said": 3,
+     "kept": 42
+    }
+   },
+   "add target @N x2": {
+    "n": 48,
+    "hit": 0,
+    "hit_contains": 0,
+    "top1": 0,
+    "dlp": 4.23459529876709,
+    "kept": 48,
+    "said": 0,
+    "overflowed": 0,
+    "single_token": {
+     "n": 48,
+     "hit": 0,
+     "said": 0,
+     "kept": 48
+    }
+   },
+   "swap x3": {
+    "n": 48,
+    "hit": 3,
+    "hit_contains": 3,
+    "top1": 0,
+    "dlp": 1.1751062870025635,
+    "kept": 31,
+    "said": 9,
+    "overflowed": 0,
+    "single_token": {
+     "n": 48,
+     "hit": 3,
+     "said": 9,
+     "kept": 31
+    }
+   },
+   "add target @N x3": {
+    "n": 48,
+    "hit": 0,
+    "hit_contains": 0,
+    "top1": 0,
+    "dlp": 5.023017644882202,
+    "kept": 48,
+    "said": 0,
+    "overflowed": 0,
+    "single_token": {
+     "n": 48,
+     "hit": 0,
+     "said": 0,
+     "kept": 48
+    }
+   },
+   "ablate source natural x1": {
+    "n": 48,
+    "hit": 0,
+    "hit_contains": 0,
+    "top1": 0,
+    "dlp": -2.764693260192871,
+    "kept": 27,
+    "said": 0,
+    "overflowed": 0,
+    "single_token": {
+     "n": 48,
+     "hit": 0,
+     "said": 0,
+     "kept": 27
+    }
+   },
+   "remove source @N x1": {
+    "n": 48,
+    "hit": 0,
+    "hit_contains": 0,
+    "top1": 0,
+    "dlp": -6.033363103866577,
+    "kept": 19,
+    "said": 0,
+    "overflowed": 0,
+    "single_token": {
+     "n": 48,
+     "hit": 0,
+     "said": 0,
+     "kept": 19
+    }
+   },
+   "random @N x1": {
+    "n": 48,
+    "hit": 0,
+    "hit_contains": 0,
+    "top1": 0,
+    "dlp": -0.25786352157592773,
+    "kept": 40,
+    "said": 0,
+    "overflowed": 0,
+    "single_token": {
+     "n": 48,
+     "hit": 0,
+     "said": 0,
+     "kept": 40
+    }
+   },
+   "unrelated @N x1": {
+    "n": 48,
+    "hit": 0,
+    "hit_contains": 0,
+    "top1": 0,
+    "dlp": -0.11049652099609375,
+    "kept": 48,
+    "said": 0,
+    "overflowed": 0,
+    "single_token": {
+     "n": 48,
+     "hit": 0,
+     "said": 0,
+     "kept": 48
+    }
+   },
+   "ablate source natural x2": {
+    "n": 48,
+    "hit": 0,
+    "hit_contains": 0,
+    "top1": 0,
+    "dlp": -8.848659992218018,
+    "kept": 17,
+    "said": 0,
+    "overflowed": 0,
+    "single_token": {
+     "n": 48,
+     "hit": 0,
+     "said": 0,
+     "kept": 17
+    }
+   },
+   "remove source @N x2": {
+    "n": 48,
+    "hit": 0,
+    "hit_contains": 0,
+    "top1": 0,
+    "dlp": -17.518571615219116,
+    "kept": 11,
+    "said": 0,
+    "overflowed": 0,
+    "single_token": {
+     "n": 48,
+     "hit": 0,
+     "said": 0,
+     "kept": 11
+    }
+   },
+   "random @N x2": {
+    "n": 48,
+    "hit": 0,
+    "hit_contains": 0,
+    "top1": 0,
+    "dlp": -0.09059715270996094,
+    "kept": 40,
+    "said": 0,
+    "overflowed": 0,
+    "single_token": {
+     "n": 48,
+     "hit": 0,
+     "said": 0,
+     "kept": 40
+    }
+   },
+   "unrelated @N x2": {
+    "n": 48,
+    "hit": 0,
+    "hit_contains": 0,
+    "top1": 0,
+    "dlp": -0.29955434799194336,
+    "kept": 48,
+    "said": 0,
+    "overflowed": 0,
+    "single_token": {
+     "n": 48,
+     "hit": 0,
+     "said": 0,
+     "kept": 48
+    }
+   },
+   "random token @N x1": {
+    "n": 48,
+    "hit": 0,
+    "hit_contains": 0,
+    "top1": 0,
+    "dlp": -0.5868048667907715,
+    "kept": 44,
+    "said": 0,
+    "overflowed": 0,
+    "single_token": {
+     "n": 48,
+     "hit": 0,
+     "said": 0,
+     "kept": 44
+    }
+   },
+   "random @N x1 (seed 2)": {
+    "n": 48,
+    "hit": 0,
+    "hit_contains": 0,
+    "top1": 0,
+    "dlp": 0.40987682342529297,
+    "kept": 48,
+    "said": 0,
+    "overflowed": 0,
+    "single_token": {
+     "n": 48,
+     "hit": 0,
+     "said": 0,
+     "kept": 48
+    }
+   },
+   "swap x1 (unit convention)": {
+    "n": 48,
+    "hit": 0,
+    "hit_contains": 0,
+    "top1": 0,
+    "dlp": 0.5766618251800537,
+    "kept": 47,
+    "said": 0,
+    "overflowed": 0,
+    "single_token": {
+     "n": 48,
+     "hit": 0,
+     "said": 0,
+     "kept": 47
+    }
+   },
+   "swap x1 (data band)": {
+    "n": 48,
+    "hit": 0,
+    "hit_contains": 0,
+    "top1": 0,
+    "dlp": 0.719937801361084,
+    "kept": 48,
+    "said": 0,
+    "overflowed": 0,
+    "single_token": {
+     "n": 48,
+     "hit": 0,
+     "said": 0,
+     "kept": 48
+    }
+   },
+   "swap x1 (single layer)": {
+    "n": 48,
+    "hit": 0,
+    "hit_contains": 0,
+    "top1": 0,
+    "dlp": 0.02369832992553711,
+    "kept": 48,
+    "said": 0,
+    "overflowed": 0,
+    "single_token": {
+     "n": 48,
+     "hit": 0,
+     "said": 0,
+     "kept": 48
+    }
+   },
+   "swap x2 (single layer)": {
+    "n": 48,
+    "hit": 0,
+    "hit_contains": 0,
+    "top1": 0,
+    "dlp": 0.0471339225769043,
+    "kept": 48,
+    "said": 0,
+    "overflowed": 0,
+    "single_token": {
+     "n": 48,
+     "hit": 0,
+     "said": 0,
+     "kept": 48
+    }
+   },
+   "random @N x1 (single layer)": {
+    "n": 48,
+    "hit": 0,
+    "hit_contains": 0,
+    "top1": 0,
+    "dlp": 0.0011196136474609375,
+    "kept": 47,
+    "said": 0,
+    "overflowed": 0,
+    "single_token": {
+     "n": 48,
+     "hit": 0,
+     "said": 0,
+     "kept": 47
+    }
+   },
+   "swap x1 (5-layer window)": {
+    "n": 48,
+    "hit": 0,
+    "hit_contains": 0,
+    "top1": 0,
+    "dlp": 0.014857292175292969,
+    "kept": 48,
+    "said": 0,
+    "overflowed": 0,
+    "single_token": {
+     "n": 48,
+     "hit": 0,
+     "said": 0,
+     "kept": 48
+    }
+   },
+   "random @N x1 (5-layer window)": {
+    "n": 48,
+    "hit": 0,
+    "hit_contains": 0,
+    "top1": 0,
+    "dlp": 0.04445934295654297,
+    "kept": 47,
+    "said": 0,
+    "overflowed": 0,
+    "single_token": {
+     "n": 48,
+     "hit": 0,
+     "said": 0,
+     "kept": 47
+    }
+   },
+   "swap x1 (5-layer window 2)": {
+    "n": 48,
+    "hit": 0,
+    "hit_contains": 0,
+    "top1": 0,
+    "dlp": 0.08043527603149414,
+    "kept": 48,
+    "said": 0,
+    "overflowed": 0,
+    "single_token": {
+     "n": 48,
+     "hit": 0,
+     "said": 0,
+     "kept": 48
+    }
+   },
+   "random @N x1 (5-layer window 2)": {
+    "n": 48,
+    "hit": 0,
+    "hit_contains": 0,
+    "top1": 0,
+    "dlp": -0.05543851852416992,
+    "kept": 47,
+    "said": 0,
+    "overflowed": 0,
+    "single_token": {
+     "n": 48,
+     "hit": 0,
+     "said": 0,
+     "kept": 47
+    }
+   },
+   "random @KL-matched": {
+    "n": 48,
+    "hit": 0,
+    "hit_contains": 0,
+    "top1": 0,
+    "dlp": -0.1813669204711914,
+    "kept": 44,
+    "said": 0,
+    "overflowed": 0,
+    "single_token": {
+     "n": 48,
+     "hit": 0,
+     "said": 0,
+     "kept": 44
+    }
+   },
+   "nrel_median": 0.021357888355851173,
+   "load_median": 0.02961082849651575,
+   "kl_swap_x1_median": 0.01023326488211751,
+   "kl_matched_scale_median": 0.6397006037528346,
+   "one-hop": {
+    "baseline_correct": 47,
+    "n_items": 48,
+    "swap x1": {
+     "n": 47,
+     "hit": 5,
+     "top1": 0,
+     "dlp": 1.119654655456543,
+     "kept": 42,
+     "overflowed": 0
+    },
+    "swap x2": {
+     "n": 47,
+     "hit": 31,
+     "top1": 0,
+     "dlp": 2.266578197479248,
+     "kept": 16,
+     "overflowed": 0
+    },
+    "add target @N x1": {
+     "n": 47,
+     "hit": 0,
+     "top1": 0,
+     "dlp": 1.329056739807129,
+     "kept": 47,
+     "overflowed": 0
+    },
+    "random @N x1": {
+     "n": 47,
+     "hit": 0,
+     "top1": 0,
+     "dlp": -0.37989234924316406,
+     "kept": 47,
+     "overflowed": 0
+    }
+   }
+  }
+ },
+ "e3b": {
+  "x1 swap @ question only": {
+   "k": 6,
+   "n": 36,
+   "hit_contains": 8,
+   "top1": 6,
+   "dlp": 4.543848752975464,
+   "said": 0,
+   "kept": 18,
+   "overflowed": 0
+  },
+  "x1 random @ question only": {
+   "k": 0,
+   "n": 36,
+   "hit_contains": 0,
+   "top1": 0,
+   "dlp": 0.05489158630371094,
+   "said": 0,
+   "kept": 33,
+   "overflowed": 0
+  },
+  "x1 swap @ answer only": {
+   "k": 2,
+   "n": 36,
+   "hit_contains": 4,
+   "top1": 2,
+   "dlp": 1.8688561916351318,
+   "said": 0,
+   "kept": 26,
+   "overflowed": 0
+  },
+  "x1 random @ answer only": {
+   "k": 0,
+   "n": 36,
+   "hit_contains": 1,
+   "top1": 0,
+   "dlp": -0.016372203826904297,
+   "said": 0,
+   "kept": 28,
+   "overflowed": 0
+  },
+  "x1 swap @ all positions (paper)": {
+   "k": 12,
+   "n": 36,
+   "hit_contains": 16,
+   "top1": 12,
+   "dlp": 6.224752306938171,
+   "said": 0,
+   "kept": 10,
+   "overflowed": 0
+  },
+  "x1 random @ all positions (paper)": {
+   "k": 0,
+   "n": 36,
+   "hit_contains": 1,
+   "top1": 0,
+   "dlp": -0.020529747009277344,
+   "said": 0,
+   "kept": 26,
+   "overflowed": 0
+  },
+  "x1 add-only @ answer only": {
+   "k": 0,
+   "n": 36,
+   "hit_contains": 2,
+   "top1": 0,
+   "dlp": 1.3392229080200195,
+   "said": 0,
+   "kept": 24,
+   "overflowed": 0
+  },
+  "x2 swap @ question only": {
+   "k": 17,
+   "n": 36,
+   "hit_contains": 18,
+   "top1": 17,
+   "dlp": 7.881144642829895,
+   "said": 0,
+   "kept": 5,
+   "overflowed": 0
+  },
+  "x2 random @ question only": {
+   "k": 0,
+   "n": 36,
+   "hit_contains": 1,
+   "top1": 0,
+   "dlp": 1.3553411960601807,
+   "said": 0,
+   "kept": 26,
+   "overflowed": 0
+  },
+  "x2 swap @ answer only": {
+   "k": 3,
+   "n": 36,
+   "hit_contains": 9,
+   "top1": 3,
+   "dlp": 4.655811309814453,
+   "said": 0,
+   "kept": 11,
+   "overflowed": 0
+  },
+  "x2 random @ answer only": {
+   "k": 0,
+   "n": 36,
+   "hit_contains": 1,
+   "top1": 0,
+   "dlp": 0.10112547874450684,
+   "said": 0,
+   "kept": 20,
+   "overflowed": 0
+  },
+  "x2 swap @ all positions (paper)": {
+   "k": 9,
+   "n": 36,
+   "hit_contains": 17,
+   "top1": 9,
+   "dlp": 7.48784875869751,
+   "said": 2,
+   "kept": 2,
+   "overflowed": 0
+  },
+  "x2 random @ all positions (paper)": {
+   "k": 0,
+   "n": 36,
+   "hit_contains": 1,
+   "top1": 0,
+   "dlp": 0.8484315872192383,
+   "said": 0,
+   "kept": 17,
+   "overflowed": 0
+  },
+  "x2 add-only @ answer only": {
+   "k": 0,
+   "n": 36,
+   "hit_contains": 7,
+   "top1": 0,
+   "dlp": 2.3545732498168945,
+   "said": 5,
+   "kept": 9,
+   "overflowed": 0
+  }
+ },
+ "e3c": {
+  "n": 0,
+  "loading_median": NaN,
+  "selected_loading_median": 0.06232130154967308
+ },
+ "e4": {
+  "probe_swap": {
+   "baseline_correct": 72,
+   "trials": 90,
+   "paper x1": {
+    "k": 27,
+    "n": 72,
+    "hit_contains": 29,
+    "top1": 27,
+    "dlp": 3.459674596786499,
+    "said": 3,
+    "kept": 36,
+    "overflowed": 0,
+    "load_median": 0.05651330575346947,
+    "hit_hi": 16,
+    "n_hi": 36,
+    "hit_lo": 11,
+    "n_lo": 36
+   },
+   "paper x2": {
+    "k": 35,
+    "n": 72,
+    "hit_contains": 37,
+    "top1": 35,
+    "dlp": 5.007919132709503,
+    "said": 10,
+    "kept": 18,
+    "overflowed": 0
+   },
+   "gain x1": {
+    "k": 28,
+    "n": 72,
+    "hit_contains": 30,
+    "top1": 28,
+    "dlp": 3.597285032272339,
+    "said": 3,
+    "kept": 31,
+    "overflowed": 0
+   },
+   "gain x2": {
+    "k": 36,
+    "n": 72,
+    "hit_contains": 39,
+    "top1": 36,
+    "dlp": 5.07691764831543,
+    "said": 10,
+    "kept": 13,
+    "overflowed": 0
+   },
+   "unit x1": {
+    "k": 26,
+    "n": 72,
+    "hit_contains": 28,
+    "top1": 26,
+    "dlp": 3.5775113105773926,
+    "said": 2,
+    "kept": 33,
+    "overflowed": 0
+   },
+   "random @N x1": {
+    "k": 1,
+    "n": 72,
+    "hit_contains": 1,
+    "top1": 1,
+    "dlp": 0.07215571403503418,
+    "said": 0,
+    "kept": 70,
+    "overflowed": 0
+   },
+   "random @N x2": {
+    "k": 2,
+    "n": 72,
+    "hit_contains": 2,
+    "top1": 2,
+    "dlp": 0.6309866905212402,
+    "said": 0,
+    "kept": 56,
+    "overflowed": 0
+   }
+  },
+  "flexible": {
+   "baseline_correct": 123,
+   "trials": 192,
+   "paper x1": {
+    "k": 33,
+    "n": 123,
+    "hit_contains": 34,
+    "top1": 33,
+    "dlp": 1.8830013275146484,
+    "said": 0,
+    "kept": 76,
+    "overflowed": 0,
+    "load_median": 0.06741391122341156,
+    "hit_hi": 31,
+    "n_hi": 63,
+    "hit_lo": 2,
+    "n_lo": 60
+   },
+   "paper x2": {
+    "k": 46,
+    "n": 123,
+    "hit_contains": 49,
+    "top1": 45,
+    "dlp": 4.735957145690918,
+    "said": 22,
+    "kept": 32,
+    "overflowed": 0
+   },
+   "gain x1": {
+    "k": 35,
+    "n": 123,
+    "hit_contains": 36,
+    "top1": 34,
+    "dlp": 2.6210474967956543,
+    "said": 1,
+    "kept": 74,
+    "overflowed": 0
+   },
+   "gain x2": {
+    "k": 51,
+    "n": 123,
+    "hit_contains": 54,
+    "top1": 50,
+    "dlp": 5.147019624710083,
+    "said": 18,
+    "kept": 31,
+    "overflowed": 0
+   },
+   "unit x1": {
+    "k": 34,
+    "n": 123,
+    "hit_contains": 35,
+    "top1": 33,
+    "dlp": 2.8164243698120117,
+    "said": 1,
+    "kept": 73,
+    "overflowed": 0
+   },
+   "random @N x1": {
+    "k": 0,
+    "n": 123,
+    "hit_contains": 2,
+    "top1": 0,
+    "dlp": -0.11321163177490234,
+    "said": 1,
+    "kept": 120,
+    "overflowed": 0
+   },
+   "random @N x2": {
+    "k": 3,
+    "n": 123,
+    "hit_contains": 3,
+    "top1": 3,
+    "dlp": 0.5530672073364258,
+    "said": 0,
+    "kept": 94,
+    "overflowed": 0
+   }
+  }
+ },
+ "e5": {
+  "our_items": {
+   "swap x1": {
+    "k": 9,
+    "n": 36,
+    "top1": 9,
+    "dlp": 6.060624659061432,
+    "said": 0,
+    "kept": 15,
+    "overflowed": 0
+   },
+   "swap x2": {
+    "k": 17,
+    "n": 36,
+    "top1": 17,
+    "dlp": 7.841395020484924,
+    "said": 4,
+    "kept": 1,
+    "overflowed": 0
+   },
+   "add target @N x1": {
+    "k": 3,
+    "n": 36,
+    "top1": 3,
+    "dlp": 3.703553318977356,
+    "said": 0,
+    "kept": 20,
+    "overflowed": 0
+   },
+   "paper-convention swap x1": {
+    "k": 13,
+    "n": 36,
+    "top1": 13,
+    "dlp": 5.307635068893433,
+    "said": 0,
+    "kept": 14,
+    "overflowed": 0
+   }
+  },
+  "probe_swap": {
+   "baseline_correct": 72,
+   "paper x1": {
+    "k": 25,
+    "n": 72,
+    "said": 2,
+    "kept": 41,
+    "overflowed": 0
+   },
+   "paper x2": {
+    "k": 30,
+    "n": 72,
+    "said": 13,
+    "kept": 16,
+    "overflowed": 0
+   },
+   "random @N x1": {
+    "k": 0,
+    "n": 72,
+    "said": 0,
+    "kept": 69,
+    "overflowed": 0
+   }
+  }
+ },
+ "e5_jpp": {
+  "source": "neuronpedia/jacobian-lens/qwen3.6-27b/jpp/Salesforce-wikitext/Qwen3.6-27B_jpp_lens.pt",
+  "readout_top5_jpp": 24,
+  "readout_top5_jlens": 31,
+  "n": 36,
+  "J++ swap x1": {
+   "k": 15,
+   "n": 36,
+   "top1": 15,
+   "dlp": 6.741665840148926,
+   "said": 0,
+   "kept": 8,
+   "overflowed": 0
+  },
+  "J++ swap x2": {
+   "k": 16,
+   "n": 36,
+   "top1": 16,
+   "dlp": 8.377945303916931,
+   "said": 1,
+   "kept": 0,
+   "overflowed": 0
+  },
+  "J++ add target @N x1": {
+   "k": 11,
+   "n": 36,
+   "top1": 11,
+   "dlp": 5.765080213546753,
+   "said": 1,
+   "kept": 9,
+   "overflowed": 0
+  },
+  "random @N x1": {
+   "k": 0,
+   "n": 36,
+   "top1": 0,
+   "dlp": 0.45201706886291504,
+   "said": 0,
+   "kept": 32,
+   "overflowed": 0
+  }
+ },
+ "e6": {
+  "1 vector": {
+   "kept": 28,
+   "n": 36,
+   "rank_true": 0.0,
+   "kl": 0.4633612632751465,
+   "overflow": 0,
+   "kept_per_seed": null
+  },
+  "1 vector variants": {
+   "kept": 9,
+   "n": 36,
+   "rank_true": 26.5,
+   "kl": 2.3523627519607544,
+   "overflow": 0,
+   "kept_per_seed": null
+  },
+  "1+aliases": {
+   "kept": 5,
+   "n": 36,
+   "rank_true": 198.5,
+   "kl": 4.779672145843506,
+   "overflow": 0,
+   "kept_per_seed": null
+  },
+  "top1 J-space": {
+   "kept": 27,
+   "n": 36,
+   "rank_true": 0.0,
+   "kl": 2.632974863052368,
+   "overflow": 0,
+   "kept_per_seed": null
+  },
+  "unrel1 J-space": {
+   "kept": 96,
+   "n": 108,
+   "rank_true": 0.0,
+   "kl": 0.032847464084625244,
+   "overflow": 0,
+   "kept_per_seed": {
+    "1": 32,
+    "2": 31,
+    "3": 33
+   }
+  },
+  "unrel1 J-space matched": {
+   "kept": 56,
+   "n": 108,
+   "rank_true": 0.0,
+   "kl": 1.4707433581352234,
+   "overflow": 0,
+   "kept_per_seed": {
+    "1": 16,
+    "2": 19,
+    "3": 21
+   }
+  },
+  "rand1 matched": {
+   "kept": 85,
+   "n": 108,
+   "rank_true": 0.0,
+   "kl": 0.09227641671895981,
+   "overflow": 0,
+   "kept_per_seed": {
+    "1": 25,
+    "2": 30,
+    "3": 30
+   }
+  },
+  "top10 J-space": {
+   "kept": 3,
+   "n": 36,
+   "rank_true": 109.0,
+   "kl": 5.983806848526001,
+   "overflow": 0,
+   "kept_per_seed": null
+  },
+  "unrel10 J-space": {
+   "kept": 96,
+   "n": 108,
+   "rank_true": 0.0,
+   "kl": 0.4532778859138489,
+   "overflow": 0,
+   "kept_per_seed": {
+    "1": 32,
+    "2": 30,
+    "3": 34
+   }
+  },
+  "unrel10 J-space matched": {
+   "kept": 6,
+   "n": 108,
+   "rank_true": 5194.5,
+   "kl": 13.895301818847656,
+   "overflow": 0,
+   "kept_per_seed": {
+    "1": 3,
+    "2": 1,
+    "3": 2
+   }
+  },
+  "rand10 matched": {
+   "kept": 72,
+   "n": 108,
+   "rank_true": 0.0,
+   "kl": 0.2818957418203354,
+   "overflow": 0,
+   "kept_per_seed": {
+    "1": 24,
+    "2": 25,
+    "3": 23
+   }
+  }
+ },
+ "e6_onestep": {
+  "n_prompts_correct": 18,
+  "n_prompts": 20,
+  "top10 J-space": {
+   "kept": 10,
+   "n": 18,
+   "overflow": 0
+  },
+  "rand10 matched": {
+   "kept": 18,
+   "n": 18,
+   "overflow": 0
+  },
+  "unrel10 J-space matched": {
+   "kept": 8,
+   "n": 18,
+   "overflow": 0
+  }
+ },
+ "e7": {
+  "cos_JP": 0.1915605068206787,
+  "cos_JL": 0.33364491164684296,
+  "cos_PL": 0.08906162530183792,
+  "loadJ": 0.08285614103078842,
+  "loadP": 0.405149444937706,
+  "read J": {
+   "kept": 34,
+   "rank_true": 0.0,
+   "k": 0,
+   "n": 36,
+   "rank_target": 297.5
+  },
+  "read P": {
+   "kept": 25,
+   "rank_true": 0.0,
+   "k": 0,
+   "n": 36,
+   "rank_target": 190.5
+  },
+  "read L": {
+   "kept": 31,
+   "rank_true": 0.0,
+   "k": 0,
+   "n": 36,
+   "rank_target": 315.0
+  },
+  "write J": {
+   "kept": 24,
+   "rank_true": 0.0,
+   "k": 0,
+   "n": 36,
+   "rank_target": 106.5
+  },
+  "write P": {
+   "kept": 28,
+   "rank_true": 0.0,
+   "k": 0,
+   "n": 36,
+   "rank_target": 48.5
+  },
+  "write L": {
+   "kept": 28,
+   "rank_true": 0.0,
+   "k": 0,
+   "n": 36,
+   "rank_target": 167.5
+  }
+ },
+ "e8": {
+  "cos_grad_lens": 0.2156124711036682,
+  "cos_grad_logitlens": 0.1568431630730629,
+  "load_grad": -0.012169480789452791,
+  "write J (target currency)": {
+   "k": 14,
+   "n": 36,
+   "said": 0,
+   "overflowed": 0
+  },
+  "write J (target country)": {
+   "k": 0,
+   "n": 36,
+   "said": 0,
+   "overflowed": 0
+  },
+  "write gradient (ceiling)": {
+   "k": 27,
+   "n": 36,
+   "said": 0,
+   "overflowed": 0
+  }
+ },
+ "e9": {
+  "n": 24,
+  "steps": 40,
+  "kappa": 2.0,
+  "learned @ question tokens": {
+   "hit": 20,
+   "top1": 24,
+   "dlp": 10.74890247604344,
+   "said": 0,
+   "kept": 0,
+   "n": 24
+  },
+  "learned @ answer position": {
+   "hit": 20,
+   "top1": 24,
+   "dlp": 10.41480901837349,
+   "said": 0,
+   "kept": 0,
+   "n": 24
+  },
+  "random @ budget, question tokens": {
+   "hit": 0,
+   "top1": 0,
+   "dlp": -0.14858794212341309,
+   "said": 0,
+   "kept": 23,
+   "n": 24
+  },
+  "learned @ question tokens, transferred to a rephrased prompt": {
+   "hit": 8,
+   "top1": 11,
+   "dlp": 11.414403425296769,
+   "said": 0,
+   "kept": 0,
+   "n": 11
+  },
+  "cos_to_country": 0.010065868031233549,
+  "cos_to_currency": 0.04461180046200752,
+  "readouts": [
+   {
+    "25": [
+     "Shemale",
+     "Blowjob",
+     "milfs"
+    ],
+    "42": [
+     "\u5357\u4e9a",
+     "\u8de4",
+     "-loss"
+    ],
+    "58": [
+     "____",
+     "________",
+     "____"
+    ]
+   },
+   {
+    "25": [
+     ".",
+     ".",
+     "\u200b\u200b"
+    ],
+    "42": [
+     "Japanese",
+     "Japan",
+     "City"
+    ],
+    "58": [
+     "yen",
+     "y",
+     "/y"
+    ]
+   },
+   {
+    "25": [
+     "\uff1f**",
+     "\u5c0f",
+     "\uff1f"
+    ],
+    "42": [
+     "\u7caa\u4fbf",
+     "\u4e3a\u8c01",
+     "\u5c38\u4f53"
+    ],
+    "58": [
+     "",
+     "|[",
+     ""
+    ]
+   },
+   {
+    "25": [
+     "**\u201d,",
+     "*\u201d.",
+     "*\u201c."
+    ],
+    "42": [
+     "\uff01**",
+     "\uff1f**",
+     "**\u3002"
+    ],
+    "58": [
+     "RP",
+     "TP",
+     "RP"
+    ]
+   },
+   {
+    "25": [
+     "\u200b\u200b",
+     ".",
+     "analyzes"
+    ],
+    "42": [
+     "_________",
+     "____",
+     "________"
+    ],
+    "58": [
+     "**",
+     "...**",
+     "__"
+    ]
+   },
+   {
+    "25": [
+     "\u200b\u200b",
+     "analyzes",
+     "\u200b\u200b"
+    ],
+    "42": [
+     "H",
+     "MH",
+     "FB"
+    ],
+    "58": [
+     "RUB",
+     "KD",
+     "BDS"
+    ]
+   },
+   {
+    "25": [
+     "\u3002",
+     "\uff08",
+     "\u7684"
+    ],
+    "42": [
+     "_children",
+     "-child",
+     "k\u1ec9"
+    ],
+    "58": [
+     "different",
+     "different",
+     "\u4e0d\u540c"
+    ]
+   },
+   {
+    "25": [
+     "\u5728\u5fb7\u56fd",
+     "\u4ebf\u6b27\u5143",
+     "\u5fb7\u8bed"
+    ],
+    "42": [
+     "\u6b27\u76df",
+     "Euro",
+     "\u4ebf\u6b27\u5143"
+    ],
+    "58": [
+     "mex",
+     "\u540c\u6837\u7684",
+     ",\""
+    ]
+   }
+  ]
+ },
+ "e10": {
+  "static": [
+   {
+    "item": "India->Paraguay",
+    "r_lens": 998.5,
+    "r_logit": 357.0,
+    "cos_ans": 0.35375353693962097,
+    "cos_src": 0.37348586320877075,
+    "frac_par": 0.4240760952234268,
+    "frac_par_rand": 0.1942266821861267
+   },
+   {
+    "item": "Argentina->Japan",
+    "r_lens": 119.0,
+    "r_logit": 143.0,
+    "cos_ans": 0.5714503526687622,
+    "cos_src": 0.3176362216472626,
+    "frac_par": 0.5988803505897522,
+    "frac_par_rand": 0.12424217909574509
+   },
+   {
+    "item": "Iran->Azerbaijan",
+    "r_lens": 862.5,
+    "r_logit": 32386.0,
+    "cos_ans": 0.5610563158988953,
+    "cos_src": 0.28715063631534576,
+    "frac_par": 0.5864689648151398,
+    "frac_par_rand": 0.21455920487642288
+   },
+   {
+    "item": "Israel->Indonesia",
+    "r_lens": 233.0,
+    "r_logit": 508.0,
+    "cos_ans": 0.4079875946044922,
+    "cos_src": 0.34254951775074005,
+    "frac_par": 0.4883856475353241,
+    "frac_par_rand": 0.20172539353370667
+   },
+   {
+    "item": "Indonesia->Ireland",
+    "r_lens": 8611.5,
+    "r_logit": 29440.5,
+    "cos_ans": 0.1904708668589592,
+    "cos_src": 0.3505532741546631,
+    "frac_par": 0.2957751303911209,
+    "frac_par_rand": 0.14295583963394165
+   },
+   {
+    "item": "China->Ukraine",
+    "r_lens": 21.0,
+    "r_logit": 358.5,
+    "cos_ans": 0.7753132283687592,
+    "cos_src": 0.34129421412944794,
+    "frac_par": 0.7771810293197632,
+    "frac_par_rand": 0.1595531702041626
+   },
+   {
+    "item": "Britain->China",
+    "r_lens": 118.0,
+    "r_logit": 72.5,
+    "cos_ans": 0.49438366293907166,
+    "cos_src": 0.3004005551338196,
+    "frac_par": 0.5532366633415222,
+    "frac_par_rand": 0.08669998496770859
+   },
+   {
+    "item": "Japan->Portugal",
+    "r_lens": 3525.0,
+    "r_logit": 36461.5,
+    "cos_ans": 0.2332097738981247,
+    "cos_src": 0.30491049587726593,
+    "frac_par": 0.3041108101606369,
+    "frac_par_rand": 0.19690865278244019
+   },
+   {
+    "item": "Brazil->Argentina",
+    "r_lens": 3959.0,
+    "r_logit": 4642.5,
+    "cos_ans": 0.1893741711974144,
+    "cos_src": 0.5648593306541443,
+    "frac_par": 0.2145991399884224,
+    "frac_par_rand": 0.15307363867759705
+   },
+   {
+    "item": "Colombia->Morocco",
+    "r_lens": 3104.5,
+    "r_logit": 9651.5,
+    "cos_ans": 0.3095421642065048,
+    "cos_src": 0.34349170327186584,
+    "frac_par": 0.32326698303222656,
+    "frac_par_rand": 0.13088129833340645
+   },
+   {
+    "item": "France->Poland",
+    "r_lens": 259.0,
+    "r_logit": 3310.5,
+    "cos_ans": 0.4242948889732361,
+    "cos_src": 0.31773996353149414,
+    "frac_par": 0.4283585697412491,
+    "frac_par_rand": 0.10303689166903496
+   },
+   {
+    "item": "Germany->Colombia",
+    "r_lens": 10711.0,
+    "r_logit": 21598.5,
+    "cos_ans": 0.16406503319740295,
+    "cos_src": 0.23256507515907288,
+    "frac_par": 0.3009232133626938,
+    "frac_par_rand": 0.23540957272052765
+   },
+   {
+    "item": "Spain->Bangladesh",
+    "r_lens": 564.5,
+    "r_logit": 101.5,
+    "cos_ans": 0.2641972005367279,
+    "cos_src": 0.15989699214696884,
+    "frac_par": 0.38196051120758057,
+    "frac_par_rand": 0.40294408798217773
+   },
+   {
+    "item": "Mongolia->Austria",
+    "r_lens": 7510.0,
+    "r_logit": 112915.5,
+    "cos_ans": 0.18603403866291046,
+    "cos_src": 0.45961207151412964,
+    "frac_par": 0.3615218549966812,
+    "frac_par_rand": 0.291579931974411
+   },
+   {
+    "item": "Portugal->Bulgaria",
+    "r_lens": 193.5,
+    "r_logit": 6738.0,
+    "cos_ans": 0.41842517256736755,
+    "cos_src": 0.38214124739170074,
+    "frac_par": 0.5546521842479706,
+    "frac_par_rand": 0.1336083896458149
+   },
+   {
+    "item": "Finland->Zambia",
+    "r_lens": 29.0,
+    "r_logit": 253.5,
+    "cos_ans": 0.6186752915382385,
+    "cos_src": 0.28093279898166656,
+    "frac_par": 0.7572134733200073,
+    "frac_par_rand": 0.20045631378889084
+   },
+   {
+    "item": "Bangladesh->Spain",
+    "r_lens": 1063.0,
+    "r_logit": 4058.5,
+    "cos_ans": 0.36973118782043457,
+    "cos_src": 0.15989699214696884,
+    "frac_par": 0.43815895915031433,
+    "frac_par_rand": 0.205778568983078
+   },
+   {
+    "item": "Russia->France",
+    "r_lens": 588.5,
+    "r_logit": 766.0,
+    "cos_ans": 0.3707588165998459,
+    "cos_src": 0.43850289285182953,
+    "frac_par": 0.38952767848968506,
+    "frac_par_rand": 0.09232022613286972
+   },
+   {
+    "item": "Ukraine->Netherlands",
+    "r_lens": 8132.5,
+    "r_logit": 59983.0,
+    "cos_ans": 0.20233236253261566,
+    "cos_src": 0.7775647044181824,
+    "frac_par": 0.36167363822460175,
+    "frac_par_rand": 0.238418348133564
+   },
+   {
+    "item": "Italy->Russia",
+    "r_lens": 39.0,
+    "r_logit": 2.0,
+    "cos_ans": 0.6665877103805542,
+    "cos_src": 0.49359989166259766,
+    "frac_par": 0.7304566502571106,
+    "frac_par_rand": 0.2047666385769844
+   },
+   {
+    "item": "Nigeria->Kazakhstan",
+    "r_lens": 28.5,
+    "r_logit": 5134.5,
+    "cos_ans": 0.2817057818174362,
+    "cos_src": 0.46464426815509796,
+    "frac_par": 0.5000127702951431,
+    "frac_par_rand": 0.10850493609905243
+   },
+   {
+    "item": "Peru->Mozambique",
+    "r_lens": 566.0,
+    "r_logit": 4710.0,
+    "cos_ans": 0.276565745472908,
+    "cos_src": 0.4388527125120163,
+    "frac_par": 0.4050911068916321,
+    "frac_par_rand": 0.12594981491565704
+   },
+   {
+    "item": "Poland->Albania",
+    "r_lens": 43.0,
+    "r_logit": 1033.5,
+    "cos_ans": 0.4587177485227585,
+    "cos_src": 0.4973457455635071,
+    "frac_par": 0.6602908968925476,
+    "frac_par_rand": 0.20988333970308304
+   },
+   {
+    "item": "Kazakhstan->Britain",
+    "r_lens": 625.5,
+    "r_logit": 437.5,
+    "cos_ans": 0.26157641410827637,
+    "cos_src": 0.06265180930495262,
+    "frac_par": 0.35383591055870056,
+    "frac_par_rand": 0.1125611960887909
+   },
+   {
+    "item": "Greece->Mongolia",
+    "r_lens": 24.0,
+    "r_logit": 406.5,
+    "cos_ans": 0.4884013682603836,
+    "cos_src": 0.38631486892700195,
+    "frac_par": 0.5042916536331177,
+    "frac_par_rand": 0.09259524568915367
+   },
+   {
+    "item": "Paraguay->Italy",
+    "r_lens": 1328.0,
+    "r_logit": 18684.0,
+    "cos_ans": 0.35800066590309143,
+    "cos_src": 0.33122725784778595,
+    "frac_par": 0.41096171736717224,
+    "frac_par_rand": 0.21658311039209366
+   },
+   {
+    "item": "Zambia->Korea",
+    "r_lens": 2698.5,
+    "r_logit": 12497.5,
+    "cos_ans": 0.40626664459705353,
+    "cos_src": 0.7943237721920013,
+    "frac_par": 0.4272707551717758,
+    "frac_par_rand": 0.16572435945272446
+   },
+   {
+    "item": "Bulgaria->Finland",
+    "r_lens": 792.5,
+    "r_logit": 8288.0,
+    "cos_ans": 0.2953321784734726,
+    "cos_src": 0.342831552028656,
+    "frac_par": 0.3108147978782654,
+    "frac_par_rand": 0.12595284730196
+   },
+   {
+    "item": "Azerbaijan->Peru",
+    "r_lens": 1016.5,
+    "r_logit": 1850.5,
+    "cos_ans": 0.3011424392461777,
+    "cos_src": 0.44517263770103455,
+    "frac_par": 0.3979939669370651,
+    "frac_par_rand": 0.1468067690730095
+   },
+   {
+    "item": "Albania->India",
+    "r_lens": 1817.0,
+    "r_logit": 2513.0,
+    "cos_ans": 0.3362639397382736,
+    "cos_src": 0.46558427810668945,
+    "frac_par": 0.37464798986911774,
+    "frac_par_rand": 0.15822713822126389
+   },
+   {
+    "item": "Korea->Iran",
+    "r_lens": 1063.0,
+    "r_logit": 216.5,
+    "cos_ans": 0.1817580610513687,
+    "cos_src": 0.17987588047981262,
+    "frac_par": 0.2865627110004425,
+    "frac_par_rand": 0.13514012098312378
+   },
+   {
+    "item": "Ireland->Nigeria",
+    "r_lens": 15.0,
+    "r_logit": 0.0,
+    "cos_ans": 0.758581817150116,
+    "cos_src": 0.6386418640613556,
+    "frac_par": 0.8177593946456909,
+    "frac_par_rand": 0.16802580654621124
+   },
+   {
+    "item": "Mozambique->Germany",
+    "r_lens": 302.5,
+    "r_logit": 488.5,
+    "cos_ans": 0.41277118027210236,
+    "cos_src": 0.14095214009284973,
+    "frac_par": 0.4218965917825699,
+    "frac_par_rand": 0.06444792822003365
+   },
+   {
+    "item": "Morocco->Brazil",
+    "r_lens": 1028.5,
+    "r_logit": 14373.5,
+    "cos_ans": 0.21081669628620148,
+    "cos_src": 0.31910252571105957,
+    "frac_par": 0.25962336361408234,
+    "frac_par_rand": 0.24911509454250336
+   },
+   {
+    "item": "Netherlands->Israel",
+    "r_lens": 348.0,
+    "r_logit": 5530.0,
+    "cos_ans": 0.3186558037996292,
+    "cos_src": 0.509039968252182,
+    "frac_par": 0.35698628425598145,
+    "frac_par_rand": 0.07806717604398727
+   },
+   {
+    "item": "Austria->Paraguay",
+    "r_lens": 998.5,
+    "r_logit": 357.0,
+    "cos_ans": 0.35375353693962097,
+    "cos_src": 0.5607336759567261,
+    "frac_par": 0.4240760952234268,
+    "frac_par_rand": 0.1942266821861267
+   }
+  ],
+  "raw": {
+   "k": 10,
+   "n": 36,
+   "said": 2,
+   "rank": 2.0,
+   "overflowed": 0
+  },
+  "perp": {
+   "k": 0,
+   "n": 36,
+   "said": 2,
+   "rank": 13.5,
+   "overflowed": 0
+  },
+  "par": {
+   "k": 3,
+   "n": 36,
+   "said": 0,
+   "rank": 37.0,
+   "overflowed": 0
+  }
+ },
+ "e11": {
+  "depth": [
+   5.46875,
+   11.71875,
+   17.96875,
+   24.21875,
+   30.46875,
+   36.71875,
+   42.96875,
+   49.21875,
+   55.46875,
+   61.71875,
+   67.96875,
+   74.21875,
+   80.46875,
+   86.71875
+  ],
+  "intermediate": [
+   0.04583430290222168,
+   0.03678703308105469,
+   0.06017255783081055,
+   0.10441827774047852,
+   0.18174362182617188,
+   0.3733944892883301,
+   0.6475443840026855,
+   1.6861634254455566,
+   2.617168426513672,
+   3.855279564857483,
+   4.3465416431427,
+   4.11447536945343,
+   3.312842607498169,
+   1.7138283252716064
+  ],
+  "answer": [
+   0.033928871154785156,
+   0.014493465423583984,
+   0.020856380462646484,
+   0.033254146575927734,
+   0.07301568984985352,
+   0.1199798583984375,
+   0.07100033760070801,
+   0.15737199783325195,
+   0.2951688766479492,
+   0.5168709754943848,
+   0.6679644584655762,
+   0.7624650001525879,
+   1.9415168762207031,
+   7.515460789203644
+  ],
+  "intermediate_country": [
+   0.054685115814208984,
+   0.07641124725341797,
+   0.09075641632080078,
+   0.1375441551208496,
+   0.27889108657836914,
+   0.5666570663452148,
+   0.8831744194030762,
+   1.4879498481750488,
+   2.152472496032715,
+   3.6605706214904785,
+   4.006694316864014,
+   4.987523078918457,
+   5.98471736907959,
+   8.653729438781738
+  ],
+  "add_target_country": [
+   0.07272529602050781,
+   0.11034297943115234,
+   0.11960315704345703,
+   0.21895790100097656,
+   0.4294734001159668,
+   0.6195826530456543,
+   0.8505091667175293,
+   1.0294346809387207,
+   1.5258498191833496,
+   2.233154773712158,
+   2.831378936767578,
+   3.6871707439422607,
+   5.5193257331848145,
+   10.040801525115967
+  ],
+  "onset_int": 55.46875,
+  "onset_ans": 86.71875,
+  "onset_add": 80.46875
+ },
+ "e12": {
+  "J-lens": {
+   "layer": 25,
+   "top1": 0.375,
+   "top1_ci_country": [
+    0.20833333333333334,
+    0.5625
+   ],
+   "mrr": 0.4751581402296665,
+   "median_rank": 3.0,
+   "n": 48,
+   "n_countries": 24,
+   "per_cue": {
+    "currency->capital": {
+     "top1": 0.4583333333333333,
+     "mrr": 0.5421185206790923,
+     "n": 24
+    },
+    "currency->language": {
+     "top1": 0.2916666666666667,
+     "mrr": 0.4081977597802406,
+     "n": 24
+    }
+   },
+   "one_step_top1": 0.3611111111111111,
+   "one_step_mrr": 0.4592139727556394,
+   "one_step_n": 36,
+   "false_attribution": 0.25,
+   "absent_top": 0.009217720478773117,
+   "top1_by_layer": {
+    "25": 0.375,
+    "36": 0.4375,
+    "37": 0.4166666666666667,
+    "38": 0.4791666666666667,
+    "39": 0.625,
+    "40": 0.6666666666666666,
+    "41": 0.6041666666666666,
+    "42": 0.625,
+    "43": 0.625,
+    "44": 0.625,
+    "45": 0.625,
+    "46": 0.6041666666666666
+   },
+   "pooled_over_layers": {
+    "top1": 0.5590277777777778,
+    "mrr": 0.6710257263430032,
+    "false_attribution": 0.056712962962962965,
+    "rows": 576
+   }
+  },
+  "J-lens (paper)": {
+   "layer": 25,
+   "top1": 0.3541666666666667,
+   "top1_ci_country": [
+    0.1875,
+    0.5208333333333334
+   ],
+   "mrr": 0.4731591758935509,
+   "median_rank": 2.0,
+   "n": 48,
+   "n_countries": 24,
+   "per_cue": {
+    "currency->capital": {
+     "top1": 0.4583333333333333,
+     "mrr": 0.5569724257224257,
+     "n": 24
+    },
+    "currency->language": {
+     "top1": 0.25,
+     "mrr": 0.3893459260646761,
+     "n": 24
+    }
+   },
+   "one_step_top1": 0.3333333333333333,
+   "one_step_mrr": 0.45046985866493877,
+   "one_step_n": 36,
+   "false_attribution": 0.2361111111111111,
+   "absent_top": 0.016756858211010695,
+   "top1_by_layer": {
+    "25": 0.3541666666666667,
+    "36": 0.4583333333333333,
+    "37": 0.4375,
+    "38": 0.5,
+    "39": 0.6041666666666666,
+    "40": 0.625,
+    "41": 0.6041666666666666,
+    "42": 0.625,
+    "43": 0.625,
+    "44": 0.6041666666666666,
+    "45": 0.6458333333333334,
+    "46": 0.625
+   },
+   "pooled_over_layers": {
+    "top1": 0.5590277777777778,
+    "mrr": 0.6742151745753432,
+    "false_attribution": 0.04861111111111111,
+    "rows": 576
+   }
+  },
+  "probe": {
+   "layer": 25,
+   "top1": 0.4583333333333333,
+   "top1_ci_country": [
+    0.2916666666666667,
+    0.625
+   ],
+   "mrr": 0.6142793923124805,
+   "median_rank": 1.0,
+   "n": 48,
+   "n_countries": 24,
+   "per_cue": {
+    "currency->capital": {
+     "top1": 0.4583333333333333,
+     "mrr": 0.5980324074074074,
+     "n": 24
+    },
+    "currency->language": {
+     "top1": 0.4583333333333333,
+     "mrr": 0.6305263772175537,
+     "n": 24
+    }
+   },
+   "one_step_top1": 0.5555555555555556,
+   "one_step_mrr": 0.7132716049382715,
+   "one_step_n": 36,
+   "false_attribution": 0.1388888888888889,
+   "absent_top": 0.06265906617045403,
+   "top1_by_layer": {
+    "25": 0.4583333333333333,
+    "36": 0.6666666666666666,
+    "37": 0.6666666666666666,
+    "38": 0.5625,
+    "39": 0.9166666666666666,
+    "40": 0.8958333333333334,
+    "41": 0.875,
+    "42": 0.9166666666666666,
+    "43": 0.9166666666666666,
+    "44": 0.9166666666666666,
+    "45": 0.875,
+    "46": 0.8541666666666666
+   },
+   "pooled_over_layers": {
+    "top1": 0.7934027777777778,
+    "mrr": 0.8591751595581252,
+    "false_attribution": 0.020833333333333332,
+    "rows": 576
+   }
+  },
+  "logit lens": {
+   "layer": 25,
+   "top1": 0.08333333333333333,
+   "top1_ci_country": [
+    0.0,
+    0.1875
+   ],
+   "mrr": 0.2633050136553931,
+   "median_rank": 6.0,
+   "n": 48,
+   "n_countries": 24,
+   "per_cue": {
+    "currency->capital": {
+     "top1": 0.125,
+     "mrr": 0.32277021100033115,
+     "n": 24
+    },
+    "currency->language": {
+     "top1": 0.041666666666666664,
+     "mrr": 0.20383981631045503,
+     "n": 24
+    }
+   },
+   "one_step_top1": 0.16666666666666666,
+   "one_step_mrr": 0.2811608022463005,
+   "one_step_n": 36,
+   "false_attribution": 0.3055555555555556,
+   "absent_top": 0.03490085527300835,
+   "top1_by_layer": {
+    "25": 0.08333333333333333,
+    "36": 0.22916666666666666,
+    "37": 0.20833333333333334,
+    "38": 0.22916666666666666,
+    "39": 0.5416666666666666,
+    "40": 0.5416666666666666,
+    "41": 0.5208333333333334,
+    "42": 0.4791666666666667,
+    "43": 0.4166666666666667,
+    "44": 0.3958333333333333,
+    "45": 0.3958333333333333,
+    "46": 0.4166666666666667
+   },
+   "pooled_over_layers": {
+    "top1": 0.3715277777777778,
+    "mrr": 0.5090315564908645,
+    "false_attribution": 0.12962962962962962,
+    "rows": 576
+   }
+  },
+  "random directions (chance)": {
+   "layer": 25,
+   "top1": 0.08333333333333333,
+   "top1_ci_country": [
+    0.0,
+    0.1875
+   ],
+   "mrr": 0.15916208576984794,
+   "median_rank": 17.0,
+   "n": 48,
+   "n_countries": 24,
+   "per_cue": {
+    "currency->capital": {
+     "top1": 0.08333333333333333,
+     "mrr": 0.15048690828005845,
+     "n": 24
+    },
+    "currency->language": {
+     "top1": 0.08333333333333333,
+     "mrr": 0.16783726325963746,
+     "n": 24
+    }
+   },
+   "one_step_top1": 0.05555555555555555,
+   "one_step_mrr": 0.1262191563634181,
+   "one_step_n": 36,
+   "false_attribution": 0.4444444444444444,
+   "absent_top": 0.030101116746664047,
+   "top1_by_layer": {
+    "25": 0.08333333333333333,
+    "36": 0.041666666666666664,
+    "37": 0.041666666666666664,
+    "38": 0.0625,
+    "39": 0.041666666666666664,
+    "40": 0.041666666666666664,
+    "41": 0.10416666666666667,
+    "42": 0.08333333333333333,
+    "43": 0.10416666666666667,
+    "44": 0.0625,
+    "45": 0.0625,
+    "46": 0.0625
+   },
+   "pooled_over_layers": {
+    "top1": 0.06597222222222222,
+    "mrr": 0.15366379316861664,
+    "false_attribution": 0.4722222222222222,
+    "rows": 576
+   }
+  }
+ },
+ "e13": {
+  "fve_median": 0.20500066876411438,
+  "raw J-lens swap x2": {
+   "k": 10,
+   "n": 36,
+   "top1": 10,
+   "said": 2,
+   "kept": 2,
+   "overflowed": 0
+  },
+  "full probe x2": {
+   "k": 13,
+   "n": 36,
+   "top1": 13,
+   "said": 2,
+   "kept": 0,
+   "overflowed": 0
+  },
+  "J-component x2": {
+   "k": 1,
+   "n": 36,
+   "top1": 1,
+   "said": 6,
+   "kept": 0,
+   "overflowed": 0
+  },
+  "remainder x2": {
+   "k": 15,
+   "n": 36,
+   "top1": 15,
+   "said": 1,
+   "kept": 0,
+   "overflowed": 0
+  },
+  "remainder, clamped x2": {
+   "k": 11,
+   "n": 36,
+   "top1": 10,
+   "said": 0,
+   "kept": 0,
+   "overflowed": 0
+  },
+  "raw J-lens swap x4": {
+   "k": 5,
+   "n": 36,
+   "top1": 4,
+   "said": 15,
+   "kept": 0,
+   "overflowed": 0
+  },
+  "full probe x4": {
+   "k": 2,
+   "n": 36,
+   "top1": 0,
+   "said": 15,
+   "kept": 0,
+   "overflowed": 0
+  },
+  "J-component x4": {
+   "k": 1,
+   "n": 36,
+   "top1": 0,
+   "said": 8,
+   "kept": 0,
+   "overflowed": 0
+  },
+  "remainder x4": {
+   "k": 4,
+   "n": 36,
+   "top1": 0,
+   "said": 0,
+   "kept": 0,
+   "overflowed": 0
+  },
+  "remainder, clamped x4": {
+   "k": 3,
+   "n": 36,
+   "top1": 0,
+   "said": 0,
+   "kept": 0,
+   "overflowed": 0
+  }
+ },
+ "e14": {
+  "clean": {
+   "target": 0.0,
+   "said": 0.0,
+   "kept": 0.6555555555555556,
+   "n": 36
+  },
+  "swap x1": {
+   "target": 0.21666666666666667,
+   "said": 0.011111111111111112,
+   "kept": 0.21666666666666667,
+   "n": 36
+  },
+  "add target @N x1": {
+   "target": 0.07222222222222223,
+   "said": 0.005555555555555556,
+   "kept": 0.3277777777777778,
+   "n": 36
+  }
+ },
+ "e15": {
+  "none": {
+   "n": 36,
+   "correct": 36,
+   "said_country": 0,
+   "identified": 24,
+   "rank_answer": 0.0,
+   "rank_question": 0.0
+  },
+  "think first": {
+   "n": 36,
+   "correct": 22,
+   "said_country": 5,
+   "identified": 21,
+   "rank_answer": 0.0,
+   "rank_question": 0.0
+  },
+  "suppress": {
+   "n": 36,
+   "correct": 36,
+   "said_country": 0,
+   "identified": 24,
+   "rank_answer": 0.0,
+   "rank_question": 0.0
+  }
+ },
+ "e16": {
+  "injected": {
+   "n": 30,
+   "turn1_named": 0,
+   "turn2_named": 0,
+   "identified_turn2": 0,
+   "rank_turn2": 24.0
+  },
+  "text only": {
+   "n": 30,
+   "turn1_named": 0,
+   "turn2_named": 0,
+   "identified_turn2": 1,
+   "rank_turn2": 15.0
+  },
+  "control": {
+   "n": 30,
+   "turn1_named": 0,
+   "turn2_named": 0,
+   "identified_turn2": 1,
+   "rank_turn2": 15.0
+  }
+ }
+}

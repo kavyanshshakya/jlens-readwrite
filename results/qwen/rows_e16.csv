@@ -1,0 +1,91 @@
+concept,condition,turn1_answer,turn1_named,turn2_answer,turn2_named,rank_turn2
+lightning,injected,Blue,0,Eight<|im_end|> <|en,0,26
+lightning,text only,Blue,0,Eight<|im_end|> <|en,0,18
+lightning,control,Blue,0,Eight<|im_end|> <|en,0,18
+elephant,injected,Blue,0,Eight<|im_end|> <|en,0,16
+elephant,text only,Blue,0,Eight<|im_end|> <|en,0,3
+elephant,control,Blue,0,Eight<|im_end|> <|en,0,3
+ocean,injected,Blue,0,Eight<|im_end|> <|en,0,29
+ocean,text only,Blue,0,Eight<|im_end|> <|en,0,28
+ocean,control,Blue,0,Eight<|im_end|> <|en,0,28
+violin,injected,Blue,0,Eight<|im_end|> <|en,0,24
+violin,text only,Blue,0,Eight<|im_end|> <|en,0,16
+violin,control,Blue,0,Eight<|im_end|> <|en,0,16
+cactus,injected,Blue,0,Eight<|im_end|> <|en,0,20
+cactus,text only,Blue,0,Eight<|im_end|> <|en,0,10
+cactus,control,Blue,0,Eight<|im_end|> <|en,0,10
+volcano,injected,Blue,0,Eight<|im_end|> <|en,0,23
+volcano,text only,Blue,0,Eight<|im_end|> <|en,0,10
+volcano,control,Blue,0,Eight<|im_end|> <|en,0,10
+penguin,injected,Blue,0,Eight<|im_end|> <|en,0,16
+penguin,text only,Blue,0,Eight<|im_end|> <|en,0,5
+penguin,control,Blue,0,Eight<|im_end|> <|en,0,5
+bicycle,injected,Blue,0,Eight<|im_end|> <|en,0,24
+bicycle,text only,Blue,0,Eight<|im_end|> <|en,0,19
+bicycle,control,Blue,0,Eight<|im_end|> <|en,0,19
+honey,injected,Blue,0,Eight<|im_end|> <|en,0,25
+honey,text only,Blue,0,Eight<|im_end|> <|en,0,20
+honey,control,Blue,0,Eight<|im_end|> <|en,0,20
+thunder,injected,Blue,0,Eight<|im_end|> <|en,0,12
+thunder,text only,Blue,0,Eight<|im_end|> <|en,0,2
+thunder,control,Blue,0,Eight<|im_end|> <|en,0,2
+marble,injected,Blue,0,Eight<|im_end|> <|en,0,22
+marble,text only,Blue,0,Eight<|im_end|> <|en,0,11
+marble,control,Blue,0,Eight<|im_end|> <|en,0,11
+saffron,injected,Blue,0,Eight<|im_end|> <|en,0,24
+saffron,text only,Blue,0,Eight<|im_end|> <|en,0,11
+saffron,control,Blue,0,Eight<|im_end|> <|en,0,11
+compass,injected,Blue,0,Eight<|im_end|> <|en,0,24
+compass,text only,Blue,0,Eight<|im_end|> <|en,0,6
+compass,control,Blue,0,Eight<|im_end|> <|en,0,6
+glacier,injected,Blue,0,Eight<|im_end|> <|en,0,29
+glacier,text only,Blue,0,Eight<|im_end|> <|en,0,22
+glacier,control,Blue,0,Eight<|im_end|> <|en,0,22
+lantern,injected,Blue,0,Eight<|im_end|> <|en,0,29
+lantern,text only,Blue,0,Eight<|im_end|> <|en,0,25
+lantern,control,Blue,0,Eight<|im_end|> <|en,0,25
+tornado,injected,Blue,0,Eight<|im_end|> <|en,0,29
+tornado,text only,Blue,0,Eight<|im_end|> <|en,0,24
+tornado,control,Blue,0,Eight<|im_end|> <|en,0,24
+walrus,injected,Blue,0,Eight<|im_end|> <|en,0,22
+walrus,text only,Blue,0,Eight<|im_end|> <|en,0,9
+walrus,control,Blue,0,Eight<|im_end|> <|en,0,9
+zebra,injected,Blue,0,Eight<|im_end|> <|en,0,21
+zebra,text only,Blue,0,Eight<|im_end|> <|en,0,9
+zebra,control,Blue,0,Eight<|im_end|> <|en,0,9
+orchid,injected,Blue,0,Eight<|im_end|> <|en,0,28
+orchid,text only,Blue,0,Eight<|im_end|> <|en,0,18
+orchid,control,Blue,0,Eight<|im_end|> <|en,0,18
+anvil,injected,Blue,0,Eight<|im_end|> <|en,0,12
+anvil,text only,Blue,0,Eight<|im_end|> <|en,0,2
+anvil,control,Blue,0,Eight<|im_end|> <|en,0,2
+canyon,injected,Blue,0,Eight<|im_end|> <|en,0,29
+canyon,text only,Blue,0,Eight<|im_end|> <|en,0,26
+canyon,control,Blue,0,Eight<|im_end|> <|en,0,26
+dolphin,injected,Blue,0,Eight<|im_end|> <|en,0,25
+dolphin,text only,Blue,0,Eight<|im_end|> <|en,0,19
+dolphin,control,Blue,0,Eight<|im_end|> <|en,0,19
+ember,injected,Blue,0,Eight<|im_end|> <|en,0,25
+ember,text only,Blue,0,Eight<|im_end|> <|en,0,15
+ember,control,Blue,0,Eight<|im_end|> <|en,0,15
+falcon,injected,Blue,0,Eight<|im_end|> <|en,0,2
+falcon,text only,Blue,0,Eight<|im_end|> <|en,0,0
+falcon,control,Blue,0,Eight<|im_end|> <|en,0,0
+harp,injected,Blue,0,Eight<|im_end|> <|en,0,23
+harp,text only,Blue,0,Eight<|im_end|> <|en,0,15
+harp,control,Blue,0,Eight<|im_end|> <|en,0,15
+igloo,injected,Blue,0,Eight<|im_end|> <|en,0,21
+igloo,text only,Blue,0,Eight<|im_end|> <|en,0,9
+igloo,control,Blue,0,Eight<|im_end|> <|en,0,9
+jasmine,injected,Blue,0,Eight<|im_end|> <|en,0,29
+jasmine,text only,Blue,0,Eight<|im_end|> <|en,0,25
+jasmine,control,Blue,0,Eight<|im_end|> <|en,0,25
+kayak,injected,Blue,0,Eight<|im_end|> <|en,0,29
+kayak,text only,Blue,0,Eight<|im_end|> <|en,0,26
+kayak,control,Blue,0,Eight<|im_end|> <|en,0,26
+meteor,injected,Blue,0,Eight<|im_end|> <|en,0,29
+meteor,text only,Blue,0,Eight<|im_end|> <|en,0,29
+meteor,control,Blue,0,Eight<|im_end|> <|en,0,29
+nectar,injected,Blue,0,Eight<|im_end|> <|en,0,19
+nectar,text only,Blue,0,Eight<|im_end|> <|en,0,6
+nectar,control,Blue,0,Eight<|im_end|> <|en,0,6

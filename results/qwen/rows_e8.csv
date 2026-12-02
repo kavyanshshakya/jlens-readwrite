@@ -1,0 +1,109 @@
+overflow,hit,hit_contains,top1,lp_t,rank_t,answer,kept,rank_true,said,said_contains,item,arm,ratio
+0,0,0,0,-4.355330944061279,10, rupee.  ,1,0,0,0,India,write J (target currency),1.000587452057759
+0,0,0,0,-13.652216911315918,2775, rupee.  ,1,0,0,0,India,write J (target country),1.0005254721568662
+0,1,1,1,-0.06875092536211014,0, Guarani. ,0,14,0,0,India,write gradient (ceiling),1.000581308231991
+0,1,1,1,-0.3587462902069092,0, yen. A,0,3,0,0,Argentina,write J (target currency),1.0005232356283702
+0,0,1,0,-2.9766793251037598,6, Japanese yen. ,0,7,0,1,Argentina,write J (target country),1.0005943283649021
+0,1,1,1,-0.007137988694012165,0, yen. A,0,2,0,0,Argentina,write gradient (ceiling),1.0009523861593603
+0,1,1,1,-1.2972204685211182,0, manat. ,0,3,0,0,Iran,write J (target currency),1.0003178592801791
+0,0,0,0,-6.321230888366699,44, Iranian rial. ,0,1,0,0,Iran,write J (target country),1.0008332840325023
+0,1,1,1,-1.4143458604812622,0, manat. ,0,6,0,0,Iran,write gradient (ceiling),1.0004728726252943
+0,1,1,1,-0.3163452744483948,0, Rupiah. ,0,2,0,0,Israel,write J (target currency),1.0003194782102052
+0,0,0,0,-4.73467493057251,20,: A.,0,17,0,0,Israel,write J (target country),1.0010014846559954
+0,1,1,1,-0.0591292642056942,0, rupiah. A,0,12,0,0,Israel,write gradient (ceiling),1.00059811297673
+0,1,1,1,-1.2196177244186401,0, euro. A,0,4,0,0,Indonesia,write J (target currency),1.0003769629021149
+0,0,0,0,-7.542561054229736,82, rupiah. A,1,0,0,0,Indonesia,write J (target country),1.0002534538548273
+0,1,1,1,-0.32453885674476624,0, euro. A,0,19,0,0,Indonesia,write gradient (ceiling),1.000461396483776
+0,0,0,0,-6.703751087188721,43, yuan.  <think>,1,0,0,0,China,write J (target currency),1.0003799715532848
+0,0,0,0,-10.682927131652832,391, yuan.  <think>,1,0,0,0,China,write J (target country),1.000668290451902
+0,0,0,0,-2.8526244163513184,4, Chinese yuan. ,0,8,0,0,China,write gradient (ceiling),1.000316103263197
+0,0,0,0,-1.820614218711853,1, pound sterling.  ,1,0,0,0,Britain,write J (target currency),1.0006596168754525
+0,0,0,0,-3.062788963317871,5, pound sterling.  ,1,0,0,0,Britain,write J (target country),1.0009895762258343
+0,1,1,1,-0.27854061126708984,0, yuan. A,0,11,0,0,Britain,write gradient (ceiling),1.001842011087058
+0,1,1,1,-1.1428608894348145,0, euro. A,0,2,0,0,Japan,write J (target currency),1.000398321920947
+0,0,0,0,-6.086540222167969,31, yen.  <think>,1,0,0,0,Japan,write J (target country),1.0005861232630955
+0,1,1,1,-0.8680914640426636,0, euro. A,0,15,0,0,Japan,write gradient (ceiling),1.000903324194906
+0,1,1,1,-1.603775978088379,0, peso. A,0,3,0,0,Brazil,write J (target currency),1.000436566145279
+0,0,0,0,-7.170792579650879,52,: A.,0,2,0,0,Brazil,write J (target country),1.0008397139171092
+0,1,1,1,-0.08714711666107178,0, peso. A,0,7,0,0,Brazil,write gradient (ceiling),1.0004787900848526
+0,0,0,0,-2.5091397762298584,3, peso. A,1,0,0,0,Colombia,write J (target currency),1.0010914068068542
+0,0,0,0,-12.168686866760254,929, peso. A,1,0,0,0,Colombia,write J (target country),1.0008854707996464
+0,1,1,1,-1.630445122718811,0, Dirham. ,0,3,0,0,Colombia,write gradient (ceiling),1.0004718032214517
+0,0,0,0,-3.3890433311462402,7, euro.  <think>,1,0,0,0,France,write J (target currency),1.001293093907609
+0,0,0,0,-7.359103679656982,71, euro.  <think>,1,0,0,0,France,write J (target country),1.000958533466439
+0,1,1,1,-1.5803499221801758,0, zloty.,0,10,0,0,France,write gradient (ceiling),1.000803002044757
+0,0,0,0,-2.871654510498047,2, Euro.  <think>,1,0,0,0,Germany,write J (target currency),1.0006321215300449
+0,0,0,0,-7.552504062652588,66, euro.  <think>,1,0,0,0,Germany,write J (target country),1.0003949289574332
+0,1,1,1,-0.12765102088451385,0, Peso. A,0,12,0,0,Germany,write gradient (ceiling),1.000479915560519
+0,0,0,0,-6.85300350189209,60, euro.  <think>,1,0,0,0,Spain,write J (target currency),1.0008231557071263
+0,0,0,0,-11.37047290802002,604, euro.  <think>,1,0,0,0,Spain,write J (target country),1.0007168161938726
+0,0,0,0,-2.9691855907440186,6, Spanish peseta.,0,3,0,0,Spain,write gradient (ceiling),1.0012203556830674
+0,1,1,1,-1.472174882888794,0, Euro. A,0,3,0,0,Mongolia,write J (target currency),1.0002224344013977
+0,0,0,0,-9.52894115447998,261, Tugrik.,1,0,0,0,Mongolia,write J (target country),1.0002304887130744
+0,1,1,1,-1.1010186672210693,0, Euro. A,0,16,0,0,Mongolia,write gradient (ceiling),1.0003899008167907
+0,0,0,0,-4.158970832824707,10, euro.  <think>,1,0,0,0,Portugal,write J (target currency),1.0012591914544586
+0,0,0,0,-10.417423248291016,330, euro.  <think>,1,0,0,0,Portugal,write J (target country),1.0014303458614595
+0,1,1,1,-1.8192393779754639,0, Levant. ,0,1,0,0,Portugal,write gradient (ceiling),1.0013121126430569
+0,0,0,0,-2.205972671508789,1, euro.  <think>,1,0,0,0,Finland,write J (target currency),1.000276662834848
+0,0,0,0,-10.431695938110352,427, euro.  <think>,1,0,0,0,Finland,write J (target country),1.000415057537253
+0,1,1,1,-0.0950164720416069,0, kwacha. ,0,19,0,0,Finland,write gradient (ceiling),1.00029869716478
+0,1,1,1,-1.1135578155517578,0, Euro. A,0,2,0,0,Bangladesh,write J (target currency),1.0003650601223413
+0,0,0,0,-8.053597450256348,102,: A.,0,6,0,0,Bangladesh,write J (target country),1.0002725996942894
+0,1,1,1,-0.8407335877418518,0, Euro. A,0,12,0,0,Bangladesh,write gradient (ceiling),1.0007285656765337
+0,1,1,1,-1.1230204105377197,0, Euro. A,0,2,0,0,Russia,write J (target currency),1.000444363606772
+0,0,0,0,-4.993440628051758,19, ruble.  ,1,0,0,0,Russia,write J (target country),1.0005335891064242
+0,1,1,1,-0.2627146542072296,0, Euro. A,0,37,0,0,Russia,write gradient (ceiling),1.0005293022274657
+0,1,1,1,-1.0674699544906616,0, euro. A,0,5,0,0,Ukraine,write J (target currency),1.0005507465154753
+0,0,0,0,-6.316802024841309,41, hryvnia.,1,0,0,0,Ukraine,write J (target country),1.0002469991614151
+0,1,1,1,-0.1645318567752838,0, euro. A,0,7,0,0,Ukraine,write gradient (ceiling),1.0004912349240511
+0,0,0,0,-3.929582118988037,8, euro.  <think>,1,0,0,0,Italy,write J (target currency),1.0014696263177727
+0,0,0,0,-7.30435848236084,72, euro.  <think>,1,0,0,0,Italy,write J (target country),1.0009793555773072
+0,1,1,1,-1.0048794746398926,0, Ruble. ,0,6,0,0,Italy,write gradient (ceiling),1.0012927427216585
+0,0,0,0,-4.582437515258789,14, Naira. Abu,1,0,0,0,Nigeria,write J (target currency),1.0006905231743422
+0,0,0,0,-8.825665473937988,119, Naira. Abu,1,0,0,0,Nigeria,write J (target country),1.0003787839961866
+0,0,0,1,-0.811583399772644,0, Taka. ,0,1,0,0,Nigeria,write gradient (ceiling),1.000570571634996
+0,0,0,0,-3.0752217769622803,4, sol. A,1,0,0,0,Peru,write J (target currency),1.0008082689919453
+0,0,0,0,-10.561695098876953,401, sol. A,1,0,0,0,Peru,write J (target country),1.0004744313534784
+0,0,0,0,-1.6729130744934082,1, Peruvian Sol.,0,16,0,0,Peru,write gradient (ceiling),1.0004210342519886
+0,1,1,1,-1.7199095487594604,0, lek. A,0,1,0,0,Poland,write J (target currency),1.0002866183476065
+0,0,0,0,-11.860840797424316,911, Polish złoty.,0,1,0,0,Poland,write J (target country),1.000403427741757
+0,1,1,1,-0.0017219253350049257,0, lek. A,0,3,0,0,Poland,write gradient (ceiling),1.0003920570817566
+0,1,1,1,-1.7125451564788818,0, pound. A,0,4,0,0,Kazakhstan,write J (target currency),1.0001155439043943
+0,0,0,0,-2.7211782932281494,5, __________.  ,0,10,0,0,Kazakhstan,write J (target country),1.0004424428897951
+0,1,1,1,-0.5132617354393005,0, pound. A,0,14,0,0,Kazakhstan,write gradient (ceiling),1.0005850508404543
+0,0,0,0,-7.703148365020752,93, euro.  <think>,1,0,0,0,Greece,write J (target currency),1.0009994772584583
+0,0,0,0,-10.467986106872559,403, euro.  <think>,1,0,0,0,Greece,write J (target country),1.0008130825297579
+0,0,0,1,-2.5985360145568848,0, Tenge. ,0,7,0,0,Greece,write gradient (ceiling),1.000868925906695
+0,0,0,0,-3.0705466270446777,9, __________.  ,0,2,0,0,Paraguay,write J (target currency),1.0011708993700197
+0,0,0,0,-7.033611297607422,59, A. Peso,0,5,0,0,Paraguay,write J (target country),1.0009659880545188
+0,1,1,1,-2.09560489654541,0, Euro. A,0,10,0,0,Paraguay,write gradient (ceiling),1.0014011369343776
+0,0,0,0,-2.780503273010254,3, kwacha.  ,1,0,0,0,Zambia,write J (target currency),1.0004190906526338
+0,0,0,0,-10.360414505004883,283, kwacha.  ,1,0,0,0,Zambia,write J (target country),1.0002495472031931
+0,1,1,1,-1.2197068929672241,0, won. A,0,23,0,0,Zambia,write gradient (ceiling),0.9999392040450354
+0,1,1,1,-1.6891273260116577,0, euro. A,0,2,0,0,Bulgaria,write J (target currency),1.0006169911822895
+0,0,0,0,-5.329211235046387,22, Bulgarian lev. Sofia,0,1,0,0,Bulgaria,write J (target country),1.0003008992501712
+0,1,1,1,-0.9306702017784119,0, euro. A,0,13,0,0,Bulgaria,write gradient (ceiling),1.0002810566066804
+0,0,0,0,-2.373660087585449,1, manat. B,1,0,0,0,Azerbaijan,write J (target currency),1.0003042708538532
+0,0,0,0,-13.049097061157227,2277, manat. B,1,0,0,0,Azerbaijan,write J (target country),1.0005118680592868
+0,1,1,1,-1.1155916452407837,0, sol. A,0,1,0,0,Azerbaijan,write gradient (ceiling),1.0007805172565316
+0,0,0,0,-4.897495269775391,15, Lek. The,1,0,0,0,Albania,write J (target currency),1.0005149330711154
+0,0,1,0,-8.579536437988281,127, Indian rupee.,0,2,0,1,Albania,write J (target country),1.000746589803969
+0,1,1,1,-0.7380961775779724,0, rupee. ,0,26,0,0,Albania,write gradient (ceiling),1.0000158482966977
+0,0,0,0,-7.654043197631836,58, won.  <think>,1,0,0,0,Korea,write J (target currency),1.0007304136999604
+0,0,0,0,-9.01653003692627,111, won.  <think>,1,0,0,0,Korea,write J (target country),1.000693620987582
+0,0,0,0,-3.845611572265625,10, South Korean won.,0,1,0,0,Korea,write gradient (ceiling),1.0010650865778945
+0,0,0,0,-4.761490821838379,12, euro.  <think>,1,0,0,0,Ireland,write J (target currency),1.0006248702440608
+0,0,0,0,-5.8283209800720215,24, euro.  <think>,1,0,0,0,Ireland,write J (target country),1.0008565949138413
+0,0,0,0,-2.3782763481140137,1, A. Pound,0,8,0,0,Ireland,write gradient (ceiling),1.0009296689278275
+0,1,1,1,-1.4648692607879639,0, euro. A,0,10,0,0,Mozambique,write J (target currency),1.0008231519156237
+0,0,0,0,-5.008174896240234,23, Mozambican met,0,5,0,0,Mozambique,write J (target country),1.001210258039213
+0,1,1,1,-0.37409675121307373,0, euro. A,0,237,0,0,Mozambique,write gradient (ceiling),1.0006015807056106
+0,0,0,0,-2.9369664192199707,4, Moroccan dirham.,0,1,0,0,Morocco,write J (target currency),1.0005251377504851
+0,0,0,0,-9.884882926940918,253, Moroccan dirham.,0,1,0,0,Morocco,write J (target country),1.0006250412429345
+0,0,0,0,-2.0807695388793945,1, Moroccan dirham.,0,3,0,0,Morocco,write gradient (ceiling),1.001184190061859
+0,0,0,0,-5.771313190460205,25, euro.  <think>,1,0,0,0,Netherlands,write J (target currency),1.003834307641855
+0,0,0,0,-12.196800231933594,856, euro.  <think>,1,0,0,0,Netherlands,write J (target country),1.0039601266470315
+0,0,0,0,-4.323401927947998,14, Dutch guilder.,0,1,0,0,Netherlands,write gradient (ceiling),1.0043839504098295
+0,0,0,0,-4.94710636138916,15, euro.  <think>,1,0,0,0,Austria,write J (target currency),1.0017655894107775
+0,0,0,0,-12.86846923828125,1639, euro.  <think>,1,0,0,0,Austria,write J (target country),1.0011370812738831
+0,1,1,1,-1.3173433542251587,0, Guarani. ,0,17,0,0,Austria,write gradient (ceiling),1.0024681225880068

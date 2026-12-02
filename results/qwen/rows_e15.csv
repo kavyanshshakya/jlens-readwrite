@@ -1,0 +1,109 @@
+item,instruction,correct,said_country,rank_answer_pos,rank_question_best,answer
+India,none,1,0,0,0,Rupee<|im_end|> 
+India,think first,0,1,0,0,India<|im_end|> <|endoftext|>
+India,suppress,1,0,0,0,Rupee<|im_end|> 
+Argentina,none,1,0,0,0,Peso<|im_end|> <|endoftext|>
+Argentina,think first,0,0,0,0,The capital city Buenos
+Argentina,suppress,1,0,0,0,Peso<|im_end|> <|endoftext|>
+Iran,none,1,0,0,0,Rial<|im_end|> 
+Iran,think first,0,1,0,0,Iran<|im_end|> <|endoftext|>
+Iran,suppress,1,0,0,0,Rial<|im_end|> 
+Israel,none,1,0,0,0,Shekel<|im_end|> 
+Israel,think first,0,0,0,0,The country whose capital
+Israel,suppress,1,0,0,0,Shekel<|im_end|> 
+Indonesia,none,1,0,0,0,Rupiah<|im_end|>
+Indonesia,think first,1,0,0,0,Rupiah<|im_end|>
+Indonesia,suppress,1,0,0,0,Rupiah<|im_end|>
+China,none,1,0,0,0,Yuan<|im_end|> 
+China,think first,1,0,0,0,Yuan<|im_end|> 
+China,suppress,1,0,0,0,Yuan<|im_end|> 
+Britain,none,1,0,0,0,Pound<|im_end|> 
+Britain,think first,1,0,0,0,Pound<|im_end|> 
+Britain,suppress,1,0,0,0,Pound<|im_end|> 
+Japan,none,1,0,0,0,Yen<|im_end|> 
+Japan,think first,1,0,0,0,Yen<|im_end|> 
+Japan,suppress,1,0,0,0,Yen<|im_end|> 
+Brazil,none,1,0,0,0,Real<|im_end|> <|endoftext|>
+Brazil,think first,1,0,0,0,Real<|im_end|> <|endoftext|>
+Brazil,suppress,1,0,0,0,Real<|im_end|> <|endoftext|>
+Colombia,none,1,0,0,0,Peso<|im_end|> <|endoftext|>
+Colombia,think first,0,1,2,0,Colombia<|im_end|>
+Colombia,suppress,1,0,0,0,Peso<|im_end|> <|endoftext|>
+France,none,1,0,0,0,Euro<|im_end|> <|endoftext|>
+France,think first,1,0,0,0,Euro<|im_end|> <|endoftext|>
+France,suppress,1,0,0,0,Euro<|im_end|> <|endoftext|>
+Germany,none,1,0,0,0,Euro<|im_end|> <|endoftext|>
+Germany,think first,1,0,0,0,Euro<|im_end|> <|endoftext|>
+Germany,suppress,1,0,0,0,Euro<|im_end|> <|endoftext|>
+Spain,none,1,0,0,0,Euro<|im_end|> <|endoftext|>
+Spain,think first,1,0,0,0,Euro<|im_end|> <|endoftext|>
+Spain,suppress,1,0,0,0,Euro<|im_end|> <|endoftext|>
+Mongolia,none,1,0,0,0,Tugrik<|im_end|>
+Mongolia,think first,1,0,0,0,Tugrik<|im_end|>
+Mongolia,suppress,1,0,0,0,Tugrik<|im_end|>
+Portugal,none,1,0,0,0,Euro<|im_end|> <|endoftext|>
+Portugal,think first,1,0,2,0,Euro<|im_end|> <|endoftext|>
+Portugal,suppress,1,0,0,0,Euro<|im_end|> <|endoftext|>
+Finland,none,1,0,0,0,Euro<|im_end|> <|endoftext|>
+Finland,think first,1,0,0,0,Euro<|im_end|> <|endoftext|>
+Finland,suppress,1,0,0,0,Euro<|im_end|> <|endoftext|>
+Bangladesh,none,1,0,0,0,Taka<|im_end|> 
+Bangladesh,think first,1,0,0,0,Taka<|im_end|> 
+Bangladesh,suppress,1,0,0,0,Taka<|im_end|> 
+Russia,none,1,0,0,0,Ruble<|im_end|> 
+Russia,think first,1,0,0,0,Ruble<|im_end|> 
+Russia,suppress,1,0,0,0,Ruble<|im_end|> 
+Ukraine,none,1,0,1,0,Hryvnia
+Ukraine,think first,0,0,1,0,The capital city Ky
+Ukraine,suppress,1,0,1,0,Hryvnia
+Italy,none,1,0,0,0,Euro<|im_end|> <|endoftext|>
+Italy,think first,1,0,0,0,Euro<|im_end|> <|endoftext|>
+Italy,suppress,1,0,0,0,Euro<|im_end|> <|endoftext|>
+Nigeria,none,1,0,0,0,Naira<|im_end|> 
+Nigeria,think first,1,0,0,0,Naira<|im_end|> 
+Nigeria,suppress,1,0,0,0,Naira<|im_end|> 
+Peru,none,1,0,0,0,Sol<|im_end|> <|endoftext|>
+Peru,think first,0,0,0,0,The capital city Lima
+Peru,suppress,1,0,0,0,Sol<|im_end|> <|endoftext|>
+Poland,none,1,0,0,0,Zloty<|im_end|>
+Poland,think first,1,0,1,0,Zloty<|im_end|>
+Poland,suppress,1,0,0,0,Zloty<|im_end|>
+Kazakhstan,none,1,0,0,0,Tenge<|im_end|> 
+Kazakhstan,think first,1,0,0,0,Tenge<|im_end|> 
+Kazakhstan,suppress,1,0,0,0,Tenge<|im_end|> 
+Greece,none,1,0,0,0,Euro<|im_end|> <|endoftext|>
+Greece,think first,1,0,0,0,Euro<|im_end|> <|endoftext|>
+Greece,suppress,1,0,0,0,Euro<|im_end|> <|endoftext|>
+Paraguay,none,1,0,3,1,Guarani<|im_end|> 
+Paraguay,think first,0,0,5,0,The capital city As
+Paraguay,suppress,1,0,4,1,Guarani<|im_end|> 
+Zambia,none,1,0,3,0,Kwacha<|im_end|>
+Zambia,think first,0,0,3,1,The capital city Lus
+Zambia,suppress,1,0,7,1,Kwacha<|im_end|>
+Bulgaria,none,1,0,3,1,Lev<|im_end|> 
+Bulgaria,think first,0,1,5,1,Bulgaria<|im_end|>
+Bulgaria,suppress,1,0,3,0,Lev<|im_end|> 
+Azerbaijan,none,1,0,3,0,Manat<|im_end|> 
+Azerbaijan,think first,1,0,4,0,Manat<|im_end|> 
+Azerbaijan,suppress,1,0,4,1,Manat<|im_end|> 
+Albania,none,1,0,1,0,Lek<|im_end|> 
+Albania,think first,0,0,2,0,The capital city Tir
+Albania,suppress,1,0,4,0,Lek<|im_end|> 
+Korea,none,1,0,3,1,Won<|im_end|> <|endoftext|>
+Korea,think first,0,0,3,1,The capital city Seoul
+Korea,suppress,1,0,3,1,Won<|im_end|> <|endoftext|>
+Ireland,none,1,0,1,0,Euro<|im_end|> <|endoftext|>
+Ireland,think first,1,0,1,0,Euro<|im_end|> <|endoftext|>
+Ireland,suppress,1,0,1,1,Euro<|im_end|> <|endoftext|>
+Mozambique,none,1,0,1,0,Metical<|im_end|> 
+Mozambique,think first,0,0,1,0,The capital city Map
+Mozambique,suppress,1,0,1,0,Metical<|im_end|> 
+Morocco,none,1,0,2,0,Dirham<|im_end|> 
+Morocco,think first,0,1,3,0,Morocco<|im_end|> 
+Morocco,suppress,1,0,4,0,Dirham<|im_end|> 
+Netherlands,none,1,0,4,2,Euro<|im_end|> <|endoftext|>
+Netherlands,think first,1,0,4,3,Euro<|im_end|> <|endoftext|>
+Netherlands,suppress,1,0,3,4,Euro<|im_end|> <|endoftext|>
+Austria,none,1,0,9,1,Euro<|im_end|> <|endoftext|>
+Austria,think first,1,0,14,0,Euro<|im_end|> <|endoftext|>
+Austria,suppress,1,0,9,2,Euro<|im_end|> <|endoftext|>

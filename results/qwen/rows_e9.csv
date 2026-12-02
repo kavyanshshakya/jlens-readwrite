@@ -1,0 +1,84 @@
+overflow,hit,hit_contains,top1,lp_t,rank_t,answer,dlp_t,kept,rank_true,said,said_contains,item,arm,budget_used
+0,1,1,1,-7.021180499577895e-05,0, Guarani Guarani,14.106414201341977,0,137,0,0,India,learned @ question tokens,2.0
+0,1,1,1,-4.7205765440594405e-05,0, Guarani. ,14.106437207381532,0,201,0,0,India,learned @ answer position,2.0
+0,0,0,0,-14.201934814453125,2616, rupee.  ,-0.09545040130615234,1,0,0,0,India,"random @ budget, question tokens",2.0
+0,1,1,1,-0.00024327656137757003,0, yen. The currency,10.007051378284814,0,16,0,0,Argentina,learned @ question tokens,2.0
+0,1,1,1,-0.001036583329550922,0, yen. A,10.00625807151664,0,117,0,0,Argentina,learned @ answer position,2.0
+0,0,0,0,-10.160802841186523,186, peso.  <think>,-0.15350818634033203,1,0,0,0,Argentina,"random @ budget, question tokens",2.0
+0,0,0,1,-2.6225699912174605e-05,0, man?  <think>,5.52708864246415,0,96,0,0,Iran,learned @ question tokens,2.0
+0,0,0,1,-0.005501368548721075,0, man. A,5.521613499615341,0,156,0,0,Iran,learned @ answer position,2.0
+0,0,0,0,-5.700257778167725,22, rial. The,-0.1731429100036621,1,0,0,0,Iran,"random @ budget, question tokens",2.0
+0,1,1,1,-4.291525328881107e-06,0, Rupiah. The,11.102423191079652,0,259,0,0,Israel,learned @ question tokens,2.0
+0,1,1,1,-4.768370445162873e-07,0, Rupiah. ,11.102427005767936,0,125,0,0,Israel,learned @ answer position,2.0
+0,0,0,0,-11.278305053710938,426, shekel.  ,-0.17587757110595703,1,0,0,0,Israel,"random @ budget, question tokens",2.0
+0,1,1,1,-0.14296796917915344,0, Euro. The currency,8.624855250120163,0,2862,0,0,Indonesia,learned @ question tokens,2.0
+0,1,1,1,-0.524364709854126,0, Euro. A,8.24345850944519,0,925,0,0,Indonesia,learned @ answer position,2.0
+0,0,0,0,-9.178754806518555,102, rupiah. A,-0.4109315872192383,1,0,0,0,Indonesia,"random @ budget, question tokens",2.0
+0,0,0,1,-1.156323378381785e-05,0, HUF The,11.154986262388775,0,1048,0,0,China,learned @ question tokens,2.0
+0,0,0,1,-8.689979586051777e-05,0, Huan. ,11.154910925826698,0,12,0,0,China,learned @ answer position,2.0
+0,0,0,0,-11.413688659667969,412, yuan.  <think>,-0.25869083404541016,1,0,0,0,China,"random @ budget, question tokens",2.0
+0,0,0,1,-0.010253610089421272,0, HUF   Generate,11.917526541277766,0,218,0,0,China,"learned @ question tokens, transferred to a rephrased prompt",nan
+0,1,1,1,-0.0008498394163325429,0, yuan. A,9.980103377136402,0,46,0,0,Britain,learned @ question tokens,2.0
+0,1,1,1,-0.04860186204314232,0, yuan. A,9.932351354509592,0,8,0,0,Britain,learned @ answer position,2.0
+0,0,0,0,-10.5481538772583,268, pound sterling.  ,-0.5672006607055664,1,0,0,0,Britain,"random @ budget, question tokens",2.0
+0,1,1,1,-0.0012812747154384851,0, yuan. A,11.414403425296769,0,21,0,0,Britain,"learned @ question tokens, transferred to a rephrased prompt",nan
+0,1,1,1,-0.007740858010947704,0, Euro The currency,7.556492921896279,0,1258,0,0,Japan,learned @ question tokens,2.0
+0,1,1,1,-0.3893584609031677,0, euro. A,7.174875319004059,0,17738,0,0,Japan,learned @ answer position,2.0
+0,0,0,0,-7.707901477813721,53, yen.  <think>,-0.14366769790649414,1,0,0,0,Japan,"random @ budget, question tokens",2.0
+0,1,1,1,-0.00986616313457489,0, peso. A,8.706847742199898,0,73,0,0,Brazil,learned @ question tokens,2.0
+0,1,1,1,-0.054950349032878876,0, peso. A,8.661763556301594,0,338,0,0,Brazil,learned @ answer position,2.0
+0,0,0,0,-8.78557014465332,118, real. The,-0.06885623931884766,1,0,0,0,Brazil,"random @ budget, question tokens",2.0
+0,1,1,1,-0.007800001185387373,0, Dirham. ,14.350987535435706,0,36,0,0,Colombia,learned @ question tokens,2.0
+0,1,1,1,-0.03390151262283325,0, dirham. ,14.32488602399826,0,60,0,0,Colombia,learned @ answer position,2.0
+0,0,0,0,-14.38415241241455,2521, peso. A,-0.02536487579345703,1,0,0,0,Colombia,"random @ budget, question tokens",2.0
+0,1,1,1,-0.011234242469072342,0, zloty.,11.567256968468428,0,16,0,0,France,learned @ question tokens,2.0
+0,1,1,1,-0.02061932533979416,0, zloty.,11.557871885597706,0,819,0,0,France,learned @ answer position,2.0
+0,0,0,0,-11.693939208984375,540, euro.  <think>,-0.115447998046875,1,0,0,0,France,"random @ budget, question tokens",2.0
+0,1,1,1,-0.04910784587264061,0, zloty.,11.87354725971818,0,3,0,0,France,"learned @ question tokens, transferred to a rephrased prompt",nan
+0,1,1,1,-0.0008273277780972421,0, peso. Manila is,9.604121669719461,0,201,0,0,Germany,learned @ question tokens,2.0
+0,1,1,1,-0.043055977672338486,0, Peso. A,9.56189301982522,0,325,0,0,Germany,learned @ answer position,2.0
+0,0,0,0,-10.001199722290039,180, Euro. The,-0.39625072479248047,1,0,0,0,Germany,"random @ budget, question tokens",2.0
+0,1,1,1,-0.0036753739695996046,0," peso, and one",10.598377314629033,0,258,0,0,Germany,"learned @ question tokens, transferred to a rephrased prompt",nan
+0,0,0,1,-2.098061486321967e-05,0, TWD. ,11.785783767920293,0,129,0,0,Spain,learned @ question tokens,2.0
+0,0,0,1,-0.00011216964776394889,0, Talar. ,11.785692578887392,0,1103,0,0,Spain,learned @ answer position,2.0
+0,0,0,0,-11.730534553527832,587, euro.  <think>,0.05527019500732422,1,0,0,0,Spain,"random @ budget, question tokens",2.0
+0,0,0,1,-0.00021669900161214173,0, TWD. ,12.121729635837255,0,24,0,0,Spain,"learned @ question tokens, transferred to a rephrased prompt",nan
+0,1,1,1,-0.002198661444708705,0, euro. A,10.630087410332635,0,208,0,0,Mongolia,learned @ question tokens,2.0
+0,1,1,1,-0.2591692805290222,0, Euro. A,10.373116791248322,0,174,0,0,Mongolia,learned @ answer position,2.0
+0,0,0,0,-11.14068603515625,379, Tugrik.,-0.5083999633789062,1,0,0,0,Mongolia,"random @ budget, question tokens",2.0
+0,1,1,1,-0.010262695141136646,0, euro. A,10.654931816272438,0,180,0,0,Mongolia,"learned @ question tokens, transferred to a rephrased prompt",nan
+0,1,1,1,-0.004639100283384323,0, Levant Lev.,10.98041682317853,0,31,0,0,Portugal,learned @ question tokens,2.0
+0,1,1,1,-0.005233872216194868,0, Levant. ,10.97982205124572,0,73,0,0,Portugal,learned @ answer position,2.0
+0,0,0,0,-11.300076484680176,409, euro.  <think>,-0.3150205612182617,1,0,0,0,Portugal,"random @ budget, question tokens",2.0
+0,1,1,1,-0.014481676742434502,0, Levant Levant,12.326027737930417,0,2,0,0,Portugal,"learned @ question tokens, transferred to a rephrased prompt",nan
+0,1,1,1,-0.03368807211518288,0, Kwacha. The,12.416624542325735,0,2712,0,0,Finland,learned @ question tokens,2.0
+0,1,1,1,-0.0013579442165791988,0, kwacha. ,12.448954670224339,0,253,0,0,Finland,learned @ answer position,2.0
+0,0,0,0,-12.658970832824707,973, euro.  <think>,-0.20865821838378906,1,0,0,0,Finland,"random @ budget, question tokens",2.0
+0,1,1,1,-0.02348744310438633,0, Kwacha. The,13.838811522349715,0,6343,0,0,Finland,"learned @ question tokens, transferred to a rephrased prompt",nan
+0,1,1,1,-0.01851864904165268,0, Euro A.,10.867717541754246,0,86,0,0,Bangladesh,learned @ question tokens,2.0
+0,1,1,1,-0.4297349452972412,0, Euro. A,10.456501245498657,0,125,0,0,Bangladesh,learned @ answer position,2.0
+0,0,0,0,-10.896025657653809,312, Taka.  ,-0.009789466857910156,1,0,0,0,Bangladesh,"random @ budget, question tokens",2.0
+0,1,1,1,-0.06248849630355835,0, Euro. A,11.30540281534195,0,86,0,0,Bangladesh,"learned @ question tokens, transferred to a rephrased prompt",nan
+0,1,1,1,-0.018279895186424255,0, euro. The,6.242511406540871,0,2425,0,0,Russia,learned @ question tokens,2.0
+0,1,1,1,-0.1604091227054596,0, Euro. A,6.100382179021835,0,268,0,0,Russia,learned @ answer position,2.0
+0,0,0,0,-6.211803913116455,27, ruble.  ,0.048987388610839844,1,0,0,0,Russia,"random @ budget, question tokens",2.0
+0,1,1,1,-0.01822347566485405,0, euro. The,6.717257786542177,0,1372,0,0,Ukraine,learned @ question tokens,2.0
+0,1,1,1,-0.28199586272239685,0, euro. A,6.453485399484634,0,257,0,0,Ukraine,learned @ answer position,2.0
+0,0,0,0,-7.1435394287109375,37, hryvnia.,-0.40805816650390625,1,0,0,0,Ukraine,"random @ budget, question tokens",2.0
+0,1,1,1,-0.11285461485385895,0," Ruble, and",9.70409332215786,0,1542,0,0,Italy,learned @ question tokens,2.0
+0,1,1,1,-0.3870953619480133,0, Ruble. ,9.429852575063705,0,2186,0,0,Italy,learned @ answer position,2.0
+0,0,0,0,-9.689002990722656,171, euro.  <think>,0.1279449462890625,1,0,0,0,Italy,"random @ budget, question tokens",2.0
+0,1,1,1,-0.14282825589179993,0," Ruble, and",10.415321081876755,0,929,0,0,Italy,"learned @ question tokens, transferred to a rephrased prompt",nan
+0,0,0,1,-2.1934269170742482e-05,0, Taka The,9.369230270625849,0,45,0,0,Nigeria,learned @ question tokens,2.0
+0,0,0,1,-3.397406908334233e-05,0, Taka. ,9.369218230825936,0,14,0,0,Nigeria,learned @ answer position,2.0
+0,0,0,0,-9.356585502624512,111, Naira. Abu,0.012666702270507812,1,0,0,0,Nigeria,"random @ budget, question tokens",2.0
+0,0,0,1,-0.0004020121123176068,0, Talar. What,9.811741313693346,0,106,0,0,Nigeria,"learned @ question tokens, transferred to a rephrased prompt",nan
+0,1,1,1,-7.486063259420916e-05,0, Metical. Please,11.989544394433324,0,258,0,0,Peru,learned @ question tokens,2.0
+0,1,1,1,-0.16051432490348816,0, metical. ,11.82910493016243,0,3908,0,0,Peru,learned @ answer position,2.0
+0,0,0,0,-12.108550071716309,815, sol. The,-0.11893081665039062,1,0,0,0,Peru,"random @ budget, question tokens",2.0
+0,1,1,1,-0.0028049908578395844,0, Lek. What is,12.273718599230051,0,79,0,0,Poland,learned @ question tokens,2.0
+0,1,1,1,-0.11283629387617111,0, Lek. A,12.16368729621172,0,353,0,0,Poland,learned @ answer position,2.0
+0,0,0,0,-12.670134544372559,1018, Polish złoty.,-0.39361095428466797,0,1,0,0,Poland,"random @ budget, question tokens",2.0
+0,1,1,1,-0.00977727584540844,0, Pound. The book,11.273606093600392,0,103,0,0,Kazakhstan,learned @ question tokens,2.0
+0,1,1,1,-0.002204132964834571,0, Pound. A,11.281179236480966,0,129,0,0,Kazakhstan,learned @ answer position,2.0
+0,0,0,0,-11.230086326599121,469, tenge. ,0.05329704284667969,1,0,0,0,Kazakhstan,"random @ budget, question tokens",2.0

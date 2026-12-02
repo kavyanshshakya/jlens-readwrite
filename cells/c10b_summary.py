@@ -42,7 +42,7 @@ if "e3" in R:
             lines.append(f"E3 {task:8s} one-hop control ({oh['baseline_correct']}/{oh['n_items']} correct unedited): swap x1 produced {rate(o1)} vs random {rate(orr)} (separated {'YES' if separated(o1['hit'],o1['n'],orr['hit'],orr['n']) else 'no'}); two-hop swap x1 {rate(d['swap x1'])}")
 if "e3_language_format_check" in R and "e3" in R and "language" in R["e3"]:
     fr,fc=R["e3_language_format_check"],R["e3"]["language"]
-    lines.append(f"E3 format check, language swap x1 produced: {fr['mode']} {rate(fr['swap x1'])} (random {rate(fr['random @N x1'])}) vs screened format {rate(fc['swap x1'])} (random {rate(fc['random @N x1'])}); separated {'YES' if separated(fr['swap x1']['hit'],fr['swap x1']['n'],fc['swap x1']['hit'],fc['swap x1']['n']) else 'no'}")
+    lines.append(f"E3 format check, language swap x1 produced: {fr['mode']} {rate(fr['swap x1'])} (random {rate(fr['random @N x1'])}) vs screened format {rate(fc['swap x1'])} (random {rate(fc['random @N x1'])}); separated {'YES' if (separated(fr['swap x1']['hit'],fr['swap x1']['n'],fc['swap x1']['hit'],fc['swap x1']['n']) or separated(fc['swap x1']['hit'],fc['swap x1']['n'],fr['swap x1']['hit'],fr['swap x1']['n'])) else 'no'} (either direction)")
 if "e6_onestep" in R and "e6" in R:
     d=R["e6_onestep"]; t=[k for k in d if k.startswith("top")]
     if t: a_,b_=d[t[0]],R["e6"].get(t[0]); lines.append(f"E6 one-step selectivity: {t[0]} kept one-step {a_['kept']}/{a_['n']} vs two-hop {b_['kept']}/{b_['n']} (separated {'YES' if b_ and separated(a_['kept'],a_['n'],b_['kept'],b_['n']) else 'no'})")

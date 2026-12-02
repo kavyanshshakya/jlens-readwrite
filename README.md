@@ -4,22 +4,24 @@ A matched-norm audit of the Jacobian lens (Gurnee et al., 2026) as a read channe
 
 ## Layout
 - `DESIGN.md` — claims under test, threats to validity and the control for each, experiments, scoring, items, band, models, compute, figures, what is and is not claimed.
-- `notebooks/jlens_readwrite_qwen.ipynb`, `notebooks/jlens_readwrite_gemma.ipynb` — the study. One 80 GB GPU in bf16, about five to six hours each (rough). Identical cells; the Gemma copy sets `MODEL="gemma"` and skips E5 and E5b (no second public lens fit for Gemma).
+- `notebooks/jlens_readwrite_qwen.ipynb`, `notebooks/jlens_readwrite_gemma.ipynb` — the study. One 80 GB GPU in bf16; the Qwen run took 2.5 hours on an A100 80GB. Identical cells; the Gemma copy sets `MODEL="gemma"` and skips E5 and E5b (no second public lens fit for Gemma).
 - `cells/` — the notebook cells as plain files, for review and diffing.
 - `scripts/merge_models.py` — the cross-model table and figure, built from `results/<model>/results.json`.
 - `scripts/modal_run.py` — runs a notebook on a Modal A100 80GB (see below).
 - `results/` — one folder per model with every output of a run (see `results/README.md`).
 
 ## Running
-Top to bottom. Nothing below cell 2b runs if a test fails. Every constant is in `CONFIG` (cell 2) and recorded in `results.json`. The analysis plan and its thresholds are written to disk and hashed before any experiment runs, and `ANALYSIS_PLAN.json` is committed to this repository before the run. The paper's fixed band is the primary band; PIN also measures the workspace band per model as a sensitivity arm and selects the highest-loading items; E3c runs the complement. Outputs are saved to a folder named for the model: on Colab in Google Drive, on Modal Notebooks in the first attached volume.
+Top to bottom. Nothing below cell 2b runs if a test fails. Every constant is in `CONFIG` (cell 2) and recorded in `results.json`. The analysis plan and its thresholds are written to disk and hashed before any experiment runs, and `ANALYSIS_PLAN.json` is committed to this repository before the run. The paper's fixed band is the primary band; PIN also measures the workspace band per model as a sensitivity arm and selects the highest-loading items; E3c runs the complement. Outputs are saved to a folder named for the model: on Colab in Google Drive, on Modal in the attached volume.
 
 ## Running on Modal
 `scripts/modal_run.py` runs a notebook's code cells unchanged on a Modal A100 80GB and saves every output to the Modal volume `jlens`. The `check` stage runs the plan, tests and PIN; the `full` stage runs everything and stops before any experiment unless the plan it writes is byte-identical to `results/<model>/ANALYSIS_PLAN.json` in this repository.
 ```
 modal run scripts/modal_run.py --model qwen --stage check
-modal run --detach scripts/modal_run.py --model qwen --stage full
+modal deploy scripts/modal_run.py
+python -c "import modal; modal.Function.from_name('jlens-readwrite','run').spawn('qwen','full')"
 modal volume get jlens jlens_readwrite_qwen .
 ```
+The full stage is started with `deploy` and `spawn` so it keeps running when the local machine sleeps.
 
 ## What a run produces
 `results.json` (every table, configuration, provenance, elapsed minutes per cell, row reports), `items.json`, `ANALYSIS_PLAN.json`, `rows_*.csv` (one row per item and arm; every number in the summary can be recomputed from them), `SUMMARY.txt` (interval-separation verdicts, paired bootstrap differences, bootstrap intervals on medians), `figure_captions.json`, the figures as PNG and PDF, and `outputs_<model>.zip` holding all of it.

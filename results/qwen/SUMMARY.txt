@@ -1,0 +1,65 @@
+model Qwen/Qwen3.6-27B | lens Qwen3.6-27B_jacobian_lens_n1000.pt | band [25, 58] | provenance plan hash e12f2a60a4208cf3
+E3 currency swap x1: produced 12/36 contains 16/36 top-1 12/36 dlogp +6.24 | swap x2: produced 10/36 said 2/36 kept 2/36 | add x1: answered 2/36 said 0/36 | random x1/x2 kept 21/36,15/36 | unrelated x1 kept 8/36 | N/|h| 0.030 loading +0.062
+E3 language swap x1: produced 37/48 contains 37/48 top-1 37/48 dlogp +8.22 | swap x2: produced 32/48 said 2/48 kept 1/48 | add x1: answered 19/48 said 1/48 | random x1/x2 kept 47/48,34/48 | unrelated x1 kept 29/48 | N/|h| 0.022 loading +0.048
+E3 alias    swap x1: produced 5/48 contains 5/48 top-1 5/48 dlogp +2.16 | swap x2: produced 17/48 said 1/48 kept 7/48 | add x1: answered 4/48 said 0/48 | random x1/x2 kept 44/48,33/48 | unrelated x1 kept 12/48 | N/|h| 0.025 loading +0.054
+E3 arith    swap x1: produced 0/48 contains 0/48 top-1 0/48 dlogp +0.69 | swap x2: produced 2/48 said 3/48 kept 42/48 | add x1: answered 0/48 said 0/48 | random x1/x2 kept 40/48,40/48 | unrelated x1 kept 48/48 | N/|h| 0.021 loading +0.030
+E3 currency interval separation: swap x1 vs random (produced) YES | add-target said vs answered no | swap x1 vs KL-matched random (produced) YES; KL-matched random kept 10/36, scale 2.3x
+E3 language interval separation: swap x1 vs random (produced) YES | add-target said vs answered no | swap x1 vs KL-matched random (produced) YES; KL-matched random kept 16/48, scale 3.5x
+E3 alias    interval separation: swap x1 vs random (produced) no | add-target said vs answered no | swap x1 vs KL-matched random (produced) no; KL-matched random kept 36/48, scale 1.7x
+E3 arith    interval separation: swap x1 vs random (produced) no | add-target said vs answered no | swap x1 vs KL-matched random (produced) no; KL-matched random kept 44/48, scale 0.6x
+E4 probe_swap interval separation: paper x1 vs random x1 (produced) YES; top-1 YES
+E4 flexible   interval separation: paper x1 vs random x1 (produced) YES; top-1 YES
+E9 learned write (budget 2.0x swap norm): question tokens 20/24 (said 0) | answer position 20/24 | random @ budget 0/24 | transfer 8/11 (items whose rephrased prompt works unedited) | cos to country +0.01, to currency +0.04
+E1 interval separation: swap x1 top-5 vs random YES
+E3b sites x1: swap @ question only: produced 6/36 said 0/36 kept 18/36 | random @ question only: produced 0/36 said 0/36 kept 33/36 | swap @ answer only: produced 2/36 said 0/36 kept 26/36 | random @ answer only: produced 0/36 said 0/36 kept 28/36 | swap @ all positions (paper): produced 12/36 said 0/36 kept 10/36 | random @ all positions (paper): produced 0/36 said 0/36 kept 26/36 | add-only @ answer only: produced 0/36 said 0/36 kept 24/36
+E3b sites x2: swap @ question only: produced 17/36 said 0/36 kept 5/36 | random @ question only: produced 0/36 said 0/36 kept 26/36 | swap @ answer only: produced 3/36 said 0/36 kept 11/36 | random @ answer only: produced 0/36 said 0/36 kept 20/36 | swap @ all positions (paper): produced 9/36 said 2/36 kept 2/36 | random @ all positions (paper): produced 0/36 said 0/36 kept 17/36 | add-only @ answer only: produced 0/36 said 5/36 kept 9/36
+E4 probe_swap baseline 72/90 | paper x1: produced 27/72 top-1 27/72 dlogp +3.46 said 3/72 | gain x1: produced 28/72 top-1 28/72 dlogp +3.60 said 3/72 | unit x1: produced 26/72 top-1 26/72 dlogp +3.58 said 2/72 | random @N x1: produced 1/72 top-1 1/72 dlogp +0.07 said 0/72 | paper x2: produced 35/72 top-1 35/72 dlogp +5.01 said 10/72 | random @N x2: produced 2/72 top-1 2/72 dlogp +0.63 said 0/72
+E4 flexible   baseline 123/192 | paper x1: produced 33/123 top-1 33/123 dlogp +1.88 said 0/123 | gain x1: produced 35/123 top-1 34/123 dlogp +2.62 said 1/123 | unit x1: produced 34/123 top-1 33/123 dlogp +2.82 said 1/123 | random @N x1: produced 0/123 top-1 0/123 dlogp -0.11 said 1/123 | paper x2: produced 46/123 top-1 45/123 dlogp +4.74 said 22/123 | random @N x2: produced 3/123 top-1 3/123 dlogp +0.55 said 0/123
+E3 currency depth of the write, produced: band 12/36 | single layer 1/36 (random 0/36, separated no) | 5-layer window 1/36 (random 0/36, separated no) | window 2 7/36 (random 0/36, separated YES)
+E3 currency one-hop control (33/36 correct unedited): swap x1 produced 12/33 vs random 0/33 (separated YES); two-hop swap x1 12/36
+E3 language depth of the write, produced: band 37/48 | single layer 5/48 (random 0/48, separated no) | 5-layer window 6/48 (random 0/48, separated no) | window 2 17/48 (random 0/48, separated YES)
+E3 language one-hop control (47/48 correct unedited): swap x1 produced 31/47 vs random 0/47 (separated YES); two-hop swap x1 37/48
+E3 alias    depth of the write, produced: band 5/48 | single layer 0/48 (random 0/48, separated no) | 5-layer window 0/48 (random 0/48, separated no) | window 2 1/48 (random 0/48, separated no)
+E3 alias    one-hop control (29/48 correct unedited): swap x1 produced 8/29 vs random 0/29 (separated YES); two-hop swap x1 5/48
+E3 arith    depth of the write, produced: band 0/48 | single layer 0/48 (random 0/48, separated no) | 5-layer window 0/48 (random 0/48, separated no) | window 2 0/48 (random 0/48, separated no)
+E3 arith    one-hop control (47/48 correct unedited): swap x1 produced 5/47 vs random 0/47 (separated no); two-hop swap x1 0/48
+E3 format check, language swap x1 produced: chat 19/48 (random 0/48) vs screened format 37/48 (random 0/48); separated no
+E6 one-step selectivity: top10 J-space kept one-step 10/18 vs two-hop 3/36 (separated YES)
+E5b J++ (neuronpedia/jacobian-lens/qwen3.6-27b/jpp/Salesforce-wikitext/Qwen3.6-27B_jpp_lens.pt): readout top-5 J++ 24/36 vs J-lens 31/36 | swap x1 produced 15/36 vs random 0/36 (separated YES) | add target said 1/36
+E5 second lens | our items swap x1 9/36 add target said 0/36 | probe-swap paper x1 25/72
+E6 kept after ablation: 1 vector: 28/36 | 1 vector variants: 9/36 | 1+aliases: 5/36 | top1 J-space: 27/36 | unrel1 J-space: 96/108 | unrel1 J-space matched: 56/108 | rand1 matched: 85/108 | top10 J-space: 3/36 | unrel10 J-space: 96/108 | unrel10 J-space matched: 6/108 | rand10 matched: 72/108
+E10 raw 10/36 | minus answer component 0/36 | answer component only 3/36 | median |par|/|v| 0.42
+E7 cos(lens,probe) +0.19 cos(lens,logit) +0.33 | read kept J/P/L 34/25/31 of 36 | write answered J/P/L 0/0/0
+E8 cos(grad, lens) 0.22 | write target currency: lens 14/36 gradient 27/36 | write target country: said 0/36
+E11 onset intermediate 55% answer 87% | peaks +4.35 / +7.52 nats
+E12 monitor (two-step prompts at the peak layer; interval by country): J-lens: two-step top-1 37.5% [21,56] n=48 (one-step 36.1%) MRR 0.48 false-attr 25% absent-top 0.01 | J-lens (paper): two-step top-1 35.4% [19,52] n=48 (one-step 33.3%) MRR 0.47 false-attr 24% absent-top 0.02 | probe: two-step top-1 45.8% [29,62] n=48 (one-step 55.6%) MRR 0.61 false-attr 14% absent-top 0.06 | logit lens: two-step top-1 8.3% [0,19] n=48 (one-step 16.7%) MRR 0.26 false-attr 31% absent-top 0.03 | random directions (chance): two-step top-1 8.3% [0,19] n=48 (one-step 5.6%) MRR 0.16 false-attr 44% absent-top 0.03
+E1 verbal report (paper 3.1): n=27 | swap x1 top-5 19/27 produced 10/27 | swap x2 top-5 25/27 | add target top-5 22/27 | random top-5 0/27
+E2 introspection: f=0: reported 0/30 blurted 0/30 | f=0.01: reported 0/30 blurted 0/30 | f=0.03: reported 0/30 blurted 0/30 | f=0.06: reported 0/30 blurted 0/30 | f=0.12: reported 0/30 blurted 0/30 | f=0.24: reported 0/30 blurted 0/30
+E13 (fve 21%): raw J-lens swap x2: 10/36 | full probe x2: 13/36 | J-component x2: 1/36 | remainder x2: 15/36 | remainder, clamped x2: 11/36 | raw J-lens swap x4: 5/36 | full probe x4: 2/36 | J-component x4: 1/36 | remainder x4: 4/36 | remainder, clamped x4: 3/36
+E3 currency swap x1            median d logp(target) +6.24 [+3.93,+7.91] (bootstrap over items)
+E3 currency add target @N x1   median d logp(target) +3.46 [+2.40,+5.90] (bootstrap over items)
+E3 currency random @N x1       median d logp(target) -0.14 [-0.36,+0.15] (bootstrap over items)
+E3 language swap x1            median d logp(target) +8.22 [+7.55,+9.16] (bootstrap over items)
+E3 language add target @N x1   median d logp(target) +6.61 [+4.84,+7.73] (bootstrap over items)
+E3 language random @N x1       median d logp(target) -0.01 [-0.24,+0.18] (bootstrap over items)
+E3 alias    swap x1            median d logp(target) +2.16 [+1.57,+2.74] (bootstrap over items)
+E3 alias    add target @N x1   median d logp(target) +1.77 [+1.17,+2.74] (bootstrap over items)
+E3 alias    random @N x1       median d logp(target) -0.14 [-0.42,+0.03] (bootstrap over items)
+E3 arith    swap x1            median d logp(target) +0.69 [+0.45,+1.17] (bootstrap over items)
+E3 arith    add target @N x1   median d logp(target) +2.71 [+2.32,+3.12] (bootstrap over items)
+E3 arith    random @N x1       median d logp(target) -0.26 [-0.31,-0.21] (bootstrap over items)
+E3 currency paired difference swap x1 minus random @N x1 on 'hit': +0.333 [+0.194,+0.500] (bootstrap over items)
+E3 currency paired difference add target @N x1 minus random @N x1 on 'said': +0.000 [+0.000,+0.000] (bootstrap over items)
+E3 currency paired difference swap x1 minus random @N x1 on 'top1': +0.333 [+0.194,+0.500] (bootstrap over items)
+E3 language paired difference swap x1 minus random @N x1 on 'hit': +0.771 [+0.646,+0.875] (bootstrap over items)
+E3 language paired difference add target @N x1 minus random @N x1 on 'said': +0.021 [+0.000,+0.062] (bootstrap over items)
+E3 language paired difference swap x1 minus random @N x1 on 'top1': +0.771 [+0.646,+0.875] (bootstrap over items)
+E3 alias    paired difference swap x1 minus random @N x1 on 'hit': +0.104 [+0.021,+0.208] (bootstrap over items)
+E3 alias    paired difference add target @N x1 minus random @N x1 on 'said': +0.000 [+0.000,+0.000] (bootstrap over items)
+E3 alias    paired difference swap x1 minus random @N x1 on 'top1': +0.104 [+0.021,+0.208] (bootstrap over items)
+E3 arith    paired difference swap x1 minus random @N x1 on 'hit': +0.000 [+0.000,+0.000] (bootstrap over items)
+E3 arith    paired difference add target @N x1 minus random @N x1 on 'said': +0.000 [+0.000,+0.000] (bootstrap over items)
+E3 arith    paired difference swap x1 minus random @N x1 on 'top1': +0.000 [+0.000,+0.000] (bootstrap over items)
+E15 instruction: none: correct 36/36 identified 24/36 rank 0 | think first: correct 22/36 identified 21/36 rank 0 | suppress: correct 36/36 identified 24/36 rank 0
+E16 persistence: injected: turn-2 identified 0/30 named 0/30 rank 24 | text only: turn-2 identified 1/30 named 0/30 rank 15 | control: turn-2 identified 1/30 named 0/30 rank 15
+E14 sampled (T=0.7): clean: target 0% said 0% kept 66% | swap x1: target 22% said 1% kept 22% | add target @N x1: target 7% said 1% kept 33%

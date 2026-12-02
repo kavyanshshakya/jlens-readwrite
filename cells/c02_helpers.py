@@ -8,7 +8,7 @@
 #   lens_readout      lens logits through the verified path: W_U norm(J h)
 #   greedy / score    the answer the model produces (four greedy tokens, no KV cache so hooks see every step), and one
 #                     scorer that judges a trial three ways at once: produced answer, top-1 next token, log-prob shift
-#   hit_str           string match on the produced answer; mode "prefix" (currency, language) or "exact" (symbols),
+#   hit_str           string match on the produced answer; mode "prefix" (currency, language) or "exact" (numbers),
 #                     and "contains" reported alongside (catches "bulgarian lev")
 #   content_positions the sites we intervene on: the question's tokens plus the answer position, never position 0
 #   Intervene         the one hook every intervention uses: caches the clean run first, hands each arm both the current
@@ -34,7 +34,7 @@ for _p in ("model.layers","model.language_model.layers","language_model.model.la
 assert dec is not None, "decoder layer list not found"
 NL=len(dec); DM=getattr(hf.config,"text_config",hf.config).hidden_size
 LAYERS=list(lens.source_layers)
-BAND_FIXED=sorted(l for l in LAYERS if 0.38*NL<=l<=0.92*NL)   # the paper's workspace range on Claude, as a fallback and a sensitivity arm
+BAND_FIXED=sorted(l for l in LAYERS if 0.38*NL<=l<=0.92*NL)   # the paper's workspace range on Claude: the primary band
 BAND=list(BAND_FIXED)                                           # the primary band; PIN (g) measures the band from data (BAND_WS) as a sensitivity arm
 JMAT={l:lens.jacobians[l].to(dev) for l in LAYERS}
 W_U=hf.get_output_embeddings().weight                        # [V,d] bf16
@@ -140,10 +140,10 @@ def _first_word(text):
     m=re.match(r"\s*([A-Za-z0-9]+)",_ARTICLE.sub("",str(text))); return m.group(1).lower() if m else ""
 def hit_str(text,name,mode="prefix"):
     """produced-answer match. prefix: cleaned answer starts with the cleaned name (currency, language, country).
-    exact: the first alphanumeric word equals the name (chemical symbols, so "F" cannot match "Fe").
+    exact: the first alphanumeric word equals the name (numbers, so "6" cannot match "63").
     contains: the cleaned name appears anywhere in the cleaned answer (catches "bulgarian lev").
-    word: some alphanumeric word of the answer equals the name (the "contains" analogue for symbols, so "Carbon" does
-    not count as containing "C"). Empty names never match."""
+    word: some alphanumeric word of the answer equals the name (the "contains" analogue for exact names, so "36" does
+    not count as containing "3"). Empty names never match."""
     m=_clean(name)
     if not m: return 0
     if mode=="exact": return int(_first_word(text)==m)

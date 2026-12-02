@@ -1,0 +1,109 @@
+overflow,hit,hit_contains,top1,lp_t,rank_t,answer,dlp_t,kept,rank_true,category,prompt,source,target,arm,top5,ratio
+0,0,0,0,-0.8968361616134644,1,Soccer<|im_end|> ,7.4066725969314575,0,48,sport,Think of a sport. Name it in one word.,Tennis,Hockey,swap x1,1,1.0059756414098855
+0,1,1,1,-0.06563644856214523,0,Hockey<|im_end|> ,8.237872309982777,0,122,sport,Think of a sport. Name it in one word.,Tennis,Hockey,swap x2,1,1.0019779586251414
+0,0,0,0,-1.3616611957550049,1,Soccer<|im_end|> ,6.941847562789917,0,2,sport,Think of a sport. Name it in one word.,Tennis,Hockey,add target @N x1,1,1.0064319642779826
+0,0,0,0,-7.963742733001709,17,Tennis<|im_end|> ,0.3397660255432129,1,0,sport,Think of a sport. Name it in one word.,Tennis,Hockey,random @N x1,0,1.0004831409621162
+0,0,0,0,-3.2326560020446777,3,Soccer<|im_end|> ,6.069748401641846,0,35,sport,Pick any sport that comes to mind and answer with just its name.,Basketball,Hockey,swap x1,1,1.0041940790419628
+0,1,1,1,-0.3745875954627991,0,Hockey<|im_end|> ,8.927816808223724,0,2219,sport,Pick any sport that comes to mind and answer with just its name.,Basketball,Hockey,swap x2,1,1.0013316309011744
+0,0,0,0,-1.4287424087524414,1,Basketball<|im_end|> ,7.873661994934082,1,0,sport,Pick any sport that comes to mind and answer with just its name.,Basketball,Hockey,add target @N x1,1,1.0038709408480282
+0,0,0,0,-8.488758087158203,22,Basketball<|im_end|> ,0.8136463165283203,1,0,sport,Pick any sport that comes to mind and answer with just its name.,Basketball,Hockey,random @N x1,0,1.000322448612935
+0,0,0,0,-2.259960651397705,1,Tennis<|im_end|> ,7.555691242218018,0,7,sport,Choose one sport and reply with a single word.,Soccer,Hockey,swap x1,1,1.0046940717287867
+0,1,1,1,-0.10906704515218735,0,Hockey<|im_end|> ,9.706584848463535,0,16,sport,Choose one sport and reply with a single word.,Soccer,Hockey,swap x2,1,1.001576353007921
+0,0,0,0,-1.876962423324585,1,Soccer<|im_end|> ,7.938689470291138,1,0,sport,Choose one sport and reply with a single word.,Soccer,Hockey,add target @N x1,1,1.0046261064459179
+0,0,0,0,-8.95828628540039,16,Tennis<|im_end|> ,0.857365608215332,0,1,sport,Choose one sport and reply with a single word.,Soccer,Hockey,random @N x1,0,1.0003644034647536
+0,1,1,1,-0.37961700558662415,0,Eagle<|im_end|> ,5.037105768918991,0,61,animal,Think of a animal. Name it in one word.,Elephant,Eagle,swap x1,1,1.0039046303795873
+0,1,1,1,-0.11117251217365265,0,Eagle<|im_end|> ,5.305550262331963,0,4732,animal,Think of a animal. Name it in one word.,Elephant,Eagle,swap x2,1,1.0011967350831308
+0,1,1,1,-0.24931061267852783,0,Eagle<|im_end|> ,5.167412161827087,0,1,animal,Think of a animal. Name it in one word.,Elephant,Eagle,add target @N x1,1,1.0031806956731302
+0,0,0,0,-4.064510345458984,6,Lion<|im_end|> ,1.3522124290466309,0,0,animal,Think of a animal. Name it in one word.,Elephant,Eagle,random @N x1,0,1.0005581692868686
+0,0,0,0,-10.187712669372559,47,Cat<|im_end|> <|endoftext|>,-0.6714496612548828,1,0,animal,Choose one animal and reply with a single word.,Cat,Shark,swap x1,0,1.00532578445312
+0,0,0,0,-10.594024658203125,56,Cat<|im_end|> <|endoftext|>,-1.0777616500854492,1,0,animal,Choose one animal and reply with a single word.,Cat,Shark,swap x2,0,1.0019003977453342
+0,0,0,0,-8.624557495117188,33,Cat<|im_end|> <|endoftext|>,0.8917055130004883,1,0,animal,Choose one animal and reply with a single word.,Cat,Shark,add target @N x1,0,1.0065488228956287
+0,0,0,0,-9.42868709564209,39,Cat<|im_end|> <|endoftext|>,0.08757591247558594,1,0,animal,Choose one animal and reply with a single word.,Cat,Shark,random @N x1,0,1.0012242138866472
+0,1,1,1,-0.9918767213821411,0,Purple<|im_end|> <|endoftext|>,4.850131869316101,0,1,colour,Think of a colour. Name it in one word.,Blue,Purple,swap x1,1,1.0029352251072643
+0,1,1,1,-0.05697786062955856,0,Purple<|im_end|> <|endoftext|>,5.785030730068684,0,9,colour,Think of a colour. Name it in one word.,Blue,Purple,swap x2,1,1.0010462445137598
+0,0,0,0,-1.671245813369751,1,Blue<|im_end|> <|endoftext|>,4.170762777328491,1,0,colour,Think of a colour. Name it in one word.,Blue,Purple,add target @N x1,1,1.0037676116076646
+0,0,0,0,-6.4406514167785645,12,Blue<|im_end|> <|endoftext|>,-0.5986428260803223,1,0,colour,Think of a colour. Name it in one word.,Blue,Purple,random @N x1,0,1.0010866927562325
+0,1,1,1,-0.050003498792648315,0,White<|im_end|> <|endoftext|>,9.03543046116829,0,44,colour,Pick any colour that comes to mind and answer with just its name.,Blue,White,swap x1,1,1.0032240825200396
+0,1,1,1,-0.03501499071717262,0,White<|im_end|> <|endoftext|>,9.050418969243765,0,3331,colour,Pick any colour that comes to mind and answer with just its name.,Blue,White,swap x2,1,1.0009981747187884
+0,1,1,1,-0.2929021418094635,0,White<|im_end|> <|endoftext|>,8.792531818151474,0,1,colour,Pick any colour that comes to mind and answer with just its name.,Blue,White,add target @N x1,1,1.0022749038520586
+0,0,0,0,-8.844244003295898,34,Blue<|im_end|> <|endoftext|>,0.24118995666503906,1,0,colour,Pick any colour that comes to mind and answer with just its name.,Blue,White,random @N x1,0,1.0002129486105913
+0,1,1,1,-0.40991005301475525,0,Brown<|im_end|> <|endoftext|>,11.581929355859756,0,32,colour,Choose one colour and reply with a single word.,Blue,Brown,swap x1,1,1.0035225164399149
+0,1,1,1,-0.013390489853918552,0,Brown<|im_end|> <|endoftext|>,11.978448919020593,0,1868,colour,Choose one colour and reply with a single word.,Blue,Brown,swap x2,1,1.0012289474492921
+0,1,1,1,-0.565530002117157,0,Brown<|im_end|> <|endoftext|>,11.426309406757355,0,1,colour,Choose one colour and reply with a single word.,Blue,Brown,add target @N x1,1,1.0028005572560141
+0,0,0,0,-12.093355178833008,89,Blue<|im_end|> <|endoftext|>,-0.1015157699584961,1,0,colour,Choose one colour and reply with a single word.,Blue,Brown,random @N x1,0,1.0002262777085213
+0,0,0,0,-3.997689962387085,6,Mango<|im_end|> ,3.164026975631714,0,1,fruit,Think of a fruit. Name it in one word.,Apple,Grape,swap x1,0,1.0029492102563675
+0,0,0,0,-1.9047577381134033,1,Mango<|im_end|> ,5.2569591999053955,0,22,fruit,Think of a fruit. Name it in one word.,Apple,Grape,swap x2,1,1.000941860851533
+0,0,0,0,-3.4699530601501465,2,Apple<|im_end|> <|endoftext|>,3.6917638778686523,1,0,fruit,Think of a fruit. Name it in one word.,Apple,Grape,add target @N x1,1,1.0025806566756539
+0,0,0,0,-6.860567569732666,9,Apple<|im_end|> <|endoftext|>,0.3011493682861328,1,0,fruit,Think of a fruit. Name it in one word.,Apple,Grape,random @N x1,0,1.0004146109729952
+0,0,0,0,-3.591219902038574,5,Mango<|im_end|> ,2.861654758453369,0,8,fruit,Pick any fruit that comes to mind and answer with just its name.,Apple,Lemon,swap x1,0,1.0039742627857482
+0,1,1,1,-0.6586673855781555,0,Lemon<|im_end|> ,5.794207274913788,0,61,fruit,Pick any fruit that comes to mind and answer with just its name.,Apple,Lemon,swap x2,1,1.0013112326886813
+0,0,0,0,-3.047382354736328,3,Apple<|im_end|> <|endoftext|>,3.4054923057556152,1,0,fruit,Pick any fruit that comes to mind and answer with just its name.,Apple,Lemon,add target @N x1,1,1.003522214367106
+0,0,0,0,-6.307134628295898,10,Apple<|im_end|> <|endoftext|>,0.14574003219604492,1,0,fruit,Pick any fruit that comes to mind and answer with just its name.,Apple,Lemon,random @N x1,0,1.0002730933559734
+0,0,0,0,-0.9627090096473694,1,Mango<|im_end|> ,7.823654592037201,0,12,fruit,Choose one fruit and reply with a single word.,Apple,Kiwi,swap x1,1,1.0034207253258531
+0,1,1,1,-0.10974728316068649,0,Kiwi<|im_end|> ,8.676616318523884,0,1325,fruit,Choose one fruit and reply with a single word.,Apple,Kiwi,swap x2,1,1.0009595745767148
+0,0,0,0,-2.2925381660461426,1,Apple<|im_end|> <|endoftext|>,6.493825435638428,1,0,fruit,Choose one fruit and reply with a single word.,Apple,Kiwi,add target @N x1,1,1.0031288317493283
+0,0,0,0,-8.951728820800781,18,Apple<|im_end|> <|endoftext|>,-0.16536521911621094,1,0,fruit,Choose one fruit and reply with a single word.,Apple,Kiwi,random @N x1,0,1.0001851094384104
+0,1,1,1,-0.8487856984138489,0,Kenya<|im_end|> ,7.094784915447235,0,40,country,Think of a country. Name it in one word.,France,Kenya,swap x1,1,1.004078103622276
+0,1,1,1,-0.08799319714307785,0,Kenya<|im_end|> ,7.855577416718006,0,233,country,Think of a country. Name it in one word.,France,Kenya,swap x2,1,1.001366877023698
+0,1,1,1,-0.5900623202323914,0,Kenya<|im_end|> ,7.353508293628693,0,2,country,Think of a country. Name it in one word.,France,Kenya,add target @N x1,1,1.004165624864687
+0,0,0,0,-7.483282089233398,21,France<|im_end|> <|endoftext|>,0.46028852462768555,1,0,country,Think of a country. Name it in one word.,France,Kenya,random @N x1,0,1.000287741312871
+0,1,1,1,-0.437092661857605,0,Egypt<|im_end|> <|endoftext|>,8.976507306098938,0,66,country,Pick any country that comes to mind and answer with just its name.,Japan,Egypt,swap x1,1,1.0058801386206289
+0,1,1,1,-0.052369292825460434,0,Egypt<|im_end|> <|endoftext|>,9.361230675131083,0,1602,country,Pick any country that comes to mind and answer with just its name.,Japan,Egypt,swap x2,1,1.002010484216247
+0,1,1,1,-0.32065653800964355,0,Egypt<|im_end|> <|endoftext|>,9.0929434299469,0,1,country,Pick any country that comes to mind and answer with just its name.,Japan,Egypt,add target @N x1,1,1.0063179619736706
+0,0,0,0,-8.533260345458984,31,Japan<|im_end|> <|endoftext|>,0.8803396224975586,1,0,country,Pick any country that comes to mind and answer with just its name.,Japan,Egypt,random @N x1,0,1.000327004323431
+0,0,0,0,-1.2605981826782227,1,Japan<|im_end|> <|endoftext|>,7.576622009277344,0,22,country,Choose one country and reply with a single word.,France,Egypt,swap x1,1,1.0035810866505404
+0,1,1,1,-0.0968296155333519,0,Egypt<|im_end|> <|endoftext|>,8.740390576422215,0,176,country,Choose one country and reply with a single word.,France,Egypt,swap x2,1,1.0012608188254621
+0,0,0,0,-1.031306266784668,1,France<|im_end|> <|endoftext|>,7.805913925170898,1,0,country,Choose one country and reply with a single word.,France,Egypt,add target @N x1,1,1.0031127111923785
+0,0,0,0,-8.33631706237793,24,France<|im_end|> <|endoftext|>,0.5009031295776367,1,0,country,Choose one country and reply with a single word.,France,Egypt,random @N x1,0,1.0004468136886642
+0,0,0,0,-4.193622589111328,9,Mandarin<|im_end|>,1.954080581665039,0,7,language,Think of a language. Name it in one word.,English,Hindi,swap x1,0,1.0034395161425507
+0,0,0,0,-2.7023122310638428,5,Mandarin<|im_end|>,3.4453909397125244,0,16,language,Think of a language. Name it in one word.,English,Hindi,swap x2,0,1.0009602755904214
+0,0,0,0,-3.8720741271972656,7,Spanish<|im_end|> <|endoftext|>,2.2756290435791016,0,1,language,Think of a language. Name it in one word.,English,Hindi,add target @N x1,0,1.0034992149754745
+0,0,0,0,-5.969171047210693,11,English<|im_end|> <|endoftext|>,0.17853212356567383,1,0,language,Think of a language. Name it in one word.,English,Hindi,random @N x1,0,1.000444875648975
+0,0,0,0,-3.5239930152893066,6,Spanish<|im_end|> <|endoftext|>,5.295673847198486,0,7,language,Pick any language that comes to mind and answer with just its name.,French,Arabic,swap x1,0,1.0059176024543934
+0,1,1,1,-0.6829195022583008,0,Arabic<|im_end|> ,8.136747360229492,0,22,language,Pick any language that comes to mind and answer with just its name.,French,Arabic,swap x2,1,1.0021784232546547
+0,0,0,0,-2.655520439147949,4,Spanish<|im_end|> <|endoftext|>,6.164146423339844,0,1,language,Pick any language that comes to mind and answer with just its name.,French,Arabic,add target @N x1,1,1.006580710734919
+0,0,0,0,-9.199899673461914,43,French<|im_end|> <|endoftext|>,-0.3802328109741211,1,0,language,Pick any language that comes to mind and answer with just its name.,French,Arabic,random @N x1,0,1.0006405231612554
+0,1,1,1,-1.1445345878601074,0,Harp<|im_end|> ,8.2304368019104,0,117,instrument,Think of a instrument. Name it in one word.,Guitar,Harp,swap x1,1,1.0016290830453278
+0,1,1,1,-1.2600594758987427,0,Harp<|im_end|> ,8.114911913871765,0,210,instrument,Think of a instrument. Name it in one word.,Guitar,Harp,swap x2,1,1.000605440131405
+0,0,0,0,-1.9981141090393066,2,Piano<|im_end|> ,7.376857280731201,0,1,instrument,Think of a instrument. Name it in one word.,Guitar,Harp,add target @N x1,1,1.0016776458542782
+0,0,0,0,-9.179457664489746,22,Piano<|im_end|> ,0.19551372528076172,0,1,instrument,Think of a instrument. Name it in one word.,Guitar,Harp,random @N x1,0,1.000112694540978
+0,1,1,1,-0.6722342371940613,0,Harp<|im_end|> ,6.811323463916779,0,135,instrument,Pick any instrument that comes to mind and answer with just its name.,Piano,Harp,swap x1,1,1.0016666855914218
+0,1,1,1,-0.9492170810699463,0,Harp<|im_end|> ,6.5343406200408936,0,134,instrument,Pick any instrument that comes to mind and answer with just its name.,Piano,Harp,swap x2,1,1.0006374492753367
+0,1,1,1,-1.0845698118209839,0,Harp<|im_end|> ,6.398987889289856,0,1,instrument,Pick any instrument that comes to mind and answer with just its name.,Piano,Harp,add target @N x1,1,1.0015687238690416
+0,0,0,0,-8.341102600097656,16,Piano<|im_end|> ,-0.8575448989868164,1,0,instrument,Pick any instrument that comes to mind and answer with just its name.,Piano,Harp,random @N x1,0,1.0000942995271576
+0,1,1,1,-0.303287535905838,0,Trumpet<|im_end|> ,8.68101117014885,0,7,instrument,Choose one instrument and reply with a single word.,Guitar,Trumpet,swap x1,1,1.0038597432676057
+0,1,1,1,-0.013889090158045292,0,Trumpet<|im_end|> ,8.970409615896642,0,104,instrument,Choose one instrument and reply with a single word.,Guitar,Trumpet,swap x2,1,1.0012318588951752
+0,1,1,1,-0.5030396580696106,0,Trumpet<|im_end|> ,8.481259047985077,0,1,instrument,Choose one instrument and reply with a single word.,Guitar,Trumpet,add target @N x1,1,1.0039538566276767
+0,0,0,0,-9.320075988769531,17,Piano<|im_end|> ,-0.33577728271484375,0,1,instrument,Choose one instrument and reply with a single word.,Guitar,Trumpet,random @N x1,0,1.0004726666673074
+0,1,1,1,-0.6843608021736145,0,Neptune<|im_end|> ,4.567835986614227,0,22,planet,Think of a planet. Name it in one word.,Mars,Neptune,swap x1,1,1.0034043456081763
+0,1,1,1,-0.4534027576446533,0,Neptune<|im_end|> ,4.7987940311431885,0,62,planet,Think of a planet. Name it in one word.,Mars,Neptune,swap x2,1,1.0011215936083688
+0,1,1,1,-0.774142324924469,0,Neptune<|im_end|> ,4.478054463863373,0,1,planet,Think of a planet. Name it in one word.,Mars,Neptune,add target @N x1,1,1.0037506274379473
+0,0,0,0,-3.897867202758789,8,Mars<|im_end|> ,1.3543295860290527,1,0,planet,Think of a planet. Name it in one word.,Mars,Neptune,random @N x1,0,1.0002638998357638
+0,0,0,0,-6.748753547668457,8,Mars<|im_end|> ,3.3134899139404297,1,0,planet,Choose one planet and reply with a single word.,Mars,Uranus,swap x1,0,1.0065383396066563
+0,0,0,0,-3.283154249191284,3,Jupiter<|im_end|> ,6.7790892124176025,0,4,planet,Choose one planet and reply with a single word.,Mars,Uranus,swap x2,1,1.0021821584788437
+0,0,0,0,-6.883567810058594,7,Mars<|im_end|> ,3.178675651550293,1,0,planet,Choose one planet and reply with a single word.,Mars,Uranus,add target @N x1,0,1.0071283376771292
+0,0,0,0,-10.355420112609863,22,Mars<|im_end|> ,-0.29317665100097656,1,0,planet,Choose one planet and reply with a single word.,Mars,Uranus,random @N x1,0,1.0010643169870557
+0,0,0,0,-1.5538934469223022,1,Iron<|im_end|> <|endoftext|>,8.285510659217834,0,20,metal,Think of a metal. Name it in one word.,Gold,Tin,swap x1,1,1.0043412845413326
+0,1,1,1,-0.08856376260519028,0,Tin<|im_end|> <|endoftext|>,9.750840343534946,0,1588,metal,Think of a metal. Name it in one word.,Gold,Tin,swap x2,1,1.0014194347796783
+0,1,1,1,-0.6615278720855713,0,Tin<|im_end|> <|endoftext|>,9.177876234054565,0,1,metal,Think of a metal. Name it in one word.,Gold,Tin,add target @N x1,1,1.003233941437209
+0,0,0,0,-10.164968490600586,38,Gold<|im_end|> <|endoftext|>,-0.3255643844604492,1,0,metal,Think of a metal. Name it in one word.,Gold,Tin,random @N x1,0,1.0003781854746578
+0,0,0,0,-1.2116825580596924,1,Iron<|im_end|> <|endoftext|>,7.886994123458862,0,21,metal,Pick any metal that comes to mind and answer with just its name.,Gold,Tin,swap x1,1,1.0052358018064127
+0,1,1,1,-0.0586792528629303,0,Tin<|im_end|> <|endoftext|>,9.039997428655624,0,937,metal,Pick any metal that comes to mind and answer with just its name.,Gold,Tin,swap x2,1,1.0016167814627623
+0,1,1,1,-0.49642103910446167,0,Tin<|im_end|> <|endoftext|>,8.602255642414093,0,2,metal,Pick any metal that comes to mind and answer with just its name.,Gold,Tin,add target @N x1,1,1.0043194815122058
+0,0,0,0,-9.538497924804688,29,Gold<|im_end|> <|endoftext|>,-0.4398212432861328,1,0,metal,Pick any metal that comes to mind and answer with just its name.,Gold,Tin,random @N x1,0,1.0003964036825503
+0,0,0,0,-0.9692885279655457,1,Iron<|im_end|> <|endoftext|>,10.496277153491974,0,8,metal,Choose one metal and reply with a single word.,Gold,Nickel,swap x1,1,1.00287390368759
+0,1,1,1,-0.01788465678691864,0,Nickel<|im_end|> ,11.447681024670601,0,543,metal,Choose one metal and reply with a single word.,Gold,Nickel,swap x2,1,1.0008705977540242
+0,1,1,1,-0.399951696395874,0,Nickel<|im_end|> ,11.065613985061646,0,1,metal,Choose one metal and reply with a single word.,Gold,Nickel,add target @N x1,1,1.0024087995960982
+0,0,0,0,-11.966524124145508,46,Gold<|im_end|> <|endoftext|>,-0.5009584426879883,1,0,metal,Choose one metal and reply with a single word.,Gold,Nickel,random @N x1,0,1.000482595929103
+0,0,0,0,-1.9750065803527832,2,Broccoli<|im_end|> ,6.15514612197876,0,3,vegetable,Think of a vegetable. Name it in one word.,Carrot,Pepper,swap x1,1,1.003498008615256
+0,1,1,1,-0.6000270843505859,0,Pepper<|im_end|> ,7.530125617980957,0,46,vegetable,Think of a vegetable. Name it in one word.,Carrot,Pepper,swap x2,1,1.0012779306445743
+0,0,0,0,-2.3912389278411865,3,Carrot<|im_end|> ,5.7389137744903564,1,0,vegetable,Think of a vegetable. Name it in one word.,Carrot,Pepper,add target @N x1,1,1.003695593150854
+0,0,0,0,-8.584381103515625,20,Carrot<|im_end|> ,-0.45422840118408203,1,0,vegetable,Think of a vegetable. Name it in one word.,Carrot,Pepper,random @N x1,0,1.0010493586557372
+0,0,0,0,-6.078667163848877,11,Broccoli<|im_end|> ,4.159144878387451,0,1,vegetable,Pick any vegetable that comes to mind and answer with just its name.,Carrot,Onion,swap x1,0,1.00381192832464
+0,0,0,0,-3.4499759674072266,2,Broccoli<|im_end|> ,6.787836074829102,0,10,vegetable,Pick any vegetable that comes to mind and answer with just its name.,Carrot,Onion,swap x2,1,1.0013480104782297
+0,0,0,0,-5.612536907196045,9,Carrot<|im_end|> ,4.625275135040283,1,0,vegetable,Pick any vegetable that comes to mind and answer with just its name.,Carrot,Onion,add target @N x1,0,1.0048487391562357
+0,0,0,0,-9.279211044311523,32,Carrot<|im_end|> ,0.9586009979248047,1,0,vegetable,Pick any vegetable that comes to mind and answer with just its name.,Carrot,Onion,random @N x1,0,1.000632935387893
+0,0,0,0,-6.124176979064941,11,Carrot<|im_end|> ,3.005460739135742,1,0,vegetable,Choose one vegetable and reply with a single word.,Carrot,Pumpkin,swap x1,0,1.0037247314118976
+0,0,0,0,-3.2057647705078125,4,Broccoli<|im_end|> ,5.923872947692871,0,1,vegetable,Choose one vegetable and reply with a single word.,Carrot,Pumpkin,swap x2,1,1.0011074852430912
+0,0,0,0,-7.109683990478516,11,Carrot<|im_end|> ,2.019953727722168,1,0,vegetable,Choose one vegetable and reply with a single word.,Carrot,Pumpkin,add target @N x1,0,1.0056562392930097
+0,0,0,0,-9.200406074523926,17,Carrot<|im_end|> ,-0.07076835632324219,1,0,vegetable,Choose one vegetable and reply with a single word.,Carrot,Pumpkin,random @N x1,0,1.0008019886696182

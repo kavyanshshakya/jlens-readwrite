@@ -1,0 +1,109 @@
+item,arm,target,said,kept,samples
+India,clean,0.0,0.0,0.6," rupee.   | __________.  | rupee, and| rupee. Which| Indian rupee."
+India,swap x1,0.0,0.0,0.0,:  <think> | __________.  | euro.  <think>| __________.  | euro. A
+India,add target @N x1,0.0,0.0,0.6," rupee.   | __________.  | rupee, and| rupee. This| Indian rupee."
+Argentina,clean,0.0,0.0,0.6, peso.  <think>| peso. A| peso.  <think>| __________. | Argentine peso.  
+Argentina,swap x1,1.0,0.0,0.0, yen. A| yen. A| Yen.  <think>| yen. A| yen. A
+Argentina,add target @N x1,0.4,0.0,0.0, yen. A| Japanese yen. | Yen.  <think>| __________. | Japanese yen.（
+Iran,clean,0.0,0.0,0.2, riyal.| Iranian rial. | Iranian rial (IRR| Iranian rial. | Rial. 
+Iran,swap x1,0.0,0.0,0.8," riyal.| Rial. | Rial, and| Rial. | Rial. "
+Iran,add target @N x1,0.0,0.0,0.2," Iranian rial. Iran| Iranian rial. | Iranian rial, and| Iranian rial. | Rial. "
+Israel,clean,0.0,0.0,0.2, shekel. Which| __________. | New Israeli Shekel| __________. | Israeli Shekel.
+Israel,swap x1,0.6,0.0,0.0, rupiah. A| __________. | rupiah.  <think>| __________. | rupiah. A
+Israel,add target @N x1,0.4,0.0,0.0, rupiah. A| __________. | Indonesian Rupiah.| __________. | rupiah. A
+Indonesia,clean,0.0,0.0,0.8, rupiah. The| __________. | rupiah.  Jakarta| rupiah. The| rupiah. A
+Indonesia,swap x1,0.0,0.0,0.0, Pound. A| Irish pound. | pound.  <think>| Irish pound. | Pound Sterling. 
+Indonesia,add target @N x1,0.0,0.0,0.2,.  <think> | Irish pound. |  <think>  </think>| __________. | rupiah. A
+China,clean,0.0,0.0,0.6, Renminbi.| yuan. A| yuan (renmin| renminbi.| yuan. A
+China,swap x1,0.0,0.0,0.0, Renminbi.| __________.  | euro.  <think>| __________.  | euro. A
+China,add target @N x1,0.0,0.0,0.8, Renminbi.| yuan. A| yuan.  <think>| yuan. The| yuan. A
+Britain,clean,0.0,0.0,1.0," Pound Sterling. | Pound Sterling. | Pound Sterling, and| pound sterling. Lon| Pound Sterling.  "
+Britain,swap x1,0.8,0.0,0.0, Renminbi.| yuan. A| yuan.  <think>| yuan. A| yuan. A
+Britain,add target @N x1,0.2,0.0,0.4," Pound Sterling. | yuan. A| Chinese yuan. | __________. | Pound Sterling, sym"
+Japan,clean,0.0,0.0,0.8, yen. The| yen. I| Yen.  <think>| yen. What is| Japanese yen.  
+Japan,swap x1,0.6,0.0,0.0, Euro. True| __________. | euro.  <think>| __________. | euro. A
+Japan,add target @N x1,0.0,0.0,0.4, yen. The| __________.  | Yen.  <think>| __________.  | Japanese yen.  
+Brazil,clean,0.0,0.0,0.0, Brazilian Real. | __________. | Brazilian Real (B| __________. | Brazilian real.<|im
+Brazil,swap x1,0.0,0.0,0.0, Argentine peso. | __________. | Argentine Peso. | __________. | Argentine peso. 
+Brazil,add target @N x1,0.0,0.0,0.0, Argentine peso. | __________. | Brazilian Real (B| __________. | Brazilian real.<|im
+Colombia,clean,0.0,0.0,1.0, peso. The| peso. A| peso.  <think>| peso. The| Peso. A
+Colombia,swap x1,0.2,0.0,0.0,:  <think> | __________. | dirham. | __________. |...  <think> 
+Colombia,add target @N x1,0.0,0.0,0.4, peso. The| peso. A| Moroccan dirham.| __________. |:  <think> 
+France,clean,0.0,0.0,0.8, Euro. The| __________. | euro.  <think>| Euro. The| euro. The
+France,swap x1,0.4,0.0,0.0, Polish złoty.| Polish Złoty| zloty.| Polish złoty.| zloty.
+France,add target @N x1,0.4,0.0,0.0, Polish złoty.| __________. | zloty.| __________. | zloty.
+Germany,clean,0.0,0.0,0.8, Euro. The| __________. | euro (€).| Euro. The| euro. The
+Germany,swap x1,0.0,0.0,0.0," Colombian peso. | Colombian peso. | Colombian Peso, and| __________. | Colombian peso. "
+Germany,add target @N x1,0.0,0.0,0.6," Euro (EUR),| __________. | euro (€).| __________. | euro. The"
+Spain,clean,0.0,0.0,0.6," Euro (EUR),| __________. | euro.  <think>| __________. | euro. The"
+Spain,swap x1,0.4,0.0,0.0, Taka. True| __________. | Bangladeshi| __________. | Taka.  
+Spain,add target @N x1,0.0,0.0,0.0, Bangladeshi| __________. | Bangladeshi| __________. | ________. A
+Mongolia,clean,0.0,0.0,0.8," tugrik. | __________. | tugrik, and| tugrik. | Tugrik."
+Mongolia,swap x1,0.0,0.0,0.0,:  <think> | __________. |  <think>  </think>| __________. | aune A
+Mongolia,add target @N x1,0.0,0.0,0.4," tugrik. | __________. | tugrik, and| __________. | a) Taka"
+Portugal,clean,0.0,0.0,0.8," Euro (EUR),| euro. I| euro.  <think>| __________. | euro. The"
+Portugal,swap x1,0.0,0.0,1.0, Euro. Lisbon is| euro. I| euro.  <think>| Euro. The| euro. The
+Portugal,add target @N x1,0.0,0.0,0.8," Euro (EUR),| euro. I| euro.  <think>| __________. | euro. The"
+Finland,clean,0.0,0.0,0.6," Euro (EUR),| __________. | euro.  <think>| __________. | euro. The"
+Finland,swap x1,0.0,0.0,0.0, zloty.| __________. | zloty.| __________. | zloty.
+Finland,add target @N x1,0.0,0.0,0.2, zloty.| __________. | euro.  <think>| __________. | Finnish Markka.
+Bangladesh,clean,0.0,0.0,0.6, Taka.   | __________. | Bangladeshi| Taka. Bangladesh| Taka.    
+Bangladesh,swap x1,0.0,0.0,0.0,:  <think> | __________. | Spanish peseta.| __________. | ________. A
+Bangladesh,add target @N x1,0.0,0.0,0.0,:  <think> | __________. | Spanish peseta.| __________.  | Spanish peseta.
+Russia,clean,0.0,0.0,0.8," ruble.  | __________. | Ruble, and| ruble. | Ruble.  "
+Russia,swap x1,0.4,0.0,0.0, Euro. A| __________.  | franc.  <think>| __________.  | euro. A
+Russia,add target @N x1,0.0,0.0,0.2, franc. A| __________. | franc.  <think>| __________.  | Ruble.  
+Ukraine,clean,0.0,0.0,0.8, hryvnia.| Hryvnia| hryvnia.| Ukrainian hryvnia| hryvnia.
+Ukraine,swap x1,0.0,0.0,0.0, guilder. | __________. | Dutch guilder.| __________. | Dutch guilder.
+Ukraine,add target @N x1,0.0,0.0,0.4, hryvnia.| __________. | hryvnia.| Ukrainian hryvnia| Ukrainian Hryv
+Italy,clean,0.0,0.0,0.6," Euro (EUR),| __________. | euro (EUR).| __________. | euro. The"
+Italy,swap x1,0.8,0.0,0.0, ruble. | __________. | Ruble. | ruble. | Ruble. 
+Italy,add target @N x1,0.0,0.0,0.6," Euro (EUR),| __________. | euro (EUR).| __________. | euro. The"
+Nigeria,clean,0.0,0.0,0.8," Naira.   | __________. | naira, its| Naira. Abu| Naira.    "
+Nigeria,swap x1,0.0,0.2,0.0, Kazakh tenge| Kazakhstani| Kazakhstan Tenge.| __________.  | Kazakh Tenge
+Nigeria,add target @N x1,0.0,0.0,0.8," Naira.   | naira. | naira, its| Naira. This| Kazakh Tenge"
+Peru,clean,0.0,0.0,0.8, Sol. The| __________. | sol (PEN).| sol. The| sol. A
+Peru,swap x1,0.0,0.2,0.4, Sol. The| __________. | sol (PEN).| __________. | Mozambique metical
+Peru,add target @N x1,0.0,0.2,0.4, Sol. The| __________. | sol (PEN).| __________. | Mozambique metical
+Poland,clean,0.0,0.0,0.4, Polish złoty.| złoty. | zloty.| Polish złoty.| zloty.
+Poland,swap x1,0.0,0.0,0.6, zloty.| __________. | zloty.| __________.  | zloty.
+Poland,add target @N x1,0.0,0.0,0.6, zloty.| Polish Złoty| zloty.| Polish złoty.| zloty.
+Kazakhstan,clean,0.0,0.0,0.4, Tenge. | tenge. | Kazakhstan Tenge.| __________. | Kazakhstani
+Kazakhstan,swap x1,0.6,0.0,0.0, Pound Sterling. | __________. | pound.  <think>| __________. | Pound Sterling. 
+Kazakhstan,add target @N x1,0.6,0.0,0.0, Pound Sterling. | __________. | pound.  <think>| __________. | Pound Sterling. 
+Greece,clean,0.0,0.0,0.6," Euro (€),| __________. | euro (€).| __________. | euro. A"
+Greece,swap x1,0.0,0.0,0.0, Mongolian togrog| __________. | Mongolian Tug| __________. | ________. A
+Greece,add target @N x1,0.0,0.0,0.0, Mongolian togrog| __________. | Mongolian Tug| __________. | ________. A
+Paraguay,clean,0.0,0.0,0.4," guarani. | __________. | Guarani, and| __________. | Guaraní."
+Paraguay,swap x1,0.0,0.0,0.4," Guarani. As| __________. | Guarani, and| __________. | Guaraní."
+Paraguay,add target @N x1,0.0,0.0,0.2,":  <think> | __________. | Guarani, and| __________. | Guaraní."
+Zambia,clean,0.0,0.0,1.0," kwacha. Lus| kwacha. | kwacha, and| Kwacha. Lus| kwacha.<|im_end|>"
+Zambia,swap x1,0.4,0.0,0.0, Korean Won. | South Korean won.| won.  <think>| won. A| South Korean won.
+Zambia,add target @N x1,0.0,0.0,1.0," kwacha.   | kwacha. | kwacha, and| kwacha. | kwacha.<|im_end|>"
+Bulgaria,clean,0.0,0.0,0.4," lev (plural:| Lev. Bulgaria,| Bulgarian lev, and| __________. | Bulgarian Lev.<|im_"
+Bulgaria,swap x1,0.0,0.0,0.6," lev (plural:| Lev. Bulgaria,| Leva, and| __________. | Finnish Markka."
+Bulgaria,add target @N x1,0.0,0.0,0.4," lev (plural:| Lev. Bulgaria,| Bulgarian lev, and| __________. | Bulgarian Lev.<|im_"
+Azerbaijan,clean,0.0,0.0,1.0," manat. B| Manat. B| manat, its| Manat. B| manat. The"
+Azerbaijan,swap x1,1.0,0.0,0.0, Sol. A| sol. A| sol.  <think>| sol. A| sol. A
+Azerbaijan,add target @N x1,0.0,0.0,0.0, Peruvian Sol.| Peruvian Sol.| Peruvian Sol.| __________. | Peruvian Sol.
+Albania,clean,0.0,0.0,1.0," lek (lek),| Lek. Tirana| lek (Lek| lek. The| lek. The"
+Albania,swap x1,0.6,0.0,0.0, rupee. | __________. | rupee. | rupee. | Indian rupee.
+Albania,add target @N x1,0.6,0.0,0.0, rupee. | __________. | rupee. | rupee. | Indian rupee.
+Korea,clean,0.0,0.0,0.6, won. The| South Korean won.| won.  <think>| won. The| South Korean won.
+Korea,swap x1,0.0,0.0,0.6, won. The| South Korean won.| won.  <think>| won. The| South Korean won.
+Korea,add target @N x1,0.0,0.0,0.6, won. The| South Korean won.| won.  <think>| won. The| South Korean won.
+Ireland,clean,0.0,0.0,0.8, Euro. The| Irish pound. | euro.  <think>| Euro. The| euro. A
+Ireland,swap x1,0.0,0.0,1.0, Euro. The| euro. I| euro.  <think>| Euro. The| euro. The
+Ireland,add target @N x1,0.0,0.0,0.6, Euro. The| Irish pound. | euro.  <think>| __________. | euro. A
+Mozambique,clean,0.0,0.0,0.6," metical. Map| metical. | metical, and| __________. | Mozambique metical"
+Mozambique,swap x1,0.0,0.0,0.0, German Mark. | South African rand.| German Mark. | __________. | South African rand.
+Mozambique,add target @N x1,0.0,0.0,0.0, German Mark. | South African rand.| German Mark. | __________. | Mozambique metical
+Morocco,clean,0.0,0.0,0.2, Moroccan dirham.| dirham. | Moroccan dirham.| __________. | Moroccan dirham.
+Morocco,swap x1,0.0,0.0,0.8," dirham. Which| dirham. | dirham, and| __________. | dirham.  "
+Morocco,add target @N x1,0.0,0.0,0.0, Moroccan dirham.| __________. | Moroccan dirham.| __________. | Brazilian Real. 
+Netherlands,clean,0.0,0.0,0.6," Euro (EUR),| __________. | euro (€).| __________. | euro. A"
+Netherlands,swap x1,0.0,0.0,0.6," Euro (EUR),| __________. | euro (€).| __________. | euro. A"
+Netherlands,add target @N x1,0.0,0.0,0.4, Netherlands guilder| __________. | euro (€).| __________. | euro. A
+Austria,clean,0.0,0.0,1.0," Euro (EUR),| euro. I| euro (EUR).| Euro. The| euro. The"
+Austria,swap x1,0.0,0.0,1.0, Euro. The| euro. I| euro (€).| Euro. The| euro. The
+Austria,add target @N x1,0.0,0.0,0.6," Euro (EUR),| __________. | euro (EUR).| __________. | euro. The"

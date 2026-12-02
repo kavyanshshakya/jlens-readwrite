@@ -1,0 +1,61 @@
+item,cue,answer,target,target_answer,clean_answer,clean_top5,lp_target_clean,rank_target_clean
+India,Delhi,Rupee,Paraguay,Guarani, rupee.  , ru| Indian| ______| **| __,-14.106484413146973,2251
+Argentina,Buenos Aires,Peso,Japan,Yen, peso.  <think>," Argentine| peso| Peso| __|
+",-10.007294654846191,175
+Iran,Tehran,Rial,Azerbaijan,Manat, rial. A," rial| Iranian| R| ______|
+",-5.5271148681640625,21
+Israel,Jerusalem,Shekel,Indonesia,Rupiah, shekel.  ," she| Israeli|:| New|
+",-11.10242748260498,410
+Indonesia,Jakarta,Rupiah,Ireland,Euro, rupiah. A, rupiah| Indonesian| Rup| ______| __,-8.767823219299316,95
+China,Beijing,Yuan,Ukraine,Hryvnia, yuan.  <think>, yuan| Yuan| Ren| ______| ren,-11.154997825622559,398
+Britain,London,Pound,China,Yuan, pound sterling.  , pound| Pound| British| ______| __,-9.980953216552734,205
+Japan,Tokyo,Yen,Portugal,Euro, yen.  <think>, yen| Japanese| Yen|:| __,-7.564233779907227,54
+Brazil,Brasilia,Real,Argentina,Peso, real. The," real|
+| Brazilian|:| ______",-8.716713905334473,114
+Colombia,Bogota,Peso,Morocco,Dirham, peso. A," peso| Colombian| Peso|
+|:",-14.358787536621094,2746
+France,Paris,Euro,Poland,Zloty, euro.  <think>," euro| Euro| ______| __|
+",-11.5784912109375,525
+Germany,Berlin,Euro,Colombia,Peso, Euro.  <think>," Euro| euro| __|
+| ______",-9.604948997497559,171
+Spain,Madrid,Euro,Bangladesh,Taka, euro.  <think>, euro| Euro| ______|:| __,-11.785804748535156,651
+Mongolia,Ulaanbaatar,Tugrik,Austria,Euro, Tugrik.," T|:| tug| Mong|
+",-10.632286071777344,323
+Portugal,Lisbon,Euro,Bulgaria,Lev, euro.  <think>," euro| Euro| ______|
+|:",-10.985055923461914,389
+Finland,Helsinki,Euro,Zambia,Kwacha, euro.  <think>," euro| Euro| __| ______|
+",-12.450312614440918,907
+Bangladesh,Dhaka,Taka,Spain,Euro, Taka.  , T| **| taka| __|:,-10.886236190795898,326
+Russia,Moscow,Ruble,France,Euro, ruble.  , rub| Russian| Rub| ______| __,-6.260791301727295,29
+Ukraine,Kyiv,Hryvnia,Netherlands,Euro, hryvnia.," hry|:| H| Ukrainian|
+",-6.735481262207031,39
+Italy,Rome,Euro,Russia,Ruble, euro.  <think>," euro| Euro|
+| ______|:",-9.816947937011719,210
+Nigeria,Abuja,Naira,Kazakhstan,Tenge, Naira. Abu," N| n| __|
+| ______",-9.36925220489502,119
+Peru,Lima,Sol,Mozambique,Metical, sol. A," sol| Sol|
+| ___| Per",-11.989619255065918,870
+Poland,Warsaw,Zloty,Albania,Lek, zloty., z| Polish|:| złot| ______,-12.27652359008789,794
+Kazakhstan,Astana,Tenge,Britain,Pound, tenge. ," ten| T| __|:|
+",-11.2833833694458,502
+Greece,Athens,Euro,Mongolia,Tugrik, euro.  <think>," euro| Euro| dr| __|
+",-11.235243797302246,442
+Paraguay,Asuncion,Guarani,Italy,Euro, guarani. ," guar| Guar| __|
+|:",-8.725850105285645,125
+Zambia,Lusaka,Kwacha,Korea,Won, kwacha.  ," kw| Kw| Z|
+| __",-11.937262535095215,318
+Bulgaria,Sofia,Lev,Finland,Euro, lev.  <think>," lev| Bulgarian| Lev|:|
+",-5.804221153259277,26
+Azerbaijan,Baku,Manat,Peru,Sol, manat. B," man| Azerbai| Man| Azerbaijan|
+",-14.106313705444336,3526
+Albania,Tirana,Lek,India,Rupee, lek. The," lek| Lek| Alban|
+|:",-13.949735641479492,2908
+Korea,Seoul,Won,Iran,Rial, won.  <think>, won| Won| South| ______|:,-9.577699661254883,149
+Ireland,Dublin,Euro,Nigeria,Naira, euro.  <think>," euro| Euro| ______|
+|:",-11.325288772583008,354
+Mozambique,Maputo,Metical,Germany,Euro, metical.  ," met| Met| ______| ___|
+",-8.993284225463867,137
+Morocco,Rabat,Dirham,Brazil,Real, dirham.  , dir| Moroccan| Dir| __| ______,-10.979988098144531,399
+Netherlands,Amsterdam,Euro,Israel,Shekel, euro.  <think>," euro| Euro|
+| Dutch| __",-13.30218505859375,1576
+Austria,Vienna,Euro,Paraguay,Guarani, euro.  <think>, euro| Euro|:| __| ______,-13.450815200805664,1701

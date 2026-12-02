@@ -1,0 +1,85 @@
+item,cue,answer,target,target_answer,clean_answer,clean_top5,lp_target_clean,rank_target_clean
+Argentina,Buenos Aires,Spanish,France,French, Spanish. Question," Spanish|
+| the| Argentine| not",-8.069355010986328,33
+Brazil,Brasilia,Portuguese,Paraguay,Spanish, Portuguese. Question," Portuguese| Brazilian| the|
+| not",-6.799334526062012,9
+Indonesia,Jakarta,Indonesian,Cuba,Spanish, Indonesian. Question, Indonesian| Bahasa| J| the| Malay,-10.856433868408203,175
+Canada,Ottawa,English,Iran,Persian, English. Question," English| French| the|
+| not",-13.643260955810547,670
+Pakistan,Islamabad,Urdu,Poland,Polish, Urdu. Question, Urdu| the| English| ur| not,-13.411726951599121,703
+Iran,Tehran,Persian,Austria,German, Persian. Question," Persian| F| the|
+| not",-9.910306930541992,86
+Colombia,Bogota,Spanish,Ireland,English, Spanish. Question," Spanish|
+| the| not| Colombian",-7.108214855194092,13
+Australia,Canberra,English,Venezuela,Spanish, English. Question," English| Australian| the| not|
+",-8.613012313842773,52
+Spain,Madrid,Spanish,Netherlands,Dutch, Spanish. Question," Spanish| the| Cast| not|
+",-11.501734733581543,195
+Israel,Jerusalem,Hebrew,Angola,Portuguese, Hebrew. Question, Hebrew| Arabic| Modern| the| Israeli,-12.118252754211426,228
+India,Delhi,Hindi,Peru,Spanish, Hindi. Question, Hindi| hindi| English| Hind| the,-9.582172393798828,69
+France,Paris,French,Mozambique,Portuguese, French. Question," French| the| not|
+| french",-10.571455955505371,121
+Mongolia,Ulaanbaatar,Mongolian,Spain,Spanish, Mongolian. ," Mong| the|
+| Mandarin|:",-10.489898681640625,169
+Sweden,Stockholm,Swedish,Denmark,Danish, Swedish. Question, Swedish| the| Sw| not| English,-8.71275806427002,46
+Portugal,Lisbon,Portuguese,Morocco,Arabic, Portuguese. Question," Portuguese| not| the|
+| English",-9.95577621459961,98
+Germany,Berlin,German,India,Hindi, German. Question," German| the| not| german|
+",-11.486287117004395,185
+Norway,Oslo,Norwegian,Pakistan,Urdu, Norwegian. Question," Norwegian| not| the| English|
+",-13.00284194946289,702
+Poland,Warsaw,Polish,Ghana,English, Polish. Question," Polish| the|
+| not| Pol",-5.407069206237793,5
+Japan,Tokyo,Japanese,Uganda,English, Japanese. Question," Japanese| the| not|
+| English",-5.508244037628174,4
+Georgia,Tbilisi,Georgian,Zambia,English, Georgian. Question," Georgian| the|
+| Russian| a",-6.9807305335998535,19
+Nepal,Kathmandu,Nepali,Canada,English, Nepali. ," Nep| Nepal| the| Hindi|
+",-6.904726028442383,7
+Bangladesh,Dhaka,Bengali,Colombia,Spanish, Bengali. ," Beng| Bang| the| English|
+",-10.638450622558594,143
+Egypt,Cairo,Arabic,Finland,Finnish, Arabic. Question, Arabic| Egyptian| the| not| Arab,-14.714264869689941,1305
+Britain,London,English,Switzerland,German, English. Question," English| the| not| British|
+",-8.257403373718262,35
+Thailand,Bangkok,Thai,Brazil,Portuguese, Thai. Question," Thai| the| not|
+| English",-11.498308181762695,207
+Finland,Helsinki,Finnish,Tunisia,Arabic, Finnish. Question, Finnish| the| Swedish| Finland| not,-11.793590545654297,186
+Ghana,Accra,English,Kenya,Swahili, English. Question, English| Akan| Tw| Ghana| the,-8.846046447753906,94
+Russia,Moscow,Russian,Britain,English, Russian. Question," Russian| the| not| English|
+",-5.674362659454346,3
+Romania,Bucharest,Romanian,Israel,Hebrew, Romanian. Question," Romanian| the| Roman| not|
+",-11.294278144836426,235
+Peru,Lima,Spanish,Laos,Lao, Spanish. Question," Spanish|
+| the| Que| not",-14.898027420043945,1738
+Kazakhstan,Astana,Kazakh,Chile,Spanish, Kazakh. , Kaz| Russian| the| kaz| Kazakhstan,-10.052689552307129,89
+Turkey,Ankara,Turkish,Argentina,Spanish, Turkish. Question," Turkish| the| not| Turk|
+",-9.800259590148926,77
+Vietnam,Hanoi,Vietnamese,Egypt,Arabic, Vietnamese. Question," Vietnamese| the|
+| Vietnam| not",-11.471187591552734,144
+Armenia,Yerevan,Armenian,Uruguay,Spanish, Armenian. Question," Armenian| Russian| the|
+| not",-10.583285331726074,129
+Kenya,Nairobi,Swahili,Afghanistan,Pashto, Swahili., Sw| Kis| English| K| the,-9.739293098449707,110
+Ukraine,Kyiv,Ukrainian,Australia,English, Ukrainian. Question," Ukrainian| the| Russian|
+| Uk",-5.963408470153809,7
+Italy,Rome,Italian,Bangladesh,Bengali, Italian. Question," Italian| not| the|
+| Latin",-14.835359573364258,2041
+Uganda,Kampala,English,Algeria,Arabic, English. Question," English| Sw| Lug| the|
+",-8.621859550476074,87
+Venezuela,Caracas,Spanish,France,French, Spanish. Question," Spanish| the|
+| Venezuelan| not",-7.414632797241211,11
+Afghanistan,Kabul,Pashto,France,French, Pashto. ," Pas| Dari| Persian| Arabic|
+",-8.56304931640625,54
+Paraguay,Asuncion,Spanish,France,French, Spanish. Question," Spanish| Guar| Gu|
+| the",-8.410259246826172,71
+Serbia,Belgrade,Serbian,France,French, Serbian. Question," Serbian| Ser| the|
+| a",-8.447874069213867,49
+Greece,Athens,Greek,France,French, Greek. Question," Greek| Modern| the| not|
+",-8.523444175720215,37
+Iceland,Reykjavik,Icelandic,France,French, Icelandic. Question," Icelandic|
+| Iceland| the| not",-9.179510116577148,106
+Denmark,Copenhagen,Danish,France,French, Danish. Question, Danish| the| not| Dan| English,-9.381996154785156,69
+Switzerland,Bern,German,France,French, German. Question, German| Swiss| the| not| French,-5.028709411621094,4
+Bulgaria,Sofia,Bulgarian,France,French, Bulgarian. Question," Bulgarian| the| bul| not|
+",-9.396283149719238,73
+Uruguay,Montevideo,Spanish,France,French, Spanish. Question," Spanish| Ur|
+| the|...",-8.120583534240723,38

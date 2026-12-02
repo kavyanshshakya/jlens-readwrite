@@ -8,7 +8,7 @@ from huggingface_hub import list_repo_files, hf_hub_download
 MODEL="qwen"        # "qwen" -> Qwen/Qwen3.6-27B ; "gemma" -> google/gemma-4-31b-it (both have Neuronpedia J-lenses)
 LENS_REPO="neuronpedia/jacobian-lens"
 # outputs (the plan file, results.json, CSVs, figures, the zip) go to a folder named for the model that survives the
-# runtime: on Colab a Google Drive folder; on Modal Notebooks the first volume attached under /mnt; otherwise the
+# runtime: on Colab a Google Drive folder; on Modal the first volume attached under /mnt; otherwise the
 # current folder
 try:
     from google.colab import drive

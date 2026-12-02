@@ -13,8 +13,8 @@
 # (g)  the workspace band from data, the way the paper defines it: from the layer where the intermediate becomes readable
 #      at the answer position to the layer before the answer takes over. The paper's fixed 38-92% band is the primary band
 #      for every experiment; the band from data is a sensitivity arm in E3 when it spans at least six source layers.
-# A task family is: a cue the prompt names (a capital, an atomic number), an intermediate it never names (the country,
-# the element), and an answer that depends on the intermediate (its currency or language).
+# A task is: a cue the prompt names (a capital, an alias binding, an expression), an intermediate the question never
+# names (the country, the digit a-b), and an answer that depends on the intermediate (its currency or language, a product).
 import numpy as np, torch, torch.nn.functional as F
 from collections import Counter
 pin={}; N_MAX=CONFIG["n_max_items"]; COMPLEMENT_BY_TASK={}; BEST_BY_MODE={}
