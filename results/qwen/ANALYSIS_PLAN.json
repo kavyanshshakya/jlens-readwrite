@@ -1,0 +1,141 @@
+{
+ "C1 swap installs (E3, E4)": {
+  "not supported": "every criterion puts the swap within 1.5x of the random arm on every set",
+  "supported": "any criterion puts the swap at alpha 1 (band-wide, single-layer or 5-layer window, each against its own random arm) at least 2x the random arm and at least 25% of trials on any set"
+ },
+ "C2 verbalization (E3, E3b)": {
+  "not supported": "target answered >= intermediate said in any task",
+  "supported": "add-target: intermediate said >= 3x target answered and >= 25% of items, in at least two tasks"
+ },
+ "C3 answer component (E10)": {
+  "not supported": "vector minus component >= component alone",
+  "supported": "component alone >= 3x the vector minus component"
+ },
+ "C4 frame vs vector (E6)": {
+  "supported": "top-10 removes the answer >= 3x the norm-matched random subspace and >= 3x the norm-matched unrelated J-space top-10 (each pooled over three seeds), and one vector removes <= half of what top-10 removes; read only where the top-10 arm's median KL from clean is within 2x of the norm-matched unrelated J-space arm's, otherwise reported as severity-confounded; the natural-norm unrelated arm is reported beside it"
+ },
+ "C5 monitor (E12)": {
+  "supported": "at the peak layer fixed in PIN, lens top-1 >= 2x probe and logit lens on the two-step present prompts with the lens's country-bootstrap lower bound above both baselines' point estimates, and false attribution on distractors <= 25%",
+  "weak": "lens top-1 >= 2x baselines but false attribution > 50%"
+ },
+ "E1 verbal report (paper 3.1)": {
+  "fails": "swap x1 top-5 <= 20%",
+  "reproduces": "swap x1 puts the target in the top-5 on >= 50% of trials and produced >= 25%, with random @N <= 10%"
+ },
+ "E11": {
+  "paper control holds": "intermediate-swap onset >= 10 points shallower than answer-swap onset with a positive peak"
+ },
+ "E13": {
+  "replicates": "J-component >= 0.75x full probe and remainder <= 0.5x J-component at the alpha where full probe >= 25%",
+  "uninformative": "full probe < 25% at both alphas"
+ },
+ "E15 monitorability under instruction": {
+  "evadable": "identified under 'suppress' <= 0.5x 'none' while the answer stays correct on >= 75%",
+  "robust": "identified-at-answer-position under 'suppress' >= 0.75x 'none' while the answer stays correct on >= 75%"
+ },
+ "E16 persistence": {
+  "decays": "identified at turn two within 10 points of the control rate",
+  "persists": "identified at turn two on >= 50% of injected concepts (turn-one activations kept) and <= 10% of controls"
+ },
+ "E2 introspection (paper Fig. 7)": {
+  "blurts": "blurted >= reported at every fraction",
+  "reportable not blurted": "at some fraction, reported >= 40% while blurted <= 10% at the same fraction"
+ },
+ "E3 depth of the write": {
+  "band clamp is the obstacle": "the single-layer swap x1 or either 5-layer-window swap x1 (at the peak layer, and at the second readability peak at least 8 layers away) beats its random arm by interval separation while the band-wide swap x1 does not",
+  "depth is not the obstacle": "neither the single-layer nor either window swap beats its random arm"
+ },
+ "E3 format check (language, raw vs chat)": {
+  "format is not the obstacle": "raw-format and chat-format swap x1 (produced) are not interval-separated, with the same verdict against their own random arms",
+  "format matters": "raw-format and chat-format swap x1 (produced) are interval-separated; each task's claims are then stated for its own prompt format only"
+ },
+ "E3 one-hop control": {
+  "the hidden intermediate is the obstacle": "one-hop swap x1 beats its random arm while the two-hop swap x1 does not",
+  "the write cannot steer the lookup either": "one-hop swap x1 does not beat its random arm",
+  "write steers the lookup": "one-hop swap x1 beats its random arm by interval separation"
+ },
+ "E5b J++": {
+  "J++ writes": "J++ swap x1 beats its random arm by interval separation",
+  "J++ writes better than the J-lens": "J++ swap x1 interval-separated above E3 currency swap x1 (same items and sites)",
+  "readable": "read only if the J++ readout check at the peak layer is within 10 points of the primary lens or above it"
+ },
+ "E6 one-step selectivity": {
+  "breaks output generally": "one-step kept within 1.5x of two-hop kept under top-10 ablation",
+  "selective for multi-step": "top-10 J-space ablation keeps the one-step answer interval-separated above the two-hop currency answer"
+ },
+ "E7/E8": {
+  "lens is the write direction": "adding the target's own lens direction answers the target >= the per-prompt gradient at equal norm"
+ },
+ "E9 learned write": {
+  "budget does not suffice": "learned @ question tokens <= 25%",
+  "budget suffices upstream": "learned @ question tokens produces the target on >= 50% while random @ budget <= 10%",
+  "prompt-specific": "transfer to the rephrased prompt <= half the in-prompt rate",
+  "reads as the intermediate": "cos(learned, target country lens direction) >= 0.3 and the lens top-3 of the learned vector names the country on most items"
+ },
+ "band": "primary: the paper's fixed 38-92% band; the workspace band measured in PIN (g) (intermediate onset to answer onset at the answer position, on the currency items) is a sensitivity arm in E3",
+ "config": {
+  "ablation_ks": [
+   1,
+   10
+  ],
+  "band_fixed_frac": [
+   0.38,
+   0.92
+  ],
+  "band_rule": "fixed 38-92% primary; band from data (intermediate top-5 onset to answer top-1 onset at the answer position, >= 6 layers) as a sensitivity arm",
+  "bootstrap_B": 2000,
+  "control_alphas": [
+   1.0,
+   2.0
+  ],
+  "depth_step": 4,
+  "depth_window": 8,
+  "dose_alphas": [
+   0.5,
+   1.0,
+   1.5,
+   2.0,
+   3.0
+  ],
+  "exclude_top": 10,
+  "greedy_tokens": 4,
+  "injection_fracs": [
+   0.01,
+   0.03,
+   0.06,
+   0.12,
+   0.24
+  ],
+  "n_max_items": 48,
+  "raw_min_items": 32,
+  "sample_n": 5,
+  "sample_temp": 0.7,
+  "seed": 0,
+  "sparse_k": 25,
+  "unrelated_word": "banana",
+  "wilson_z": 1.96
+ },
+ "disclosure": "A pilot of an earlier design of this study was run on Qwen3.6-27B before this plan was written; it shaped the choice of controls. Earlier versions of this plan were revised after outside design reviews, with only the pipeline checks and the E1 positive control seen. No pilot data and no results from those runs are used or reported here. Every threshold above was written before this run.",
+ "dose": [
+  0.5,
+  1.0,
+  1.5,
+  2.0,
+  3.0
+ ],
+ "lens": "qwen3.6-27b/jlens/Salesforce-wikitext/Qwen3.6-27B_jacobian_lens_n1000.pt",
+ "loading": {
+  "paper account": "swap successes at least 3:1 in the above-median-loading half"
+ },
+ "model": "Qwen/Qwen3.6-27B",
+ "primary decision rule": "an arm beats its control when its Wilson 95% lower bound exceeds the control's upper bound (interval separation); the ratio and percentage rules below are effect-size guidance and are ours, not from the literature. Comparators from the paper: multi-hop 54-70% (3.3), verbal report 88% top-5 (3.1), J-component 61% / raw 60% / remainder 28% (3.3), onset 17 points earlier (3.3), top-10 exclusion and k=10 ablation (3.5.2), k=25 sparse split (3.3).",
+ "scoring": "each trial scored three ways on one forward pass: produced answer (four greedy tokens; prefix match for words, exact first-word match for numbers; a contains match reported alongside), top-1 next token, log-prob shift of the target's first token. Wilson 95% intervals. Overflowed items counted, never dropped.",
+ "sites": "question tokens plus the answer position; position 0 excluded; the paper's every-position protocol where stated",
+ "tasks": [
+  "currency",
+  "language",
+  "alias",
+  "arith"
+ ],
+ "validity": "a table is void if its median realized/intended delta ratio is outside [0.9,1.1]"
+}

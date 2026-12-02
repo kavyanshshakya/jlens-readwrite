@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+title: "Reading versus writing through the Jacobian lens: a matched-norm audit on two open models"
+message: "If you use this work, please cite it as below."
+authors:
+  - family-names: "Shakya"
+    given-names: "Kavyansh"
+    orcid: "https://orcid.org/0009-0003-8454-6325"
+repository-code: "https://github.com/kavyanshshakya/jlens-readwrite"
+date-released: "2026-12-01"
+license: MIT
